@@ -1,7 +1,7 @@
 {
  "category": "origin",
  "label": "알고 보면 유래",
- "updatedAt": "2026-11-27T04:39:00+09:00",
+ "updatedAt": "2026-11-29T04:39:00+09:00",
  "items": [
   {
    "id": "or01",
@@ -3104,6 +3104,91 @@
    "source": {
     "name": "Wikipedia 'Igloo'",
     "url": "https://en.wikipedia.org/wiki/Igloo"
+   }
+  },
+  {
+   "id": "or184",
+   "title": "12월 December, 왜 '10'일까?",
+   "answer": "옛 로마 달력에서 열 번째 달이었기 때문이에요",
+   "body": "December는 라틴어 '데켐(decem, 10)'에서 온 이름이에요. 옛 로마 달력은 3월에 한 해를 시작해서 지금의 12월이 열 번째 달이었어요. 나중에 1월과 2월이 생기고 한 해의 시작이 1월로 옮겨지며 두 칸 밀렸지만 이름은 그대로 남았어요. September(7), October(8), November(9)도 같은 사연이에요.",
+   "kind": "말",
+   "reliability": "정설",
+   "tags": [
+    "외래어",
+    "말"
+   ],
+   "level": 1,
+   "source": {
+    "name": "Wikipedia 'December'",
+    "url": "https://en.wikipedia.org/wiki/December"
+   }
+  },
+  {
+   "id": "or185",
+   "title": "구세군 자선냄비는 어떻게 시작됐을까?",
+   "answer": "1891년 미국에서 가난한 이웃의 성탄 식사를 위해서였어요",
+   "body": "1891년 미국 샌프란시스코의 구세군 사관 조지프 맥피는 가난한 이들에게 성탄절 식사를 대접할 돈이 필요했어요. 선원 시절 영국 리버풀 부두에서 본 모금 솥을 떠올려, 오클랜드 배 터미널에 솥을 걸고 오가는 사람들의 정성을 모았어요. 우리나라에서는 1928년 12월 서울 거리에 처음 걸렸어요.",
+   "kind": "관습",
+   "reliability": "정설",
+   "tags": [
+    "관습",
+    "역사"
+   ],
+   "level": 1,
+   "source": {
+    "name": "Wikipedia 'Christmas kettle'",
+    "url": "https://en.wikipedia.org/wiki/Christmas_kettle"
+   }
+  },
+  {
+   "id": "or186",
+   "title": "'텀블러'는 왜 '구르는 것'일까?",
+   "answer": "바닥이 둥글어 세워 둘 수 없던 잔이란 설명이 유력해요",
+   "body": "영어 텀블러(tumbler)는 '넘어지다·구르다(tumble)'에 '-er'이 붙은 말이에요. 옛 잔은 바닥이 뾰족하거나 둥글어 내려놓으면 쓰러졌기 때문에, 다 마셔야 내려놓을 수 있었다는 설명이 사전에 실려 있어요. 지금 영어에선 굽과 손잡이 없는 컵을 두루 가리키고, 우리나라에선 들고 다니는 보온 컵을 주로 말해요.",
+   "kind": "물건·음식",
+   "reliability": "유력한 설",
+   "tags": [
+    "외래어",
+    "말"
+   ],
+   "level": 1,
+   "source": {
+    "name": "Wiktionary 'tumbler'",
+    "url": "https://en.wiktionary.org/wiki/tumbler"
+   }
+  },
+  {
+   "id": "or187",
+   "title": "'캘린더'는 빚 장부에서 왔다?",
+   "answer": "네, 빚을 적던 로마의 장부 이름에서 왔어요",
+   "body": "로마 사람들은 매달 첫날을 '칼렌다이(kalendae)'라 불렀어요. 이날 제관들은 다음 중요한 날까지 며칠 남았는지 알렸고, 빚진 사람은 이날 빚을 갚아야 했어요. 그 빚을 적어 두던 장부가 '칼렌다리움'이었고, 이 말이 프랑스어를 거쳐 영어 '캘린더'가 됐어요.",
+   "kind": "말",
+   "reliability": "정설",
+   "tags": [
+    "외래어",
+    "역사"
+   ],
+   "level": 2,
+   "source": {
+    "name": "Wikipedia 'Calends'",
+    "url": "https://en.wikipedia.org/wiki/Calends"
+   }
+  },
+  {
+   "id": "or188",
+   "title": "'초콜릿'은 어느 나라 말일까?",
+   "answer": "중앙아메리카 원주민 말에서 왔지만 뿌리는 설이 갈려요",
+   "body": "초콜릿은 스페인 사람들이 중앙아메리카에서 가져간 말로, 스페인어 기록에는 1570~1580년대 무렵부터 보여요. 흔히 아즈텍 말 '쇼콜라틀'이라고 하지만, 옛 기록에서 그 음료는 '카카와틀(카카오 물)'로 나와요. 요즘은 나와트어 '치콜라틀'에서 왔다는 설이 힘을 얻는데, 그 뜻이 '카카오 젓개'인지는 아직 맞서고 있어요.",
+   "kind": "물건·음식",
+   "reliability": "여러 설",
+   "tags": [
+    "외래어",
+    "음식"
+   ],
+   "level": 2,
+   "source": {
+    "name": "Wikipedia 'Chocolate' (Etymology)",
+    "url": "https://en.wikipedia.org/wiki/Chocolate"
    }
   }
  ]
