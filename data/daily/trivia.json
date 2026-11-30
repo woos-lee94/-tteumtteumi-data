@@ -1,7 +1,7 @@
 {
  "category": "trivia",
  "label": "오늘의 상식",
- "updatedAt": "2026-11-29T04:39:00+09:00",
+ "updatedAt": "2026-12-01T04:36:00+09:00",
  "items": [
   {
    "id": "tv01",
@@ -2854,6 +2854,64 @@
    "source": {
     "name": "Wikipedia 'Sodium-vapor lamp'",
     "url": "https://en.wikipedia.org/wiki/Sodium-vapor_lamp"
+   }
+  },
+  {
+   "id": "tv190",
+   "title": "펭귄은 북극에도 살까?",
+   "answer": "아니에요, 거의 모두 남반구에만 살아요",
+   "body": "펭귄은 18종 안팎인데 거의 모두 남극과 남아메리카·아프리카·오스트레일리아 둘레 등 남반구에 살아요. 가장 북쪽에 사는 갈라파고스펭귄만 적도 근처, 살짝 북쪽까지 올라가요. 그래서 북극곰과 펭귄이 함께 노는 그림은 실제로는 볼 수 없는 장면이에요.",
+   "tags": [
+    "동물"
+   ],
+   "level": 1,
+   "source": {
+    "name": "Wikipedia 'Penguin'",
+    "url": "https://en.wikipedia.org/wiki/Penguin"
+   }
+  },
+  {
+   "id": "tv191",
+   "title": "우리 몸에서 가장 큰 기관은?",
+   "answer": "몸 전체를 감싸고 있는 피부예요",
+   "body": "기관이라고 하면 심장이나 간을 먼저 떠올리지만, 피부도 여러 조직이 모여 몸을 지키고 체온을 맞추는 어엿한 기관이에요. 몸 겉을 빈틈없이 덮고 있으니 크기로는 단연 으뜸이에요. 겉껍질인 표피에서는 날마다 낡은 세포가 떨어져 나가고 새 세포가 채워서, 대략 한 달이면 겉피부가 새것으로 바뀌어요.",
+   "tags": [
+    "몸"
+   ],
+   "level": 1,
+   "source": {
+    "name": "Cleveland Clinic 'Skin'",
+    "url": "https://my.clevelandclinic.org/health/body/10978-skin"
+   }
+  },
+  {
+   "id": "tv192",
+   "title": "토끼는 왜 자기 똥을 먹을까?",
+   "answer": "영양이 가득 든 특별한 똥을 다시 먹는 거예요",
+   "body": "토끼는 두 가지 똥을 눠요. 흔히 보는 동글동글 마른 똥과, 맹장에서 미생물이 풀을 발효해 만든 끈적하고 말랑한 '맹장변'이에요. 맹장변에는 비타민 B와 단백질이 많아서, 토끼는 이것을 엉덩이에서 바로 받아 씹지 않고 삼켜요. 먹은 풀에서 영양을 한 번 더 뽑아내는 셈이에요.",
+   "tags": [
+    "동물",
+    "몸"
+   ],
+   "level": 2,
+   "source": {
+    "name": "Wikipedia 'Cecotrope'",
+    "url": "https://en.wikipedia.org/wiki/Cecotrope"
+   }
+  },
+  {
+   "id": "tv193",
+   "title": "북극성은 왜 늘 같은 자리에 있을까?",
+   "answer": "지구 자전축이 가리키는 곳에 거의 딱 놓여 있어서예요",
+   "body": "지구가 자전축을 중심으로 돌기 때문에 밤하늘의 별들은 그 축의 연장선 둘레를 빙글 도는 것처럼 보여요. 북극성은 이 점에서 1도도 안 떨어져 있어 거의 움직이지 않아요. 다만 자전축도 약 2만 6천 년에 한 바퀴씩 천천히 돌아서, 먼 훗날에는 직녀성이 북극성 노릇을 하게 돼요.",
+   "tags": [
+    "우주",
+    "과학"
+   ],
+   "level": 2,
+   "source": {
+    "name": "Wikipedia 'Polaris'",
+    "url": "https://en.wikipedia.org/wiki/Polaris"
    }
   }
  ]

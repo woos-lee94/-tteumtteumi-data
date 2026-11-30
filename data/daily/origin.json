@@ -1,7 +1,7 @@
 {
  "category": "origin",
  "label": "알고 보면 유래",
- "updatedAt": "2026-11-29T04:39:00+09:00",
+ "updatedAt": "2026-12-01T04:36:00+09:00",
  "items": [
   {
    "id": "or01",
@@ -3189,6 +3189,74 @@
    "source": {
     "name": "Wikipedia 'Chocolate' (Etymology)",
     "url": "https://en.wikipedia.org/wiki/Chocolate"
+   }
+  },
+  {
+   "id": "or189",
+   "title": "첫 크리스마스카드는 언제 나왔을까?",
+   "answer": "1843년 영국 런던에서 처음 만들어 팔았어요",
+   "body": "1843년 영국 런던의 헨리 콜이 화가 존 호슬리에게 그림을 맡겨 성탄 인사를 담은 카드를 찍었어요. 두 번에 걸쳐 2,050장을 만들어 한 장에 1실링씩 팔았고 그해에 다 팔렸어요. 카드 속 가족이 아이와 함께 포도주를 드는 장면은 당시 입방아에 올랐다고도 전해요.",
+   "kind": "물건·음식",
+   "reliability": "정설",
+   "tags": [
+    "관습",
+    "역사"
+   ],
+   "level": 1,
+   "source": {
+    "name": "Wikipedia 'Christmas card'",
+    "url": "https://en.wikipedia.org/wiki/Christmas_card"
+   }
+  },
+  {
+   "id": "or190",
+   "title": "산타 빨간 옷은 코카콜라 작품?",
+   "answer": "아니에요, 그 전부터 빨간 옷 산타가 있었어요",
+   "body": "흔히 코카콜라 광고 때문에 산타 옷이 빨개졌다고 하지만, 1900년대 초 미국 잡지 '퍽' 표지에 이미 빨갛고 흰 옷의 산타가 실렸어요. 코카콜라는 1931년 화가 해든 선드블롬에게 산타 그림을 맡겨, 발그레한 뺨에 푸근하게 웃는 모습을 널리 퍼뜨렸어요. 색을 만든 게 아니라 인상을 굳힌 셈이에요.",
+   "kind": "관습",
+   "reliability": "속설 바로잡기",
+   "tags": [
+    "관습",
+    "명절"
+   ],
+   "level": 2,
+   "source": {
+    "name": "Wikipedia 'Santa Claus'",
+    "url": "https://en.wikipedia.org/wiki/Santa_Claus"
+   }
+  },
+  {
+   "id": "or191",
+   "title": "'뱅쇼'는 무슨 뜻일까?",
+   "answer": "프랑스어로 '따뜻한 포도주'라는 뜻이에요",
+   "body": "뱅쇼(vin chaud)는 프랑스어 '뱅(포도주)'과 '쇼(뜨거운)'를 합친 말이에요. 붉은 포도주에 계피·오렌지·꿀 등을 넣어 데운 것으로, 알프스 지방의 겨울 음료로 알려졌어요. 독일에서는 '달아오른 포도주'란 뜻의 글뤼바인이라 불러요. 포도주에 향신료를 넣어 데워 마신 기록은 2세기 로마까지 거슬러 올라가요.",
+   "kind": "물건·음식",
+   "reliability": "정설",
+   "tags": [
+    "외래어",
+    "음식"
+   ],
+   "level": 1,
+   "source": {
+    "name": "Wikipedia 'Mulled wine'",
+    "url": "https://en.wikipedia.org/wiki/Mulled_wine"
+   }
+  },
+  {
+   "id": "or192",
+   "title": "'샴페인'은 원래 땅 이름이었다?",
+   "answer": "네, 프랑스 샹파뉴 지방 이름에서 왔어요",
+   "body": "샴페인은 프랑스 북동부 샹파뉴(Champagne) 지방에서 만든 거품 포도주를 부르는 이름이에요. 지방 이름은 '들판'을 뜻하는 라틴어 캄푸스에서 갈라져 나온 말로, 너른 평야라는 뜻이에요. 1891년 마드리드 협정 뒤로 이름이 보호받아, 유럽연합에서는 이 지방 거품 포도주만 샴페인이라 부를 수 있어요.",
+   "kind": "말",
+   "reliability": "정설",
+   "tags": [
+    "외래어",
+    "지역"
+   ],
+   "level": 1,
+   "source": {
+    "name": "Wiktionary 'champagne'",
+    "url": "https://en.wiktionary.org/wiki/champagne"
    }
   }
  ]
