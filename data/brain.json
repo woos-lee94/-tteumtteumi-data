@@ -1,120 +1,7 @@
 {
- "updatedAt": "2026-12-02T02:45:00+09:00",
+ "updatedAt": "2026-12-03T02:07:00+09:00",
  "note": "최상 난이도 두뇌 게임. 정답은 글자로 넣지 않고 확인값(h)만 두고, 풀이(x)는 맞힌 사람만 열려요.",
  "items": [
-  {
-   "id": "b261102a1",
-   "date": "2026-11-02",
-   "slot": "am",
-   "n": 1,
-   "kind": "논리",
-   "title": "다섯 번의 헛짚기",
-   "text": "서로 다른 숫자 네 개(0~9)로 된 비밀번호를 맞히려고 다섯 번 눌러 봤어요. 누를 때마다 ●와 ○의 개수를 알려 줘요.\n●: 숫자도 자리도 맞은 개수\n○: 비밀번호에 있는 숫자지만 자리가 다른 개수",
-   "clues": [
-    "6104 → ●1 ○1",
-    "2478 → ●0 ○2",
-    "4092 → ●0 ○2",
-    "5683 → ●0 ○2",
-    "9706 → ●1 ○1"
-   ],
-   "ask": "비밀번호는 무엇일까요?",
-   "input": "number",
-   "hint": "○만 둘씩 나온 세 번의 시도에 어떤 숫자가 겹쳐 나오는지부터 따져 보세요.",
-   "h": "fcb2b9914858d29e2bcf3a50f31ed5b89d430a2c1d67ba2837603bd083258125",
-   "x": "K3Pf4mQVc8sWrS618DM/6l2vkYX9D7d4zFx0dp7WSbJrfv7w/Lb5j1NG574pyt6gZMSdmW4/7CNIMhVA+z7EtyHI+k/GGGlNHdMp0Vi4Zhuo02oaZwY91WkeZF+YxfmNIfcVvRA1dh8Xbfk2k5V4SaRLE9Pg7hES9p5e8gAE41a8OlTJ91KJ0iJg0VDIx873CJCuF0deLiO8w/dwpTmgDP5oh8svAGF3As6LXB6d6ycTR9pO4fh8FqGBQ8m5p3UkkS622a40SHkVz1WBUKDGGuRgnLRCvUXYvLesKOIaha7dr+P/IDQUhBIVQqvc0xb5CEQSKxeUlPVGum1pdFQw1TQIuNWZCJlnyErxmeyphK6C1shXgA8ahn2Dzx23A0w1U3f0e/4LdJDLWEHOD4DUgegcNbgHDDhWiblc23kIkJYIq2T8bDcIYaubovBKoIjYXluAqDXHMJ8K1gN4rfBVZUcNCAkp2OcP/FBq4AaDkOixHJfTJnOsSlS3Hz9FxLRBeQ==",
-   "level": 5
-  },
-  {
-   "id": "b261102a2",
-   "date": "2026-11-02",
-   "slot": "am",
-   "n": 2,
-   "kind": "수리",
-   "title": "삼각형이 안 되는 막대",
-   "text": "길이 120cm인 막대를 남김없이 여러 조각으로 잘라요. 조각의 길이는 모두 cm 단위 자연수이고, 같은 길이의 조각이 있어도 돼요.\n단, 어느 세 조각을 골라도 삼각형을 만들 수 없어야 해요. 세 조각으로 삼각형을 만들 수 있다는 것은 가장 긴 조각이 나머지 두 조각의 합보다 짧다는 뜻이에요(합과 같으면 삼각형이 안 돼요).\n이 조건을 지키면서 조각 수가 가장 많아지게 자르려고 해요.",
-   "ask": "그렇게 자를 때, 가장 긴 조각은 적어도 몇 cm일까요?",
-   "input": "number",
-   "unit": "cm",
-   "hint": "먼저 조각을 짧은 것부터 늘어놓고 조각이 최대 몇 개인지 정한 다음, 남는 길이를 어디에 보태야 맨 끝 조각이 덜 커지는지 따져 보세요.",
-   "h": "0d9c901ab0a92e030807efaf23dc74a873d0281b6b63ced8031e2ff081b525cd",
-   "x": "kDzOlgOYuZAHC/lZ16Gsf/gvuWDNuEm2M3FKsrp0RbWyAbCNOwIh88uoTifO7PfrdmP7Uwql+cDBLcb52VGY4pWYXCdcExMdsobHqJnu9zMfnLA97odifKgU4lTtKtxUzeFsY9iVa2Bmj8zy+C+VGU170XKxwgDt7uVc4K6YkANWuCcxoYoNCyYdVYEC3lhY+ywn/i81szeldVRmu4g1V5oVYK94p3xRa8lkOcMveq3huulN+tf2Jd+7vvMI35c8dYKkwR2DB8sjQuOwX1PqNVFmcZoxpX37tQC7TxpyEUsiKscqsbXThlkz5c3cOzhJ4MxqRnzLqB872Ipptx+flAuBYBGYccI7GxbvndBTnb5ArzR28DdzaE1+A0ZOA988LDKCS2AZZR3N3m0HDob5u76D6ZwVAvcutET180/ES9G081dhpnaeoSKxv30aHbuYnzcrRhKmlFrEnrwfdzhBCHuA2Sblep04gGwwtRtvI/D4PLN/TQC0yonfrg58/k3pBsRFYZ0h+eNc5p75/IiLE0MSmDVzkyBHyhUUYGLeds7uinbynpOsQ5Zvk8k/HZ4En+t+tLoCTAwUtvXY3E6N+XOWC51JYqbZxqeV6fYNwd2IYdKLMI86zqGoSZOS2k1BkuVm/nJbyDS8AVTpcOsYuAhVFn/Spe/Zz2XD6R7M3ulVOOxSbSL6rNPIkdXrCNtMc9qUhDHgqYfkYKT+QSD+MusH0RjGuQnlVw5i7AL94D2+pOF7WCQ6krtlUUHVQDS5Wfm5EsulH4+/",
-   "level": 5
-  },
-  {
-   "id": "b261102a3",
-   "date": "2026-11-02",
-   "slot": "am",
-   "n": 3,
-   "kind": "암호",
-   "title": "거울 속 짝꿍",
-   "text": "영어 낱말을 한 가지 규칙으로 바꿨어요. 규칙은 모든 낱말에 똑같이 쓰였고, 여기 나오는 낱말에는 같은 글자가 두 번 나오지 않아요.\nPLANET → ENTLPA\nCHAIR → IHRCA\nWOLF → FLOW\nTIGER → EIRTG",
-   "ask": "같은 규칙으로 DOLPHIN을 바꾸면 무엇일까요?",
-   "input": "text",
-   "hint": "바꾼 결과에 쓰인 글자를 원래 낱말의 글자와 견주어 보고, 어떤 글자끼리 서로 자리를 맞바꾸는지 보세요.",
-   "h": "575c5227177fd13c459a2a195c7f5944e0b040d8538ab49c7289792c69818d48",
-   "x": "FM4T3aHx0eovcdgcLQC4Fo91Bvbvo3+UpYt98C3Mg16tpJjyDdJoBeeqPS9KiYunx+UQ/dgVQNx0CPlS20gmHjgUiMxBhLqe+rxRpvkNTCA7Dqxpl52N2I6yKCa5CHcInVmCJMGYiW+x6TbFjSKvrDm/IuD2rWesgFCJZkm+3QKIw55XW3kBE+Xd1M2zvJhaufhMAyBWSZGTyW45zGstOYF+M2o9yIWZiETy0MO0MoAqHa4ufo6856XYcVX7/dCe5VmYtEZszZSec9Wvh7Doe58m/9sCPmn31kkFeESQAwUCBUofHOhFyegLL/Mr/VvYxuxyOPJyUDbBtgjMkPGZ0pLY0tE17qmjQHV7bqMfz+uYaEkPdZFGoDBudsc2wH8LtqnNLDf7ymGH3sbFU9rSQVR50mx7iqdpTP2ItiA5596D2GXVVfFXVykb8jQTsxE9d9yUsokF756YJxs=",
-   "level": 5
-  },
-  {
-   "id": "b261102p1",
-   "date": "2026-11-02",
-   "slot": "pm",
-   "n": 1,
-   "kind": "참거짓",
-   "title": "이틀씩 거짓말하는 셋",
-   "text": "민준·서연·지호는 저마다 일주일 가운데 이어진 이틀 동안은 거짓말만 하고, 나머지 닷새는 참말만 해요. 셋이 거짓말하는 날은 하루도 겹치지 않아요. 요일은 월·화·수·목·금·토·일 차례로 돌고, 일요일 다음 날은 월요일이에요. 같은 날 셋이 이렇게 말했어요.",
-   "clues": [
-    "민준: \"어제는 토요일이었어요.\"",
-    "서연: \"모레 민준은 참말하는 날이에요.\"",
-    "지호: \"어제는 우리 셋 모두 참말하는 날이었어요.\"",
-    "지호: \"어제 민준은 참말하는 날이었어요.\"",
-    "민준: \"내일 지호는 참말하는 날이에요.\""
-   ],
-   "ask": "월=1, 화=2, …, 일=7로 바꿔서, 오늘 요일의 번호와 셋이 모두 참말하는 요일의 번호를 차례로 이어 쓰면 어떤 수일까요?",
-   "input": "number",
-   "hint": "거짓말하는 날 여섯 개가 겹치지 않으니 셋이 모두 참말하는 날은 딱 하루예요. 지호가 오늘 거짓말하는 날인지부터 나눠 보세요.",
-   "h": "21b6614011fa1085275617c425b60c500151c9df9dfeee6a965ca7f2a6d2f72f",
-   "x": "VU41RQD+cZ/k7Zm1xuvp2TMYiDD1DqjKWmlKArQX2dh+TphZ9rmL3H3fv6MA3QqeJ1UR8HdiA2CuwdCnzbb2f75KTBmKij60nmlz/W0RNjzwhGUdDhWMddRo8rvaIRmd96DxuyF9xf3Aa/Z1r6oWhY/fxeKlRMe2AhebocHcDyKwW2cW+cayTK1xtREv0gSajimVkULRaRUcTM+SwbXELga9Uo8WrFTdVJewFII2zJWiyF2WkjxrKOk+A2d0dBarW+VcWr4ZzehjFzNAZQiSz0UlpBFHCmgoG5rZJCRUATskO+4yKXc8ZU3oNcABh5pr9rW0Cvs6RU1/y/40ibcXa9DGxhcR1LrjdvhIFQSpThk2tT7TafppUkAJ6jjvV7ECZs67G4vhrA3/m33PHiHsU2K0GpqRy1qXOeaaa/WkkHjj36aqk98y+/K7pPLYcn5VO2bGB1L+MTZKXWyLTrVD1LaSt4xsJjWMs+20fItSf4qoJwEAMFQMigFSeN7ReS5OMduF7uOUx5m99Unzu0mcxQsDukmU3kx+MASrGRMv0oainHoB21vXjSMkRzPWGxk/WatC7t15w7dG77rdAgedAiyl0ocVrmlE+F3VaK7zfTv1HnOa5Gi7YOQeKTWXOnUMstXOp2WGiEIQaLyyR6eoTuJbAGBadTUskNXQOE1wBfDg96EAtAlhZIy9rw/w7oab4JFtJYIfn117bZ3Q683kzR+9mzEp3up6NnLte+P3zCUmXqDl59TI59ZwwNm7JJ7xFvxfLwIjpVswRR9wvwZX8u4p2r1EG0uG07CiJVjkuYk=",
-   "level": 5
-  },
-  {
-   "id": "b261102p2",
-   "date": "2026-11-02",
-   "slot": "pm",
-   "n": 2,
-   "kind": "수리",
-   "title": "추 다섯 개의 저울",
-   "text": "양팔 저울과 추 다섯 개가 있어요. 추의 무게는 g 단위 자연수이고 다섯 개 모두 달라요.\n물건은 한쪽 접시에, 추는 다른 쪽 접시에만 올려요. 그런데 한 번 잴 때 추는 1개나 2개만 올릴 수 있어요(3개 이상은 안 돼요).\n추의 무게를 잘 정해서 1g, 2g, 3g, …처럼 1g부터 N g까지 모든 자연수 무게를 하나도 빠짐없이 잴 수 있게 하려고 해요.",
-   "ask": "N은 가장 크면 얼마일까요?",
-   "input": "number",
-   "hint": "추 1개·2개로 만들 수 있는 무게가 모두 몇 가지인지 세어 상한을 잡고, 그 상한이 왜 안 되는지 작은 무게부터 따져 보세요.",
-   "h": "f1848b754aedb4d575ad28d4165bdc69515ab308e1b938fc0f08f8c18a0a4a26",
-   "x": "+0unETf9gisSXQZv5KAnjgQ8e9gCLwIHCWyCQjAeZxJt8KMoLmzprWNfDvpvxxLlrga6xSAq9hvYTmk+EFxwOaE4ww8kd9gUZ7JRYymm+lQ8gXB2+1VIy7daNU8DlaVwmUKOme4mxFIh9aoLGOXMaY9j3tMSHjejBehPLUxrgiFHOekq6uLzwuQXhiLtoLvCwuU3Nw3W9zN8eyGAdZrgH/2ZtaDvmA/YZaGB7bIa7g+Bmy+6JAQjDDhJ/AlI72us1lzQobmyAVe4SAVFEayFfBI5LP3YAC+qPrtgEEWrx0Ff7H7agG5SFx5WVF3DK0I547eOEoGNSyEizrPNbAEDa3cx4T1Cs9xioRmF7tWXj5kGjQjJtOKhetWCZS9kgXoPOSB0DKzoPOdrJya1XfDf5zy6kt2JQ4BcIN6COHfuu4oynaa4/slkaUkqbnOMiXnq9t4WC0yltNMPiEM88wpctmPYF2nIECleDknpm2SfovrUOuEliNXOJ/zLk4Dxkf9YmreFH8all5+Or5/rM4pgS+XkblCFx3ObXuLm4pAPk77qLzwN/rZ+qEt7GumLpCaENrosYQox8gtcBMLTXXVyY+YA+Uvl2XvMxzcObxMrFNeWzNEkBZKmuAG2JT+gIQ29H3VkWYfgEnao",
-   "level": 5
-  },
-  {
-   "id": "b261102p3",
-   "date": "2026-11-02",
-   "slot": "pm",
-   "n": 3,
-   "kind": "논리",
-   "title": "편의점 이레 당번",
-   "text": "편의점에서 1일부터 7일까지 날마다 딱 한 사람이 일했어요. 일한 사람은 민준·서연·지호·하은 가운데 하나예요(하루도 일하지 않은 사람이 있을 수도 있어요). '날짜 합'은 그 사람이 일한 날의 날짜 수를 모두 더한 값이에요.",
-   "clues": [
-    "누구도 이틀 잇달아 일하지 않았어요.",
-    "민준의 날짜 합과 서연의 날짜 합은 같아요.",
-    "하은이 일한 날마다 바로 다음 날에는 민준이 일했어요(하은은 7일에 일하지 않았어요).",
-    "서연은 하은보다 더 많은 날 일했어요.",
-    "하은과 지호가 일한 날수는 같아요.",
-    "4일에는 서연이나 하은이 일했어요."
-   ],
-   "ask": "1일부터 7일까지 일한 사람을 민준=1, 서연=2, 지호=3, 하은=4로 바꿔 차례로 이어 쓰면 어떤 수일까요?",
-   "input": "number",
-   "hint": "하은과 민준은 늘 붙어 다니니, 하은의 날수가 0, 1, 2일 때를 나눠서 날수 조건과 날짜 합을 함께 맞춰 보세요.",
-   "h": "1535d2eed8cc65b64f93c649c778a04b2b6292f7676e3896dda5f437223a05c5",
-   "x": "RJnfJ0wTrsXIJtpIVu+KgaAcTggh+61YlwryBVMcai3f5PMx9EBOal1/ttvoiZMXG7ai9D1MMfIGPu5lxHj2lznUBaYYzXWH5cIDgSQ6mrCMDwAooz4eOsAhgm4QvrK0OHdhHoZ0itGnn/FdGLFJNGlGtIs5x0Ie10NTsRW70uLVi/lmE6i4iQtfjtRlQIcqi5+okn/TXtv4jAYBcNaAvj/UN2hjojJcVJ7Z2aHLhyRuA8PWLE9YC6XS8VKDwk3Q+CKc4YQ3CQzIRxDVEmBHXVe5sDiDu7wzLzZtiUGBxRiwp78lHYfOHiR7ltqwHKvyDXmAypNk7zORsQzKV/M/sEkaFcEhdwq62lrRxYfpo8EEyqtnxd/pdAPAEWimLAudpNQkz+3/f9+cFLkdj6x/k+MHCe3ex+NPiI5xkzmcW0L8L9y7dBB2t3iRn+hCdGKQYVluo/9SE8W942NusouSkUkofkYnUwOX6os0NdKOf+dJIvfTboI06/heSsGJCdW693hhhdvEWZ1gw9n68T7e0NrwcJ/0zGE6VxLRAr+DtDr5QG0/LRzjJHTJJCg732GskNsDEB6SGQ4CPZkEG2YAQ2cH33QPtotFk72IMfd6c8WJNxbzfTdc9I6PaM0JKTypg22g7nMSiw0QX2OT+ESkki4wHE1VMShcD8NOuP7kRDB2xda3d7SiNqsRZmBgNWoqY7Z8RMvW9kmunPV0FIXchRSXk4ihPQxzKEvT9Odl7+YL9MnzynB2t/QM01jTpmxrmMSLwtFEjUJIIaHtpGWxntnaRYddFKPbsjU7KM/C3rl4N04Zn3lBvftlU3y0xAmD33ctdCsuVpvIibXvb1hHVyZQiSuKIco4vYHXcBzxJCIXDKzuFRPMzqX2UfTJzVE0UZIc",
-   "level": 5
-  },
   {
    "id": "b261103a1",
    "date": "2026-11-03",
@@ -5248,6 +5135,134 @@
    "hint": "돌릴 때 서로 자리를 주고받는 칸들끼리 묶어서 보세요.",
    "h": "c715e40ba889ad70a4a122acb5a7e182cb27e468edee7d3856d4bf6c2e2d02f5",
    "x": "RI2b+JngsrK3+mG8/esloutI1TqSRynInMjj1kikfPj3k8SA2Cl8fDYJr8t4F5mvmjtna3EUtYgVG01rlKs+THqpwf33ficpNIG1sp9Tk9adLk4T4UbWCtrQjdttLYoe6puj/x6LSDEgO1NtkNW8tcqDpnOQ4/gP+nA1UgehZkQKMQ/h5XnaOjC61k7GE1Y4YtBEEnX85ClZU56W4QydGwpb8rvIs5HjiqgE1858jByuRxrD9aB2gYuoFtytU7rTRnDHcDqf74Mto7PCojZgFvhjzVphBriZ7GNfynsO9uZOEGzKruzNIGp6YhjDzM3W2nvQWhkDm8z0gKwCYQBHoPJFGhhvSesRFV8dw9VJEBa1rK7d5Tg+lr0hzyBG1kEjJVnvzyhRgrZ9zpX/louDTmM9r1ek7L7yYa+N/l1P44T6+lU8FFTOL3+eJIewmKtOsscmqAAO59RKU2PIr6WMXJDo5qu7Tm2NMFVvQjzRuTpPSpsBdBDPXAkqVnBVCyJ2p7OjxiPnX61NEYqosUnnQNzsvLwzpgy0jcTsZtpB+j5B2LbwPPZSN82XubwlyPsUqSTMDoDQgToUAilujgLcbXTYOi3+cL38aPAMFxEzozva4Xg+5lA6nKWqvwrt8j0rQ4X6Tc0hW30VEg2YzjabFghJ787WNLcwxEnFV1pIE9S9+gjtfxn2/2uMRNO0CurgKCmy9bBFVkTxZRSivahDi5e1jOf3w2Cszw5ZQ8CL/EJTM6MGKHE1CjU8c8j66f1TjNB0WsfRDxqNCn3fzwQnZ29IGIFx6d6v3qmxyjfHggGfz2NybH1v364Q3MESmz1BYqgkgFSJQY8BsrHm8/ZZGTqmUZLLh8qSkso=",
+   "level": 5
+  },
+  {
+   "id": "b261204a1",
+   "date": "2026-12-04",
+   "slot": "am",
+   "n": 1,
+   "kind": "암호",
+   "title": "쌓여 가는 글자",
+   "text": "영어 낱말을 한 가지 규칙으로 바꿨어요. 규칙은 모든 낱말에 똑같이 쓰였고, 바꾼 결과도 글자 수가 같아요. 알파벳 순서는 A=1, B=2, …, Z=26이고, Z 다음은 다시 A예요.\nBIRD → FOGK\nMOUSE → RGBUZ\nFOREST → LASXQK",
+   "ask": "같은 규칙으로 WINTER를 바꾸면 무엇일까요?",
+   "input": "text",
+   "hint": "첫 글자가 밀린 칸 수부터 낱말마다 견주어 보고, 둘째 글자부터는 바로 앞에 바뀐 글자를 눈여겨보세요.",
+   "h": "3ef8361982d3355a2ffa64cdb2639ede2b11699756ee859b35389956b463f1ac",
+   "x": "ArCgkiMX0fuyjTsVqmj41B6PR+MGzX+pqDaDVPWMCsAAGEn4AcAGtdDqrWYmPbJO46HFXDV3hBNy64nPK3hNRffqwC8vrun2ZCQDY937VKjmPwPpJeNMWRXaCgnqvMC0YoFABMIQJsNDMpbS8v4gQcw7mn1eOj0PR+TppN9XjfvL1BdbbwCKlt5C+NFLNN3cSwoaoZzycjJ0aU6k0LGOhdGzk7ROrQvYOT3xDfvy93CubY3KQaqzMf9msisOC43/bsnnQ+rIPBYEppBGuK5YiwaLSw2m/DZxzXlDZuEzeqQbP3KTBoc8MbUPI7160Ez9eIpxSNB2pKlM80wW5By/YtWNUwvtpsbuJsS2e0IJBhNw1Nroj4TxBIDbi2Fse7jDxr0YeakFKlUfb115dNi9ttW23RE1QWdtniJG53Z1oGMs4HLqle2oEuLFg8FyLkgVJsemzLsf0OtAJIFRK9dmg1P9sF+nVLQJjO+sBB+cUo6Efzrle8XSYkPSkmmHu6YkKG5dVSoQaoqs6/2zCH+rhV/r+q/O9MggXwkrd39nfNkEg/tfzNP42FK39xdwWCbxGFsAqTX6YyGfrSNEeJoOIpHpDQ1Gluqp9lP2wKr3C0PE6k0=",
+   "level": 5
+  },
+  {
+   "id": "b261204a2",
+   "date": "2026-12-04",
+   "slot": "am",
+   "n": 2,
+   "kind": "논리",
+   "title": "일곱 명의 마니또",
+   "text": "1~7번 일곱 사람이 마니또 놀이를 해요. 저마다 자기 말고 다른 한 사람을 몰래 챙겨 주고, 일곱 모두 딱 한 사람에게서 챙김을 받아요.\n아래에서 'A번을 챙기는 사람'은 A번을 몰래 챙겨 주는 사람, 'A번이 챙기는 사람'은 A번이 몰래 챙겨 주는 사람이에요.",
+   "clues": [
+    "누구도 자기 번호와 1 차이 나는 번호의 사람을 챙기지 않아요.",
+    "1번을 챙기는 사람의 번호는 1번이 챙기는 사람의 번호보다 커요.",
+    "3번을 챙기는 사람의 번호와 3번이 챙기는 사람의 번호를 더하면 13이에요.",
+    "6번을 챙기는 사람의 번호는 6번이 챙기는 사람의 번호보다 작아요."
+   ],
+   "ask": "1번부터 7번까지 저마다 챙기는 사람의 번호를 차례로 이어 쓰면 어떤 일곱 자리 수일까요?",
+   "input": "number",
+   "hint": "3번의 단서에서 3번 둘레의 두 사람을 먼저 좁히고, 1 차이 금지로 저마다 챙길 수 있는 번호를 적어 두세요.",
+   "h": "7a5a0a0bdbf7488cc3f35b086c5b658418769991f82b023a0d8d701147bfb685",
+   "x": "QjQN+/SupSOQIqaqzlfqDsbOMocQ1p8gefFYMzmqEShbsgUVVaGiEEmu23eUQJ2iZgIF6vpra6KVrcNhPP9Q00pl9WdwFwFrW5Ax/VZe7YLRpyvZe+6JMIY6uhBKbUmtPjstSAEcdgVNdSq+tikdRuvehCspQxQvLH1r7U/jkbSKiSIiw/si9YluQjB0Nl0SXHDVLz+pKhWcAXh5hXoRRiT4Kqq/u0Zrmq6ys8UytCkCASxmd6qVz7Q3Bds9EicEckWJYde1hneBASYyQUxJPkmakgmCc3gFBtFkmxNSVU/07q8syhQy/a7p0ie6OnBtd2AzpOoZ4+/uCQq6kNurmlg29r1RI3ijd932TeW5bP7/Aca5iFSC7OVH4LM2S76HO+UQjS6CntS7QJ6CqJqotE5gsTHcZT1uNLfufAEpKN8xneMfTIkBtpxFD6TQjyCVYAa9n/iaWuZwBo15PdoMtKlsYKzd24Ha3NUkMSBR/n+vlb9T66PjRD/6boDmsonVthNhHyl5vAPHejQcL1GRUYtOUfkzk0jLCdHm9XD8UleKS2abPSa9wKLipH28VCnSp8EmkVZ+UIYJHMjoRDl+5RnnSEKU3TO3Lm7eZFzmDMEBXqjBuMkt5PutwaaZoWqS48cM63tcYLGln88TXxkzfF3Zz/DRaPjQttbXP9VtLkJ3vTdYibq+3/LW0zwmLhWCO676fTx27zQb9xDVZYtywRa6+TznQ3+ZMF1TdtZDPeWjwQmWLiYivxVN3DYDuiuAryfwsBI/Ul+5BE/oYtkAjGAwsfXZ0sudiUxePKLM8eUT7cz2YIUUCmKTsR/EVSPVZmRIybX/rIPA6tw9KfkvNCWYfw==",
+   "level": 5
+  },
+  {
+   "id": "b261204a3",
+   "date": "2026-12-04",
+   "slot": "am",
+   "n": 3,
+   "kind": "기호",
+   "title": "뒤집어 겨루는 줄",
+   "text": "칸마다 ●▲■ 가운데 기호 다섯 개가 한 줄로 있어요. 가로줄마다 셋째 칸은 첫째 칸과 둘째 칸으로, 세로줄마다 셋째 칸은 첫째 칸과 둘째 칸으로 만들어요. 가로와 세로 모두 똑같은 한 가지 방법이에요.\n셋째 칸의 기호 하나는 첫째 칸의 기호 하나와 둘째 칸의 기호 하나만으로 정해지는데, 어느 자리끼리 짝을 짓는지는 찾아야 해요(짝짓는 방법은 어느 줄에서나 같아요).",
+   "grid": [
+    [
+     "■●▲■●",
+     "●■■■■",
+     "■■▲■●"
+    ],
+    [
+     "●▲●▲▲",
+     "▲●▲▲●",
+     "●▲●●▲"
+    ],
+    [
+     "▲●●▲●",
+     "●▲▲■▲",
+     "?"
+    ]
+   ],
+   "ask": "?에 들어갈 것은 무엇일까요?",
+   "input": "choice",
+   "choices": [
+    "●●●▲●",
+    "▲■●▲●",
+    "■▲●■●",
+    "▲●▲▲●",
+    "●▲●■▲"
+   ],
+   "hint": "같은 자리끼리 짝지으면 어긋나는 곳이 생겨요. 짝을 바꿔 보고, 두 기호가 다를 때 어느 쪽이 남는지 적어 보세요.",
+   "h": "b3d7ef82b00a7761ee16ebfa267319ab75fdafe3630a42f0069b0bda56886a71",
+   "x": "IGqVnAqaENGFLPq2YzA4MBYiDbeG6DdJKk78gvbnnjm7f0e7Q3TMIDRrgiH0rBYeQ+Uoj0JA6+ImsAj6zh+XeyLjXJbtuA4qd8mRzKeJnY3gFQuopv+0GXflN/c8FKQUc07gu2WphxMM5BDtpOfDB4i0UJ/cKN/08fUoIb81Vc0uFaxJUCAGxdr41rHcSrp0RHy6n/mZfKwGUCwwLBma3YL4xBjUwOCrEx6ubbVhLL7O5Yma9qSZeBXwZWm/6wZnFcmrAhpFJ+pyZW62o2m6GmQYBnsOcc+GZEHJVYAEyWrlSbZ21xyExdG7J/UTr2kyEbGICdVi7qB/cZWpzEIJdAk2U4Rs940jkoRlYPOBRkngsvtHeOUDQTA2zo9ABhWDwOn+9/WPsOMmZ5cXpWuLgGLkJsSiULODeoJsM8d+j8TIVyIGkusoDuRvC9MA2jCTLkGk5hKUD6dAHwWoXzIuDsLqYWFXSAtCLANhegsvIm0yMEcSr73/HvlkEJuMTu1I52QO+J+y5Cd+wUki6RQduh2v0SzFVBQYnZk3wCJgZSJxpo95q61ucKGBhBkn3sViwFeAnyBDMin735QMQ5uRzxEFFpF001ThWzU26EfTy2c0onj5ry1oJd8vtjnZhMvOPbbCucziLZIqZEZi",
+   "level": 5
+  },
+  {
+   "id": "b261204p1",
+   "date": "2026-12-04",
+   "slot": "pm",
+   "n": 1,
+   "kind": "참거짓",
+   "title": "숨긴 수와 다섯 말",
+   "text": "선생님이 1부터 50까지의 자연수 가운데 하나를 골랐고, 1~5번 다섯 사람은 그 수를 알아요. 저마다 참말쟁이(두 마디 모두 참)이거나 거짓말쟁이(두 마디 모두 거짓)예요. 거짓말쟁이가 몇 명인지는 몰라요.\n'제곱수'는 1, 4, 9, 16처럼 어떤 자연수를 두 번 곱한 수예요. 한 자리 수의 십의 자리 숫자는 0으로 봐요.",
+   "clues": [
+    "1번: 그 수는 짝수예요. 그 수는 제곱수예요.",
+    "2번: 그 수는 3의 배수예요. 1번은 거짓말쟁이예요.",
+    "3번: 그 수는 30보다 커요. 거짓말쟁이는 딱 2명이에요.",
+    "4번: 그 수의 일의 자리 숫자는 십의 자리 숫자보다 커요. 2번은 참말쟁이예요.",
+    "5번: 그 수를 4로 나누면 나머지가 1이에요. 거짓말쟁이는 딱 3명이에요."
+   ],
+   "ask": "선생님이 고른 수는 무엇일까요?",
+   "input": "number",
+   "hint": "2번과 4번의 둘째 마디로 1·2·4번의 관계를 먼저 묶고, 3번과 5번이 동시에 참일 수 있는지 보세요.",
+   "h": "533fd2fd47760070fbad95adc43643a95a276909a5da0f15b4a4086b9d707bcd",
+   "x": "6lk09uQLh4OSwqrL9gJZhQZV0qhRfa5TOA6IRqltGYVLY0/ioobUes8bgBXqqwFW9bFi82PFuLPDA9Q7Og3O4+DIGAT0g0eKl+FLfeFRO6Y+JHpEjA4Haob/4oEVuDyxELYYja5ge+XMzlMmK5BjOCFbYLU9RHz6jpETYq3XaostuDXSfGgJYypTQ8k0lwIErNKU0J3rwub2kJTYmrvYePhFDsuxPhEpAseqR01SakhZdZyXJ5JtQrlEpgqAM/YK6E1J6FjzvwK0udOD96lu40lhLFmttcV9kU96em2t+UtO8XyAtBLBN8+brPITKIoFj5bW/vq/QpBylxIhnbz0YPh9yMwlE2Mxwm9C4O38JoEyppVKa8EIH4cYKE3uFv578e1ueMvk5uGvXHfpFjXZ8ZG/ua81WPM6tZfBXk2bDhV7ynGkf2mCPi8hbl0xsipYbeXjMoMZ5e5jVWlDdWeCWVSvtCXXTg5mYcZc19YtxPep9uC0psmJiUDmRzDypXz9PAnuq8JyxKeSrSLNpgeYgfDjQE2UG61C2YTiP+kQCLn5X+eo9/9unbWynsXYL9ybZZhrjhG9XeXCVgtvO8Mza3eM9ILSv5tiYMKzVXyrpOCEoOyOchYq37MCR4L//v5umNp4Qi5Mq0WueK7+VQSfyrYigDnArpharBe8srPxK7EXNdIYqLZGTVGJ0WmMaEaAVaEuOF85cfpKdlHmTTwpYNX8YM58JEupMuYSDE5lmnb5pmLDgQiUQbWdheQ2upWypgpnGb8pxgQi2SRgewtLotXZxzPDHyzVZWeeVW7o1jqe3hH6V26MidLtjmayg4BsN/RFnpTbNMLKvZ0OY2NlQe8tHLHPL9C3+lyqqmz0QXL6w0setX/1R/4f9azz0ankA+kaPDMNC8E0X96Rzj3ikyGUFqNlxDaMljwM65bLqUSS0hmKXkcKZVCetPg42bRLkFgs4x0U0aSyeJeHMEY=",
+   "level": 5
+  },
+  {
+   "id": "b261204p2",
+   "date": "2026-12-04",
+   "slot": "pm",
+   "n": 2,
+   "kind": "수리",
+   "title": "둥글게 놓인 동전",
+   "text": "동전 10개가 둥글게 놓여 있고, 시계 방향으로 1번부터 10번까지 번호가 붙어 있어요(10번 다음은 다시 1번). 처음에는 모두 앞면이에요.\n한 번 뒤집기는 이웃한 동전 세 개(예: 4·5·6번, 9·10·1번)를 골라 셋을 모두 뒤집는 거예요.\n1번과 6번만 뒷면이고 나머지 8개는 모두 앞면이 되게 만들고 싶어요.",
+   "ask": "적어도 몇 번 뒤집어야 할까요?",
+   "input": "number",
+   "unit": "번",
+   "hint": "뒤집는 차례는 결과와 상관없고, 같은 세 개를 두 번 뒤집으면 안 한 것과 같아요. 이웃한 두 묶음을 함께 뒤집으면 무슨 일이 생길까요?",
+   "h": "46882c4f132d115ef41c31defa17e98c1df89f5851a97545fe84a32aea38b3ea",
+   "x": "CE6Hjrz/oGfYyvd+jbvCqLmjGHEGzmZjuVELbQ0nD22Wo9A3ueLzP76VvstlCsvczQjf4dinQZQ/LdIpFPNToW5nsJeU9Aa1OKTbwt+fJXThVPFiCpriy5/oG6H+Wr1lFOsP+05OChgSkzEzeIm05l2wx/m+gP6soRePYgwbzr4eIGvZDyn76vX9XXc17eYuNwvVd0Q9Fr1HQmOStU0aDbG4UuQIWP7A7SjJXZdlC6rvIN33tgbEdFXa/9Wu4jpKSWyzGvspixQxwj2u7/izMYVo6vrxH95Q7aM3foKy/qmYuu45nlKBykjObAzv2LAvxdDP1AdLRezEFpAJfyOjBr7oULleWTP2lAHwwK770iKRAsKepAzcWD/RysGdPGNirTVDhkgUQqTStrAROBHd+9ug3/uKY23XkIqe2/NDhiU8ewu/nLppgtiSlfc35OUCDhgU3EraNo3l6Bvw25KC9TzXLnnVyPb8hvpWfoWhPbJE91q4RLxoB/ZQ1WO3bb0Aat2MEmdGoItadMloMEUMzI45t6Fsl0VL4SgHSh36241DCUEpr52FgwqadkDOJNyrimB7HrJymI+loKmc50adAeH99wCa0x8VbFVHhRQSDnxXBh1YXu4DIlwBilyRTsxoBe0PNH3VZOLw+gAabLC+wDV9Yf/PCg3ZqrwupztviVlpiqJIxWgriyuxUyvAp3ycHXgkRWuYqAgfbJQrkl4ZT4p/q2dfNA7bzLI094YSZInBzUTlaX6OuHn4ShSwZckoPlqNTyz54A==",
+   "level": 5
+  },
+  {
+   "id": "b261204p3",
+   "date": "2026-12-04",
+   "slot": "pm",
+   "n": 3,
+   "kind": "암호",
+   "title": "자음만 돌아서기",
+   "text": "영어 낱말을 한 가지 규칙으로 바꿨어요. 규칙은 모든 낱말에 똑같이 쓰였고, 바꾼 결과도 글자 수가 같아요. 알파벳 가운데 A, E, I, O, U 다섯 글자를 모음, 나머지 21글자를 자음이라고 해요.\nPLANET → VPEMIQ\nCABINET → VEPOCID\nSTORM → NSUVT",
+   "ask": "같은 규칙으로 MONSTER를 바꾸면 무엇일까요?",
+   "input": "text",
+   "hint": "모음 자리와 자음 자리를 따로 떼어 보세요. 두 가지 일이 함께 일어나요.",
+   "h": "64bb300efaeb1523c27038cb7fe1384cae22d9dde82709ef56d6ea430033a466",
+   "x": "OYPc7LkAzGsdouKiABbtz0Vx2VraurhBDWGne1iYcOjMlqd4MFY9XPtt1W5tZJ+dAjm8z7JkKg5zISzQb8bfsqDL/T7tvW9DAWtIYsz1ZjVQ1HIRBiGzIVEU8EnLmb3zgC6irVyjaB/h7HinmT03VAXKONilITvCeSsdLMHOMaNoC/YTkyiFjeQc5UKrNQOJaaYmLf8coPpLcBXhEPpBxW2cGT5F6W5Phaq5waqbP1rLQx0v9tCO3PMZ4eVlCjw+76R+ddHZeAwKMMWkw4+Yoet4tcygUF+UKUhXqJp+gweEipgBI+MfAewcMiIDc7NK6exmLurMywYconwtBc8Tn8OlV2g3jazVGTs1132/QkFMnSI6Otmm28irV89KlNARj4g6ibID+0JoaHesQ+VyxQyUkuWmFNC+ghoDD8BUUf4rm13urRRS4XuImBWPIkiFrax8NtIw/sh7JmT0D5xSnfIik0+6AW24FcfrXLekbs1Hnh9wsysOIBUjnTAzlu/DH1fvuIf7xq2petguubv/A2dPfKsajWyU+KHrI8T5ySY3NpLhlGojbfpoeKWJrSq4F0KsSiotEVF5jszyq42ysOIuWRYb",
    "level": 5
   }
  ]
