@@ -1,7 +1,7 @@
 {
  "category": "origin",
  "label": "알고 보면 유래",
- "updatedAt": "2026-12-01T04:36:00+09:00",
+ "updatedAt": "2026-12-03T04:36:00+09:00",
  "items": [
   {
    "id": "or01",
@@ -3257,6 +3257,91 @@
    "source": {
     "name": "Wiktionary 'champagne'",
     "url": "https://en.wiktionary.org/wiki/champagne"
+   }
+  },
+  {
+   "id": "or193",
+   "title": "'크리스마스'의 '마스'는 뭘까?",
+   "answer": "'미사(mass)'예요, '그리스도의 미사'란 뜻이에요",
+   "body": "크리스마스(Christmas)는 옛 영어 '크리스테스 매세(Cristes mæsse)'에서 왔어요. 크리스트(그리스도)에 '~의'를 뜻하는 말이 붙고, 매세는 성찬을 드리는 '미사'예요. 그래서 '그리스도의 미사', 곧 예수의 탄생을 기리는 미사라는 뜻이 그대로 명절 이름이 됐어요.",
+   "kind": "말",
+   "reliability": "정설",
+   "tags": [
+    "외래어",
+    "명절"
+   ],
+   "level": 1,
+   "source": {
+    "name": "Wiktionary 'Christmas'",
+    "url": "https://en.wiktionary.org/wiki/Christmas"
+   }
+  },
+  {
+   "id": "or194",
+   "title": "구두쇠를 왜 '스크루지'라 할까?",
+   "answer": "디킨스 소설 속 지독한 구두쇠의 이름이라서예요",
+   "body": "1843년 영국 작가 찰스 디킨스가 펴낸 소설 『크리스마스 캐럴』의 주인공 에버니저 스크루지는 돈밖에 모르는 노인이에요. 크리스마스이브에 유령들을 만나 마음을 고치는 이야기가 널리 사랑받으면서, 그의 성이 영어에서 '구두쇠'를 뜻하는 보통 말이 됐어요.",
+   "kind": "말",
+   "reliability": "정설",
+   "tags": [
+    "외래어",
+    "말"
+   ],
+   "level": 1,
+   "source": {
+    "name": "Wikipedia 'Ebenezer Scrooge'",
+    "url": "https://en.wikipedia.org/wiki/Ebenezer_Scrooge"
+   }
+  },
+  {
+   "id": "or195",
+   "title": "'우거지상'의 우거지는 그 우거지?",
+   "answer": "네, 배추 겉대 우거지에 얼굴 '상(相)'이 붙었어요",
+   "body": "표준국어대사전은 우거지를 '푸성귀를 다듬을 때 골라 놓은 겉대'로 풀이하고, 우거지상을 '우거지+상(相)'으로 나눠 보여 줘요. 떼어 낸 배추 겉잎처럼 쭈글쭈글 구겨진 모습에 얼굴 생김새를 뜻하는 상(相)을 붙인 말로 풀이돼요. 그래서 잔뜩 찌푸린 얼굴을 속되게 이를 때 써요.",
+   "kind": "말",
+   "reliability": "유력한 설",
+   "tags": [
+    "말",
+    "음식"
+   ],
+   "level": 2,
+   "source": {
+    "name": "국립국어원 표준국어대사전 '우거지상'",
+    "url": "https://kdict.korean.go.kr/standard/search/searchResult.do?searchKeyword=%EC%9A%B0%EA%B1%B0%EC%A7%80%EC%83%81"
+   }
+  },
+  {
+   "id": "or196",
+   "title": "떡볶이는 원래 간장 맛이었다?",
+   "answer": "네, 빨간 떡볶이는 1950년대 이후에 퍼졌어요",
+   "body": "19세기 조리서 『규곤요람』 등에는 가래떡을 고기·버섯 등과 함께 간장으로 볶은 떡볶이가 나와요. 잔칫상에 오르던 귀한 음식이었죠. 전쟁 뒤 밀가루가 흔해지고, 고춧가루·고추장 양념을 입힌 값싼 길거리 떡볶이가 퍼졌어요. 서울 신당동 노점들이 그 대표로 꼽혀요.",
+   "kind": "물건·음식",
+   "reliability": "유력한 설",
+   "tags": [
+    "음식",
+    "역사"
+   ],
+   "level": 1,
+   "source": {
+    "name": "농촌진흥청 웹진 2023년 6월호 떡볶이 이야기",
+    "url": "https://rda.go.kr/webzine/2023/06/sub2-3.html"
+   }
+  },
+  {
+   "id": "or197",
+   "title": "'징글벨'은 크리스마스 노래였을까?",
+   "answer": "아니에요, 원래 겨울 썰매 타기 노래예요",
+   "body": "흔히 캐럴로 알지만, 징글벨은 미국의 제임스 로드 피어폰트가 1857년 '한 마리 말이 끄는 썰매'라는 제목으로 펴낸 노래예요. 가사에는 크리스마스가 한 번도 나오지 않고, 눈길을 달리는 썰매 이야기만 있어요. 1860~70년대부터 크리스마스 무렵에 즐겨 불리며 캐럴처럼 굳어졌어요.",
+   "kind": "관습",
+   "reliability": "속설 바로잡기",
+   "tags": [
+    "명절",
+    "놀이"
+   ],
+   "level": 2,
+   "source": {
+    "name": "Wikipedia 'Jingle Bells'",
+    "url": "https://en.wikipedia.org/wiki/Jingle_Bells"
    }
   }
  ]
