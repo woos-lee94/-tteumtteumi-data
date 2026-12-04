@@ -1,7 +1,7 @@
 {
  "category": "origin",
  "label": "알고 보면 유래",
- "updatedAt": "2026-12-03T04:36:00+09:00",
+ "updatedAt": "2026-12-05T04:33:00+09:00",
  "items": [
   {
    "id": "or01",
@@ -3342,6 +3342,89 @@
    "source": {
     "name": "Wikipedia 'Jingle Bells'",
     "url": "https://en.wikipedia.org/wiki/Jingle_Bells"
+   }
+  },
+  {
+   "id": "or198",
+   "title": "크리스마스는 왜 12월 25일일까?",
+   "answer": "성경에 날짜가 없어, 정해진 까닭을 두고 여러 설이 있어요",
+   "body": "성경에는 예수가 태어난 날짜가 나오지 않아요. 12월 25일이 기록에 처음 보이는 건 354년 로마의 달력이에요. 로마의 태양신 축제 날에 맞췄다는 설이 널리 알려졌지만, 예수가 숨진 날로 여긴 3월 25일에 잉태됐다고 보고 아홉 달을 더해 정했다는 설도 있어요. 동방 교회 일부는 1월 6일을 지키기도 해요.",
+   "kind": "관습",
+   "reliability": "여러 설",
+   "tags": [
+    "명절",
+    "역사"
+   ],
+   "level": 2,
+   "source": {
+    "name": "National Geographic 'Was Christmas moved to eclipse Rome's Saturnalia?'",
+    "url": "https://www.nationalgeographic.com/history/article/christmas-jesus-birthday-ancient-rome-saturnalia-sol-invictus"
+   }
+  },
+  {
+   "id": "or199",
+   "title": "크리스마스실은 어떻게 시작됐을까?",
+   "answer": "덴마크 우체국 직원이 결핵 환자를 돕자며 만들었어요",
+   "body": "1904년 덴마크의 우체국 직원 아이날 홀벨은 연말 우편물에 작은 실(seal)을 붙여 팔고, 그 돈으로 결핵에 걸린 아이들을 돕자고 제안했어요. 우리나라에서는 1932년 캐나다 선교 의사 셔우드 홀이 처음 발행했고, 1953년 세워진 대한결핵협회가 지금까지 해마다 내놓고 있어요.",
+   "kind": "관습",
+   "reliability": "정설",
+   "tags": [
+    "명절",
+    "역사"
+   ],
+   "level": 1,
+   "source": {
+    "name": "국가기록원 '기록으로 보는 크리스마스'",
+    "url": "https://theme.archives.go.kr/next/koreaOfRecord/xMas.do"
+   }
+  },
+  {
+   "id": "or200",
+   "title": "'바셀린'이라는 이름의 뜻은?",
+   "answer": "독일어 '물'과 그리스어 '기름'을 합친 상표예요",
+   "body": "1870년대 미국의 로버트 체스브로는 유정 바닥에 끼는 끈적한 찌꺼기를 걸러 상처에 바르는 연고로 팔았어요. 이름은 독일어 바서(Wasser, 물)와 그리스어 엘라이온(elaion, 기름)을 합치고 약 이름 같은 꼬리를 붙인 것으로 알려져 있어요. 석유가 땅속의 물에서 생긴다고 믿었기 때문이래요.",
+   "kind": "물건·음식",
+   "reliability": "유력한 설",
+   "tags": [
+    "외래어"
+   ],
+   "level": 1,
+   "source": {
+    "name": "Online Etymology Dictionary 'Vaseline'",
+    "url": "https://www.etymonline.com/word/Vaseline"
+   }
+  },
+  {
+   "id": "or201",
+   "title": "'오리발 내밀다'는 어디서 왔을까?",
+   "answer": "'닭 잡아먹고 오리발 내놓기'라는 속담에서 왔어요",
+   "body": "남의 닭을 잡아먹고는 주인이 따지자 오리발을 내밀며 오리를 먹었다고 둘러대는 모습을 그린 속담이에요. 잘못을 저질러 놓고 엉뚱한 수작으로 속이려 할 때 써요. 속담의 앞부분을 떼고 '오리발 내밀다', 더 줄여 '오리발이다'라고도 말해요.",
+   "kind": "말",
+   "reliability": "정설",
+   "tags": [
+    "말"
+   ],
+   "level": 1,
+   "source": {
+    "name": "국립국어원 '관용 표현의 이해'",
+    "url": "https://korean.go.kr/nkview/nknews/200408/73_6.html"
+   }
+  },
+  {
+   "id": "or202",
+   "title": "'바가지 쓰다'의 바가지는 뭘까?",
+   "answer": "옛 노름 '십인계'에서 쓰던 바가지 숫자패예요",
+   "body": "십인계는 열 사람이 1부터 10까지 숫자에 돈을 거는 노름이에요. 바가지를 동전처럼 둥글게 오려 숫자를 쓰고 대통에 넣어 흔든 뒤 하나씩 꺼내, 숫자와 차례가 맞는 사람이 판돈을 다 가져갔어요. 한국민족문화대백과사전은 물건을 비싸게 사거나 괜한 돈을 쓰는 걸 '바가지 썼다'고 하는 말이 여기서 나왔다고 설명해요.",
+   "kind": "말",
+   "reliability": "유력한 설",
+   "tags": [
+    "말",
+    "놀이"
+   ],
+   "level": 2,
+   "source": {
+    "name": "한국민족문화대백과사전 '노름'",
+    "url": "https://encykorea.aks.ac.kr/Article/E0012730"
    }
   }
  ]

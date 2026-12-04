@@ -1,7 +1,7 @@
 {
  "category": "trivia",
  "label": "오늘의 상식",
- "updatedAt": "2026-12-03T04:36:00+09:00",
+ "updatedAt": "2026-12-05T04:33:00+09:00",
  "items": [
   {
    "id": "tv01",
@@ -2986,6 +2986,81 @@
    "source": {
     "name": "Wikipedia 'Standard-gauge railway'",
     "url": "https://en.wikipedia.org/wiki/Standard-gauge_railway"
+   }
+  },
+  {
+   "id": "tv199",
+   "title": "눈은 왜 하얀색일까?",
+   "answer": "투명한 얼음 결정들이 모든 색의 빛을 사방으로 튕겨 내서예요",
+   "body": "눈송이 하나하나는 사실 투명한 얼음 결정이에요. 그런데 결정이 수없이 쌓이면 빛이 울퉁불퉁한 여러 면에 부딪혀 이리저리 꺾이고 반사돼요. 빨강부터 보라까지 모든 색이 고르게 되돌아 나오니 우리 눈엔 하얗게 보여요. 매끈한 유리는 투명해도 잘게 부수면 하얗게 보이는 것과 같은 원리예요.",
+   "tags": [
+    "날씨",
+    "과학"
+   ],
+   "level": 1,
+   "source": {
+    "name": "Live Science 'Why is snow white?'",
+    "url": "https://www.livescience.com/why-is-snow-white.html"
+   }
+  },
+  {
+   "id": "tv200",
+   "title": "냉동실 성에는 왜 생길까?",
+   "answer": "문을 열 때 들어온 공기 속 습기가 얼어붙어서예요",
+   "body": "냉동실 문을 열면 찬 공기는 빠져나가고 수분을 머금은 실내 공기가 들어와요. 이 수분이 차가운 벽이나 선반, 음식에 닿으면 그대로 얼어 성에가 돼요. 그래서 문을 자주 오래 열거나 뜨거운 음식을 식히지 않고 넣으면 더 잘 생기고, 문 고무 패킹이 들떠도 늘어나요.",
+   "tags": [
+    "생활",
+    "물건"
+   ],
+   "level": 1,
+   "source": {
+    "name": "LG전자 고객지원 '냉동실에 성에나 고드름이 생길 때'",
+    "url": "https://www.lge.co.kr/support/solutions-1312419554498"
+   }
+  },
+  {
+   "id": "tv201",
+   "title": "플라밍고는 왜 분홍색일까?",
+   "answer": "먹이에 든 붉은 색소가 깃털에 쌓여서예요",
+   "body": "플라밍고 새끼는 회색빛 솜털로 태어나요. 자라면서 물속의 조류와 작은 새우 같은 먹이를 먹는데, 여기 든 카로티노이드라는 색소가 간에서 처리돼 깃털과 다리에 쌓이며 분홍빛이 돼요. 먹이에 색소가 모자라면 색이 옅어져서, 동물원에서는 색소를 넣은 사료를 따로 먹여요.",
+   "tags": [
+    "동물",
+    "과학"
+   ],
+   "level": 1,
+   "source": {
+    "name": "BBC Science Focus 'Why are flamingos pink?'",
+    "url": "https://www.sciencefocus.com/nature/why-are-flamingos-pink/"
+   }
+  },
+  {
+   "id": "tv202",
+   "title": "하마는 정말 '피땀'을 흘릴까?",
+   "answer": "피도 땀도 아닌 붉은 분비물이 피부에서 나와요",
+   "body": "하마 피부에서는 처음엔 투명하다가 몇 분 만에 붉은 주황색으로 변하는 끈끈한 액체가 나와요. 2004년 일본 연구진이 《네이처》에 밝힌 바로는, 이 안의 붉은 색소와 주황 색소가 자외선을 흡수하고, 붉은 색소는 세균 번식도 막아요. 물과 뭍을 오가는 하마에게 천연 선크림이자 상처 약인 셈이에요.",
+   "tags": [
+    "동물",
+    "과학"
+   ],
+   "level": 2,
+   "source": {
+    "name": "Nature 'The red sweat of the hippopotamus' (2004)",
+    "url": "https://www.nature.com/articles/429363a"
+   }
+  },
+  {
+   "id": "tv203",
+   "title": "오로라는 왜 생길까?",
+   "answer": "태양에서 날아온 입자가 높은 하늘의 공기와 부딪혀서예요",
+   "body": "태양은 전기를 띤 입자를 끊임없이 내뿜는데, 이를 태양풍이라 해요. 이 입자들이 지구 자기장을 따라 북극과 남극 쪽 하늘로 몰려들어 높은 곳의 산소와 질소에 부딪히면 빛이 나요. 흔한 초록빛은 고도 100~200km의 산소가 내고, 그보다 높은 곳의 산소는 붉은빛을 내요.",
+   "tags": [
+    "우주",
+    "과학"
+   ],
+   "level": 2,
+   "source": {
+    "name": "NASA Science 'Auroras'",
+    "url": "https://science.nasa.gov/sun/auroras"
    }
   }
  ]
