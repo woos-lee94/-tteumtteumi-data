@@ -1,161 +1,7 @@
 {
- "updatedAt": "2026-12-04T02:11:00+09:00",
+ "updatedAt": "2026-12-05T02:10:00+09:00",
  "note": "최상 난이도 두뇌 게임. 정답은 글자로 넣지 않고 확인값(h)만 두고, 풀이(x)는 맞힌 사람만 열려요.",
  "items": [
-  {
-   "id": "b261104a1",
-   "date": "2026-11-04",
-   "slot": "am",
-   "n": 1,
-   "kind": "암호",
-   "title": "곱하고 뒤집은 글자",
-   "text": "영어 낱말을 한 가지 규칙으로 바꿨어요. 규칙은 모든 낱말에 똑같이 쓰였고, 글자마다 알파벳 순서 값으로 계산해요. 알파벳 순서는 A=1, B=2, …, Z=26이고, 계산한 값이 26보다 크면 1~26이 될 때까지 26씩 빼요.\nSPRING → ZUFGAJ\nFOREST → MJTGXW\nCANDLE → TOQUHN",
-   "ask": "같은 규칙으로 바꾼 결과가 MPUOHV라면, 바꾸기 전 낱말은 무엇일까요?",
-   "input": "text",
-   "hint": "바뀐 낱말을 거꾸로 읽어 원래 글자와 짝지어 보고, 알파벳 값이 1 늘 때 바뀐 값이 얼마씩 느는지 보세요.",
-   "h": "84ad83bf5c6d2b7321e8479d09c526221b41f7facf5c2067135a8c2f8d787e5e",
-   "x": "ZU9UXpKLNFDifd0j5KxXYxaPeR1hvej9nBGJseZtFR7ExwElJweCW/fOdbRC6Al6rOxdESevnN5pn5ylxRdtUaFOleoedYFk3mzRGX+5ggKIOz5dhciZ1EIL7QBYGLvBkaBr15PqqGfH/tcY9XRSLtpXMjHG2GcIcrlQDZHHpnJKPSaxTXRn448R2H/iX157o2DKlkGDblrHY/G5czd1+/jY4yLpGu+/wV+veCs8b6gF7EYV2MDe7Z+TNWzO2lqmm6557j1IeNGfhfcjDee5pW5LTdNZaxwgUMPuRdKokgn2oKslxD3IN2s5XmzcyNLzyBrz04Pn2hGwnbvY+rWcvS5KQC+uS9k1wrxwgABnMieUIwMgXmPtitGZZCeRPQkBsmh6y8Pbw6SsdOjRzFpxGCaG26Uub+9ISfmhNxHpROVaoZOKs9PvVceH4J7rXgGxrvtvUQPDXAyahwjA8TwNmmIaGy3HsXebs1QUXJKqihftNwahXnY14CFApDB0ohrXccrT01+0WDDzPuKkWxawAH5UbOYc8mkX7CGi8uF7AEvXR3TPurV5mAxbdA==",
-   "level": 5
-  },
-  {
-   "id": "b261104a2",
-   "date": "2026-11-04",
-   "slot": "am",
-   "n": 2,
-   "kind": "논리",
-   "title": "승점과 골만 남은 리그",
-   "text": "A·B·C·D 네 팀이 서로 한 번씩, 모두 여섯 경기를 했어요. 이기면 3점, 비기면 1점, 지면 0점을 받아요. 경기 기록은 사라지고, 팀마다 받은 승점의 합과 넣은 골의 합만 아래 표처럼 남았어요.",
-   "grid": [
-    [
-     "팀",
-     "A",
-     "B",
-     "C",
-     "D"
-    ],
-    [
-     "승점",
-     "1",
-     "4",
-     "7",
-     "3"
-    ],
-    [
-     "넣은 골",
-     "3",
-     "3",
-     "2",
-     "1"
-    ]
-   ],
-   "ask": "A와 B의 경기에서 A가 넣은 골 수를 십의 자리, B가 넣은 골 수를 일의 자리에 쓴 두 자리 수는 무엇일까요?",
-   "input": "number",
-   "hint": "네 팀 승점을 모두 더해 비긴 경기가 몇 번이었는지부터 세어 보세요.",
-   "h": "820b75411b62c347aad30f2d5c23de783db47e5c6b9fbc7fcc9d070dbf478f89",
-   "x": "fRO/TpazxGkAe9dRdSv8UpbywqBqEnXTPyhbi756W/d8Wig3wPNI3IYBrhpOd/EUC/DWHzHFJ7QOcizXwmWTbdSWsHhGkfDtrvCk3+yzP3ra2zRs1kaGGJ7+DyOBV0ifRlJVUIp/ar11HlAKJV9disS7+ZKC9DUF2yN9oNO0HEIQl3R7IMkZRsuRQhUnIqlqMJTP5kHpGciBIteKzOHb/vdtFsIbWb1AHc1mUlkjqpbG6iKiIQlFWIQDY3wo0fmz8s50SLH7n0mOeJXAxKQaBkEoU/qegYO/fZsGe0k3HCphSTkpEYwKwBGE7y3/NpX59F1eGeJ69zdbeasPMgL/NEIiar/jD+WrfuYwIbgofa/4yfQn3pqq6x7ROtm/XbNJSIm62lfuDkxAX52KP60hI+Po+TDk1L2bX0smxxPTi3188GuZfX4IAL+tnjcKxOrhF5SXHlda7//xKGNj+fB3AJT7UhbNs+P5UAkQ92ZgP+C5N9fMsmd931yEfBBVbwf0MpE3VZ/XBla3utWpyMCTvQKdCG1xO8+6Xiqv5fBc4Imy5+7bpf8pykMKAlLpACFrwRs8sNUt439XXwqdib8V76oSf2fb03cfj+hkK0hmOz3eeNBTixj7FRs6oT2RsBGeUg/JUIoCLb95ZTdRtzsMtFUBYiv6YygTX0W276vQHGSfaSpzGMSSS4vLvKEBtom+i8SfCWKl43ixW3q+6vGLAUk4yaDbVwn809YBHil+6Ti6sRn/WeSZjDvlfu+rdgjSkFn1f+RSlR+z//YHDQpH80CZlkk3erKv9PCPmXzeo/LqpXDDO976LlEshY1AvqAt7R6pC6UYcLAsxtIYwYitjlGXOQyj4eU=",
-   "level": 5
-  },
-  {
-   "id": "b261104a3",
-   "date": "2026-11-04",
-   "slot": "am",
-   "n": 3,
-   "kind": "기호",
-   "title": "밀고 합치는 줄",
-   "text": "아홉 칸은 맨 윗줄 왼쪽부터, 이어서 다음 줄 왼쪽부터 읽는 차례로 1번째~9번째 칸이에요. 칸마다 다섯 자리가 있고 ○는 빈자리예요. 다음 칸은 바로 앞 칸을 똑같은 방법으로 '한 번 움직여' 만들어요. 한 번 움직일 때 기호들이 한쪽으로 밀리고, 같은 기호끼리 붙으면 합쳐져 다른 기호가 되기도 하고, 새 기호가 하나 생겨요.",
-   "grid": [
-    [
-     "○▲■▲▲",
-     "●○▲■■",
-     "●○●▲★"
-    ],
-    [
-     "●○▲▲★",
-     "●○●■★",
-     "●○▲■★"
-    ],
-    [
-     "●●▲■★",
-     "●▲▲■★",
-     "?"
-    ]
-   ],
-   "ask": "?에 들어갈 것은 무엇일까요?",
-   "input": "choice",
-   "choices": [
-    "●○●★★",
-    "●●■■★",
-    "●○■■★",
-    "●▲■■★",
-    "●●▲★★"
-   ],
-   "hint": "어느 쪽으로 밀리는지, 방금 합쳐진 기호가 같은 움직임에서 또 합쳐지는지 살펴보세요.",
-   "h": "4fc9622326449dc41cb472ea24f907a13daf4800abd151f2aa00bed58497491a",
-   "x": "JuFFVyy3/A3bWLA413TFVOnnlFKiE3PDgKGjt1bvMpxHIkJgv+vKNdSgTOqyXs+YhwYJ6KxN8OwaeD9RcRzcGCw6B0nUVIj1IfOeWnNCLDyff6+T4NFPujfS1A9NTHxCYvMznorC2esDzTGYdtUsqPZjPCbAyBuMigefslw8tBMSaXQnnRX0ey3ExiTQALPI1O8wn5AZQkKoCu4XUGaxv+Kyqnyhu9CisMzKKCymW9jmEO3MDwIus38G6nGTXlfDy+xocB6cXlJiLkdf0vrpH8wce3z3+ETewxOAQtY52mhkVKtNycExJ/lbdP5IAXhBleMPOf/OiMlVA0r3GGTaFYIKn+5AfeoQdFHI/TEE1w9hVVtnThrUuqvEEokrqbMFpsLfYwe76u/A85DxJmMnQg0Q/Tyvex4g+2C3aJxrmhRhcLKWxQHdFFZxyuGrpG1cN4ebQDRSVnmLHjIB+9/z5FyQDrvF4PN7OLse+xoKSTJV1/jmp5ZJYS5GCjlh//amOP7jnI9jZDAcy3AwHDfwo/UN2ZGOGA8Lv0TFig6eYOXs48UTSFhOBCWnZOJS/XSCdTNFlyoDjXonfgEdDICMGpuLDQpDJBUR8waJQDkjjDZpjb6AaiHi0M7NhXAkXIaH4AWYeGYrUvsgo4PQIPzvKkdtUo2bJr5N4fTQrN2+PJ0S8CrsQRv7W1J1emYPPRQXVzyNIc6yPtaSX+sBa2jnI9r5FCSxquj3c4NwLXywLx1tPACQN20DGSovxPnUyJ2WPK4qgPAUL+uMZdgvC8KKjlRvHk2VgOQ3VKAX5Yj5",
-   "level": 5
-  },
-  {
-   "id": "b261104p1",
-   "date": "2026-11-04",
-   "slot": "pm",
-   "n": 1,
-   "kind": "참거짓",
-   "title": "물건 가진 거짓말쟁이",
-   "text": "반지·열쇠·동전이 하나씩 있고, 저마다 1~6번 여섯 사람 가운데 누군가가 가졌어요. 한 사람이 둘 이상 가졌을 수도 있어요. 물건을 하나라도 가진 사람은 거짓말만 하고, 하나도 없는 사람은 참말만 해요. 여섯이 한 마디씩 했어요.",
-   "clues": [
-    "1번: 3번이 동전을 가졌어요.",
-    "2번: 반지는 2번이나 3번이 가졌어요.",
-    "3번: 반지를 가진 사람의 번호가 열쇠를 가진 사람의 번호보다 커요.",
-    "4번: 5번은 거짓말쟁이예요.",
-    "5번: 물건을 가진 사람은 딱 한 명이에요.",
-    "6번: 동전은 2번이나 4번이 가졌어요."
-   ],
-   "ask": "반지, 열쇠, 동전을 가진 사람의 번호를 이 차례로 이어 쓴 세 자리 수는 무엇일까요?",
-   "input": "number",
-   "hint": "4번이 거짓말쟁이라고 가정하면 5번의 말이 어떻게 되는지부터 따져 보세요.",
-   "h": "f69a614bb00e1f0dd6043647f88c3e548f1a22ea251eb4d0c232df00360996a1",
-   "x": "Fir3Qlp27kYCLTCDerPVca1So45ouoMXVST0+lLlEcVZScbOEB083dEK/mtYOq0cJ2mp5EW/DTq3gcJ1a3YQgAESzccdl4nh1AORa2p8UnJmsewtFhJKW2G7yiDRKm1HXY2l0lwPzx+/WLiOsrXE9F/kVF3E3zlzOFi5h4UrT19WyCLAi2CJeYyyqkGT5jrknNhZnJ4IiQwheasq1VN/5AbkxJ8quhH5ZiHLl+56s1E+3d439wiLnNb4Pl4607Hak9By1yRfRNLOceHkORYoZCiQk81Usq0+IEyr45M/t4KbCijdbqPVURaTkZNUauZa0+i81AeT+/vcoBppLnjT6xnCA9RyHf3ytxw5F1b6/PutpcGsDHmDEzeaIwsWzObYvZ+GLRA0x2AGWbHsOU3dFBgZ1ga5pLP+J4go98raxwxC0zhfHMLRNTDDmCA7SrtHa6yCuoJtQeesOvJal+TJ+GseBrzZL8vKEbKRGG2iDnYN/bBmU/atbH1dNiBM1e/JphnEdWouUTZdMiuqUpZ0NI9IlqWkU9gvQiGlLNdkLfRlhmbXwF5ugKzkqUeCp6Om1qciNqpxWjgEGmBGwxksl1riwyeTIO1Omg+Pn7Q6Yl6hzJcjy90vBI+qYpAc5wWNxFAVOA2qrIWBn1WIac+clNUKpyGAyyoOflAbVr7D0kSIZyv/LoE0BwK5l29xj2pCspPGzzF3rKLMzVnmRUi7bOhWMc0NaV7Nu+Mmh8690RXQkgCqeAHwJCRb16BMiyqXQutxTMAd6WTNCvTBzcfvD1fiY2eErd6ax7+Shz05iuE52HqodSv/oizjch18RPl2dSUnm14lDlhLULMqFhbi/a9Ky94ya1mt1ffhZUL5noeWmTHXXrfZZWLtlXvBzsnxdmZwtXcVi4IaOyKvUxDQOgqdZIj/8VcuJzzkBR1VxIHi/XGEJNZjTuhKDDE5SuVs/+bzAVvTfM5jT9BWj5WzmqWngg9zPIIQxV/bba/Dw+KkumM+/8EZn1aQK6S1o3M5dcTDr3U9Jfs42966+9QXbJJSVZ3euiNGpSYeh53PZPxKC+DwqG8pBfg7UIEuI+kSEhXfxrLogyiFLLe2I32gqGWVaPnI3HWMvqzUSu0o5xjCKsgbkhbO8Q2/11Sbo+qSSTuG9lXL0ZHyrA==",
-   "level": 5
-  },
-  {
-   "id": "b261104p2",
-   "date": "2026-11-04",
-   "slot": "pm",
-   "n": 2,
-   "kind": "수리",
-   "title": "시계 눈금 사각형",
-   "text": "시계 문자판 둘레에 1부터 12까지 눈금 12개가 똑같은 간격으로 놓여 있어요. 이 가운데 눈금 4개를 골라 꼭짓점으로 삼고, 둘레를 따라 이웃한 것끼리 곧은 선으로 이어 사각형을 그려요.\n시계의 중심이 사각형의 안쪽에 들어가는 경우만 세요. 중심이 사각형의 변 위에 놓이면 안쪽으로 치지 않아요. 고른 눈금 4개가 같으면 같은 경우예요.",
-   "ask": "이런 사각형을 만드는 방법은 모두 몇 가지일까요?",
-   "input": "number",
-   "unit": "가지",
-   "hint": "고른 눈금 사이사이의 칸 수(넷을 더하면 12)를 보고, 중심이 안에 있으려면 어떤 틈이 없어야 하는지 생각해 보세요.",
-   "h": "7144b1cdf50be00ebe96155225d59be5e23d497548656ca964786b95f8e28ee5",
-   "x": "0FW39OOsYLJtJVPL+9M/qRzk1pKH7GbTHoS69aXJFfV0ceZ+p1NHAoaEKNQIHy5PoxcRXU+ZQ0Q6CeiuvVDrtTdjVumZatAM3ctsEByRZ7GqKXo78K8hxZxpqD94u7n2L3UfYkZ1+X2VX+yr6VVpBgOwHnLpTxKwV5iuv63eEwxA/k4NqffjV26uyZ9J0AxNTf4EILSYeKqW5K7ICfSKvNp3jiP6s+tO3TpzpHdE3Q7kDeA292NFeZ7wrjlyVsl4QZSKOSENSIrkwRbCq8SUMuaTqZLHri9ZB/XiHmjZyQwQrbITtoPccYmEN+QIlp62bgVsnxgT7Yz8zEGJbhcDvSFcHNCfuUXvnzxz6+LagqiCxj+BKioJ1JojEdQsts3/rY1ZglVTUGBRYY3wQFwM3ZsbFNstP7om4cQDBac1LbRqNeFEMFSkHL+31d6ZB/a9hVsTfV9Er07Xk9rMk4DBCuk4opH4wnhIlspq7oiAseFHT0wT4kzYwJgi3toQWmyAGiXZ+iHEPSo3xsbwK0vcorhV0HEYZT/7ekF1eUIEc+jLOPFtU2NSGQF/twyVLG7l1shjtjm8zm9tv6CPmKoyYCbrlAVb4QpnHb92DSPiD/ZqKqj9PrsJONMabK0SwDbVwoEv/lnvsZO26/nUTEW8r0qR",
-   "level": 5
-  },
-  {
-   "id": "b261104p3",
-   "date": "2026-11-04",
-   "slot": "pm",
-   "n": 3,
-   "kind": "논리",
-   "title": "두 창구 앞의 줄",
-   "text": "민준·서연·지호·하은·도윤이 9시 정각에 한 줄로 섰어요. 창구는 1번·2번 두 곳이고, 9시에 줄 맨 앞사람은 1번, 둘째 사람은 2번 창구로 갔어요. 그 뒤로는 창구가 비는 순간 줄 맨 앞사람이 그 창구로 가요(두 창구가 함께 비면 1번으로). 다섯의 업무 시간은 1·2·3·4·5분 가운데 하나씩이고 모두 달라요. '기다린 시간'은 9시부터 창구에 갈 때까지예요.",
-   "clues": [
-    "도윤은 지호보다 오래 기다렸어요.",
-    "하은은 도윤보다 오래 기다렸어요.",
-    "민준은 9시 2분에 업무를 마쳤어요.",
-    "1번 창구에서 업무를 본 사람은 두 명이에요.",
-    "하은은 민준이 업무를 마치자마자 바로 그 창구에서 업무를 시작했어요.",
-    "서연이 기다린 시간(분)은 도윤의 업무 시간(분)과 같아요."
-   ],
-   "ask": "줄 맨 앞사람부터 차례로 업무 시간(분)을 이어 쓴 다섯 자리 수는 무엇일까요?",
-   "input": "number",
-   "hint": "9시 정각에 바로 창구로 간 두 사람이 누구인지 먼저 정해 보세요.",
-   "h": "1f694fa3a1093cd59ab64baa4e0420acb025bcb5a48b83781e520204a8f6fe8d",
-   "x": "NVwEFHIOUXyEhF7LqR421uWS1kOm1Kaz8J0o9CpgUB1+Kc0AIQuktzRYl1cg2r7Ua1Yd+6jFJT4MOHalxMZrYAV0K/6zGqx99Hduh3JyNO3TlcGU++C4KgH/6XECn6jZjpQcubtwpXg4xocdVhmJZS04ZbKod5QZ5yfvmtlDHeE6M4AaS5ggoPByQGcPp/oglatV+IeRk180OFeUdXG8RXLPOPNVwoegzwSMyTsLTEICKfuF/fXGJn8JFqkXStCxZHnEhHQNtsOyDBOu4MbqRR5RQotHV0Quyzf2o3BMI88PljBZzz8WC/ALsQDRVCiCuaCTseAcubmr+Ac/W9eGuwxgDhyphAXvLUthG0xYB7Un7z3L5uAKgTDYG8TW0iRHnOwseC8ZpXFxjcXo0L8ImEfUwI+wJef8lcFRvQgoe5CYVyeG6SCVFpWZysdVozyKgX3/fMBJAmXTs8fINTJ6oBET/XGtABcjTVVj61xIrrMjbYpkT0COJHj0Vec61EhEYZbduJyetM5z4iV7nw1cKjD2Ps+geRCPk9Mo8aOwZG7wOZh6mqTX6SGy6LfUCzWfNmce4r78233a5H0rjAOBQyYY4jDw5FGJnwIV/YbncEdKVX5TJmygKriJbC5f1C0ER0WCzH28bwXI2CppUold17zjEPBaF+kc9kel9cZFtY/o45F0MjUrQQq9SuvUH+EgLCxJYx8lKNvkRTFM6S64lQXnAfbXxNyFEN00J6dIjAwmxbbJIfB82xUnJ/g+Nt3O9Vyz9Sg+r4OKXKVG8ZgkzX77jfhQvnbOXY3Aawar+pbzekPhd/aZ+d0ZY8c7G9P+2vqVi7JCe+hM0oxeK87mN2gX3r7+5c7HtCGQQu/A9Rww49pcLMlleiUn9es3eV+/rAB3pnwN8Vz4S5XShLXCjNfzWsiVqKlk2kIOk3TtMm3ZQg8TVYig8DHptnr44B+derU7JZhhcVXMdvdfn20qjrAG/UgkjXqO+LCNt6AEpQzsemtbzuWKssIEl/5IgkxmU1QiSet8Z0DTu2ahFNtTNEFpTVcD9nnT1NRt9hrd7fmukSgE0rW349jNgWap66H0eh87Cw==",
-   "level": 5
-  },
   {
    "id": "b261105a1",
    "date": "2026-11-05",
@@ -5239,6 +5085,198 @@
    "hint": "5번보다 큰 사람은 한 명뿐이고 4번보다 큰 사람은 둘뿐이에요. 이 셋의 앞뒤 순서를 먼저 정하고 2번의 자리를 따져 보세요.",
    "h": "adf2ba305fd75d843b59dae097ba9dd4d7d0aad0b2f3c68650cce8019f4ca029",
    "x": "9C7odzH0Vy6dCzAFUzFW8/pYRqa+K5rL90yPKOinucTrpCii513CEtlBMxfrrHbuBp+Jl1lT+dz2kUV6O9vnst2Gza2ywgHcUvAAbgqALF3fUQdbbzxBdU5jLXuTndQ61qnFG/aR8xAUdHGpaFoCJvDMA+FTqKGJR0RimCdgO+vC7VnIZ8Q+ZPXpehpN5ELxSPZhBrdn6Wa/6bV5eohkoG+DZSqtUdXC29+9ZjwdWsfRXin/1SnpnI6Aeqp03FInDNWk+MWr3JcRGEBGdsA7mOLv72TEdy8s5FTChShgFfBXcVZ22c3b6QynTZ6zZDZAkQtiS56gksNNCKRQlAlf6NPO2WcilH+lRpHCso0NWvbTxHKJo7CI88xsVykZ2RDlDDfShKNzY0+wk1A/AzdoVsjkiKON+CbxRXumOsfedSB4iAxlfzaGHVU7hknt5PcrzflJegHYIIPc1yaSyIB1K2rryktJU4i7wTvjnXaw0OWY8JhNsb1i46CKLFA2xhYqOmQap78HbdGSzh0O/FnzjlXJPVys8C3ziZ5rgOYs8/ftTvNbS+HXTb4f/sUvO/AtMmJb6g3DT8DBjdBTpnFgHddRHbfUzgR86uZz/YgiAIQeQtlzDt35sZaiTyaHOn9omvrAeSF2QTdFLp0S9odah1ORaC9i0VvB6Wbm4qJmCqyjAZzBlbdP1DRua64k9N/r6VTmrlLl5R6ovDePHjftXTNFqtfInU/nIT/ZVWp1hW7WTfLwrsdMGYJdcJH+IySZ7Z/S4UX0N2ENu77cEZFA6lHC3M4EqeTMpb2ZPunDw1WNnc4ijjgY7/WGrybXaVB1FwjlIFYXATJuKON2",
+   "level": 5
+  },
+  {
+   "id": "b261206a1",
+   "date": "2026-12-06",
+   "slot": "am",
+   "n": 1,
+   "kind": "논리",
+   "title": "가로 막대 여섯 개",
+   "text": "세로줄 다섯 개 위에 왼쪽부터 민준·서연·지호·하은·도윤이 서고, 줄 아래 끝에는 왼쪽부터 1~5번 상품이 있어요. 이웃한 두 세로줄을 잇는 가로 막대가 6개 있는데, 높이는 모두 달라요.\n저마다 자기 줄을 따라 내려가다 가로 막대를 만나면 반드시 건너 옆 줄로 옮겨 계속 내려가요.\n가로 막대는 1·2번째 줄 사이에 1개, 2·3번째 사이에 2개, 3·4번째 사이에 2개, 4·5번째 사이에 1개예요.",
+   "clues": [
+    "가장 높은 가로 막대는 3·4번째 줄 사이에 있어요.",
+    "지호는 5번 상품에 닿았어요.",
+    "민준이 닿은 상품 번호는 서연보다 작아요.",
+    "하은이 닿은 상품 번호는 도윤보다 작아요."
+   ],
+   "ask": "민준·서연·지호·하은·도윤이 닿은 상품 번호를 차례로 이어 쓰면 어떤 다섯 자리 수일까요?",
+   "input": "number",
+   "hint": "5번째 줄에 닿는 막대는 하나뿐이에요. 지호가 그 막대를 건너기 전에 3·4번째 사이 두 번째 막대를 만나면 어떻게 되는지 따져 보세요.",
+   "h": "a699f3ae1d75503f4f627f32fb728508e4656707417159d4b1cf24753ff2f547",
+   "x": "9Rb7W92VE+V/ef8JEbD0uxDbdg090bofih3L/PXVBp1tb4wmUswtqXopXxVJY/Z+/I9NMuwIecH5IyKflDysySCplUU/QEDkbkcvPCTurai3I2VzWle1oPIVtiNw1XYy7bgXyIz3mhc3/0Wg3iv+xmjGXw4w6vtd2thFzh9/7fbtK5isEzeOh18by194u/AoaquYMCMoksSw/7FNfPqf+mr5sHqiD4T6v8GCjpz/1Bd5ALapKf4Mc3xAXoBZ+cUuVsTizHnl2m3+4Yiz5TXtPER6lZ057o54MYNOtrYLy8wWAPk2ebWbDjVPSwKCiSpEcqTXc6AUyUE2OG7ef2oSD2t0FCHKGHXOGksOdehI2/V7SG0NZ1trLeqoxTGTAz56wGQCWQ9hniYLxVrJn2a+YHG28vYCbFfJCEOe+YDoXAMLkJNKQz1qlzIJa3vHeREhE1LOi0Ujt+znpZszGb86gAyTHqdZaFF+A387FgWDQnJx050xepxDwjsj5WeyocLUGkvQUYDxRCqNbSazG4aMUffLXeQ/7Oe/DNpb1P2MWicq2ur7piKO1LqlPxOpRNDzIrzRMk+/YnbWNt46RORsdtetqIoklPlJ8BAtc7WKjceBlvcvgzepPx0Wt3OffnJuL5Ineme/hya/4h6ieMszFClADmnflUsrbEC+RtC6jLFRVEy9CLboivB3OWovi7UCjAK3NgaBuXZuWKrG6MguqX0ZUTsgqF59qTSt7gQy",
+   "level": 5
+  },
+  {
+   "id": "b261206a2",
+   "date": "2026-12-06",
+   "slot": "am",
+   "n": 2,
+   "kind": "행렬",
+   "title": "칸 사이의 거리",
+   "text": "3×3 칸(□와 ?)에 1부터 9까지 수를 한 칸에 하나씩 모두 넣었어요. 두 칸 사이에 적힌 수는 그 수를 사이에 두고 가로나 세로로 맞닿은 두 칸의 수의 차(큰 수 − 작은 수)예요. 그리고 맨 윗줄 왼쪽 칸의 수는 맨 윗줄 오른쪽 칸의 수보다 작아요.",
+   "grid": [
+    [
+     "□",
+     "7",
+     "□",
+     "4",
+     "□"
+    ],
+    [
+     "2",
+     "",
+     "1",
+     "",
+     "2"
+    ],
+    [
+     "□",
+     "4",
+     "□",
+     "5",
+     "□"
+    ],
+    [
+     "3",
+     "",
+     "2",
+     "",
+     "4"
+    ],
+    [
+     "?",
+     "5",
+     "?",
+     "1",
+     "?"
+    ]
+   ],
+   "ask": "맨 아랫줄 ? 세 칸의 수를 왼쪽부터 이어 쓴 세 자리 수는 무엇일까요?",
+   "input": "number",
+   "hint": "차가 7인 두 칸에 올 수 있는 짝은 몇 가지뿐이에요. 거기서 출발해 가운데 칸으로 좁혀 가고, 모든 수를 10에서 뺀 판도 차가 똑같다는 점을 기억하세요.",
+   "h": "42a98f43f5ec67eacf9fd919de6cc8bc08f79a72ba2ce107ce68b357ebe8eab0",
+   "x": "XrucgRMMaruECsnEiOexKmFXaE6rU2Mc7lPe4SB6j/hDiqxAunEchj7syNi15AD3Gz78a0JNaOfN10cbLPcgt/H2x4+tRdZ9HRQ6Lqj9ATjs0iw6LDTyD4V88ppGo2n+MKzzLgWUjKPYzrAVsVVJo/7WHyBf8YdXsc12gXsJpwbBl5NsvWCB1ZHVmqJqq825lQac2Pim1LNF7cnxRNjFRJBFu0hzJPR6G9rAUmOYtdLq7MkQnvFXgvKH8CDJfjdao00/a7AeL7tValJZR0hLKk/8hkBS65CmIolvZhECxeKI+gM0+20aK219eBAM3ms53uZTVKTHc3TKYq+Z32TVTrsXe3VTnyK1TZi/7AADCfmw7NZAfEALbJy8UJzdcgwUf+QNScOOqMJjPqU2SZLRS2gL5IZBaeaLclwaMSgziN9i5VIYdqFJ7xsRFZs5L4+4/dPdKM1N287StoOeuFozmWBpK7xcDaFH5HM5QSJQzsAyDOvJt0m8sZsfAm07pEmRRO8eJpHmY8qqI26TNQn8RuWAITGIjW3rVaFUBIRwzYkr1gzDYiMdSw==",
+   "level": 5
+  },
+  {
+   "id": "b261206a3",
+   "date": "2026-12-06",
+   "slot": "am",
+   "n": 3,
+   "kind": "참거짓",
+   "title": "도착한 차례의 말",
+   "text": "1~5번 다섯 사람이 한 명씩 차례로 모임 장소에 도착했어요(같이 온 사람은 없어요). 저마다 참말쟁이(두 마디 모두 참)이거나 거짓말쟁이(두 마디 모두 거짓)예요.\n'먼저 와 있던 사람'은 내가 도착했을 때 이미 와 있던 사람 모두예요(아무도 없으면 0명). 'A와 나 사이에 온 사람'은 A와 나 사이의 차례에 도착한 사람이에요.",
+   "clues": [
+    "1번: 먼저 와 있던 사람 가운데 거짓말쟁이는 3명이었어요. 3번과 나 사이에 온 사람은 1명이에요.",
+    "2번: 먼저 와 있던 사람 가운데 거짓말쟁이는 1명이었어요. 5번은 나보다 먼저 왔어요.",
+    "3번: 먼저 와 있던 사람 가운데 거짓말쟁이는 2명이었어요. 2번은 나보다 먼저 왔어요.",
+    "4번: 나보다 늦게 온 사람 가운데 참말쟁이는 1명이에요. 1번과 나 사이에 온 사람은 1명이에요.",
+    "5번: 나보다 늦게 온 사람 가운데 참말쟁이는 2명이에요. 2번은 나보다 먼저 왔어요."
+   ],
+   "ask": "먼저 도착한 사람부터 번호를 차례로 이어 쓰면 어떤 다섯 자리 수일까요?",
+   "input": "number",
+   "hint": "2번과 5번의 둘째 마디를 함께 보면 두 사람이 어떤 사이인지 알 수 있어요. 그다음 누가 참말쟁이인지에 따라 나눠 보세요.",
+   "h": "82f9ee842dff82af252e1faffd5543b1b5ec85e246369267516285ccbc9734e5",
+   "x": "g7DR93fRQHjZYxkKNgBR8ZcPwmaaeSjTNe0kjzJd1W9tfcOlOq0i/jejn4lZksyixJcxQ3fiYQRVEhCOxvzLI/xyPFb92/YCRaTZszPpGvp56z/AzlldwtTuVIxiFhtW9zcUTeYZqaFAKBsYZnr9yqRTvDUxm/QGYPnM9OeuMrx7NLOPxGslmgQycGZ2OHqEePzqCeuVDgPmz3xeuEa11qWvFpCWUt7OGbhLHPPi2Fdqkd8TbY6GOfhqU/4pmNdZF+SHmLoXjYWe1KnexovUGPYJLpXUPLkxdSL5B7RUhei+LZ/W4543kzVcNKUzTYiM3JnBxOM2VIRsN4SUFtzEApoX/WVuN0GZ99mj2uuC1g5oL7/ip60eD9sBaa5hh6W9gnPTEkjN7Wy2rcQluhZQZYszWbQuvRezUQCYMDUOk/AblHg/qqWTR5AZYh2W7SrAvNF+WO/5IvZqLChCRUFQzd4OYBWs0Rd/HHT1UKyVw7oxFIVR11NPYyATb4jd3oNkWPRPrxwPDcH+lPY7B7zdlaYRL1N8dkhSPFhlNCM4o64wH+K61Hw5apPlXBt79N+ePZs8cElBjV1NpAlxIaH1cLRU5SBylx9JfwpYRPYFIf9UJRDS0YIKzw/O5tc+lvRiaI16DFsfalka+umJfLRUomXEvNbYFbvHn2c/y16wdRiwrhcaonpJB1LBwg3dL3yxIgOcGGAlGhe7rj7PQrsEBToOjKAAv19ZpRkSeXit2rayji7XfJwg+s+X54fKggSgAEsd/gvcsr+ZkL6Zu3NFc+hJklEuc+F5pjsE9pt34VIYxNZsgB7T3eDOgOTPZOZx3dXFANaM5mrG+ym7PlO600jWKCV94xcojCSDe8FzYSt+laSz6QmuPKqFA1vYgwKGMg==",
+   "level": 5
+  },
+  {
+   "id": "b261206p1",
+   "date": "2026-12-06",
+   "slot": "pm",
+   "n": 1,
+   "kind": "참거짓",
+   "title": "홀짝으로 센 같은 편",
+   "text": "1~7번 일곱 사람은 저마다 참말쟁이(참말만 해요)이거나 거짓말쟁이(거짓말만 해요)예요. 몇 명씩인지는 몰라요.\n저마다 다른 사람 몇 명을 가리키며 '이 가운데 나와 같은 쪽인 사람 수'가 홀수인지 짝수인지 말했어요. '나와 같은 쪽'은 나와 똑같이 참말쟁이이거나 똑같이 거짓말쟁이인 사람이고, 0명은 짝수로 쳐요.",
+   "clues": [
+    "1번: 4번·5번·6번 가운데 나와 같은 쪽은 짝수 명이에요.",
+    "2번: 3번·4번 가운데 나와 같은 쪽은 홀수 명이에요.",
+    "3번: 1번·6번 가운데 나와 같은 쪽은 홀수 명이에요.",
+    "4번: 3번·5번·7번 가운데 나와 같은 쪽은 짝수 명이에요.",
+    "5번: 2번·3번·6번 가운데 나와 같은 쪽은 짝수 명이에요.",
+    "6번: 1번·5번 가운데 나와 같은 쪽은 홀수 명이에요.",
+    "7번: 4번·5번 가운데 나와 같은 쪽은 짝수 명이에요."
+   ],
+   "ask": "참말쟁이의 번호를 작은 수부터 모두 이어 쓰면 어떤 수일까요?",
+   "input": "number",
+   "hint": "세 명을 가리킨 말과 두 명을 가리킨 말은 쓰임이 달라요. 말한 사람이 참말쟁이일 때와 거짓말쟁이일 때 각각 무엇을 뜻하는지 견주어 보세요.",
+   "h": "07132e0257a0561f44f6b0371984a02885460bc28d21f64082ad4127a6b1b532",
+   "x": "4aev6oWZ3xjTda9cyw3PA4loPO06u/5jWw4NNAin+NaKYrCW+1ZA6k7QNI1nSszO/k4RintMg9qCWfpE/VcZEqBGSRtn8sFmwqkiZyo9xuLPh9g3MF4x92+S7eKMu/hqhuSpGhzvuDSvvLQa7gVGpcDPpMN/c6RUSOz5KXzuGDLCXUydQiX9HlBUcc5HjFJjatqdXvlZuUE7wFrPNUwxAZDbmDjH0Tm/217E/SRx1b4D2hk/2z6i/J3ZrfD3Cs+gXk3a0Ar+q6ICXWhV7TTntiN69RS1wVeMOpceqCMGDSiWTp1E/TZlo1lNomToZtgv653HMInbTsvP8YfII+JjHQj7rygvCfEIBi9eAo3RAJz7T3wIl6tdaDXhh2PCqZxWIvhD6BsTyK6Qea3H0H5yUKmxJODQWutwT2CR+QF5WBZ/oYZ7HRXdpbZaYFf+4cHxak5dBVBZNJVYRd++siRmvdQtw2Au6zoY6eToFuxgEC+ClWLOsn5VIx/k95/SgDgoyCNRgXwU8yjbP9WToHd3bC32o8kF9nM3H/sHkKhYvVbsL64onpSRnFYJbJkFaQ20ug+xytL3Rb5h21x9WGhpG0MMatKDiUdF0i9/nWXUdTvDRvyz+ECADAgVuM/X0FxmVFK8sKPz1AKBXbkkTGL1PTGVzspLDsuicZokSi06dafgL5UeIYKt+aPrl/ypWIcrDCmaUwP/CXmmmkdixj9zFq4kSUHl4lKphLaThjpUOnjWWCMkPU/x0E/aCDkP2mgnsJohSv8p0g6pFhjlproP74JbKOwLiy7PQt8QdbPsWMJVQ5HJZT+ce3QR+4u/Ge2TIA==",
+   "level": 5
+  },
+  {
+   "id": "b261206p2",
+   "date": "2026-12-06",
+   "slot": "pm",
+   "n": 2,
+   "kind": "행렬",
+   "title": "세 이웃의 셈",
+   "text": "5×5 칸마다 0~9 숫자가 하나씩 있어요. 맨 윗줄과 맨 왼쪽 세로줄을 뺀 칸은 모두, 그 칸의 왼쪽 칸·위 칸·왼쪽 위(대각선) 칸에 있는 세 숫자로 정해져요. 모든 칸에 같은 규칙이 쓰였고, 계산한 값이 두 자리 이상이면 일의 자리 숫자만 적어요.",
+   "grid": [
+    [
+     "1",
+     "8",
+     "6",
+     "8",
+     "4"
+    ],
+    [
+     "9",
+     "3",
+     "6",
+     "4",
+     "4"
+    ],
+    [
+     "4",
+     "1",
+     "9",
+     "2",
+     "2"
+    ],
+    [
+     "5",
+     "9",
+     "2",
+     "3",
+     "8"
+    ],
+    [
+     "8",
+     "?",
+     "?",
+     "?",
+     "?"
+    ]
+   ],
+   "ask": "맨 아랫줄 ? 네 칸을 왼쪽부터 이어 쓴 네 자리 수는 무엇일까요?",
+   "input": "number",
+   "hint": "세 수를 모두 더해서는 맞지 않아요. 세 칸 가운데 두 칸은 더하기가 아닌 다른 셈으로 묶여요.",
+   "h": "046da1f5fcf5be5e0f607726c5056ba9189f46679fb03ae64ff96b642bb43d72",
+   "x": "KF3vsTqV0rM7m/YFAQy+TdG6htLSAEV5UQsl0PPyl45gLi/PBtOEEincfh8RExS53wLEHknF49psvM1EJZdo5sulTfpWgcKxo+vKeNxRpJJG4oZ/5LkGL6g2Cjb4PMm253RtBAZ6/ct4GW/+zsiKsrr3Du9iT2HzicMNBh2pZHa5plBAsdsJ6moNQJ1AcNSwB7dfAcdS5yiD5Y/xoxEDHUDnVmYwJOhJ/onqQjMHZaAW8TFYrPl7UsxDVvmrCSCWLHrumDunmesr2c6phCGkMDL7+MPCpcuR2VhRWTeW7DKtR8RAi541Zi0bT9oMfYv3BCiCelrwgT4dqYoNVcljomWIL4w=",
+   "level": 5
+  },
+  {
+   "id": "b261206p3",
+   "date": "2026-12-06",
+   "slot": "pm",
+   "n": 3,
+   "kind": "논리",
+   "title": "공통 친구만 아는 모임",
+   "text": "1~6번 여섯 사람 가운데 몇 쌍은 서로 친구예요(친구 사이는 늘 서로예요). 'A와 B의 공통 친구'는 A와도 친구이고 B와도 친구인 사람이에요(A·B 자신은 빼요).\n이 모임에는 세 사람이 서로서로 모두 친구인 무리가 하나도 없어요.",
+   "clues": [
+    "1번과 5번의 공통 친구는 딱 1명이에요.",
+    "1번과 4번의 공통 친구는 딱 1명이에요.",
+    "2번과 3번의 공통 친구는 딱 2명이에요.",
+    "2번과 5번의 공통 친구는 딱 1명이에요."
+   ],
+   "ask": "1번부터 6번까지 저마다 친구가 몇 명인지 차례로 이어 쓰면 어떤 여섯 자리 수일까요?",
+   "input": "number",
+   "hint": "2번과 3번의 공통 친구 두 명이 누구일 수 있는지부터 따져 보세요. 공통 친구가 있는 두 사람은 서로 친구일 수 없다는 점이 열쇠예요.",
+   "h": "aabc131cc49737a28c4788d35022c1fa5d77d5866df219e9816e3e6e9c08db7c",
+   "x": "TwASAFNg2oPbRSgTcDozeVNTsR4Xx828Uep+iSCl2Sk4RfPFF39Xv+Hgpknky28jubykyf/d3TZkcWaGH5lNgtRebseCClJTGmz+RvExfOdvnRArQNx4NtacN4wdd+kWp/s1GQc+TP4sDbgNY08hYwkWVC93EugJHEU6sjZOd3T/jrdfulhY18iYKs+ySuhq5zBDEr/8S8bkiL+fl40bFEwJ3Zl+o/6kreVYIxuWqv1Fxz4NQ3OLSYTjb66WrgDgzz1ZytwyOrc2JhyeqvWxDwTWtoKoMoEVuWGTB5Ob3ikCfZVA6OkNuV8L58FUYbdk77Z4Q0yDUmTI1lmQohca8++3p4mPz2bqXa64HaGx6vS5JSEubB8UhVuj+njde7KqUKgQl84obVW8IwWdX30qeM+fhL5m9EUuXf1Eq8/F/JWSeiiQmiYAoxKmcP6c0IxKjz+QAy+0IodNtKIAWAzNdhty+oXDM2ES6tcGp9dBLysg+ov2/NskWLQCYFUdYZyraoPXlhiQQYQdLP2HBZCEMnNWQ9A8gh5nnteCYKqZN0vBFR5QD0i8ZIG8ErLKllJ2rQu1uk6Tui9EGxmMjkf4PIQDymngIm/e/8+b4nJEm05ig2Q1Zsog3OZADfAFH1qHcVXXHCSLv3e8e0Xzoz4q8vjGqB5I+pdEzxIN2CoSjAPcKIad00gPO3hLVDXjVyGAjjkQ0v1PsyxggHRAQzqitoNOL5Kou+i4bOgNBua00U4kSUmfgl4=",
    "level": 5
   }
  ]
