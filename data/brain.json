@@ -1,117 +1,7 @@
 {
- "updatedAt": "2026-12-05T02:10:00+09:00",
+ "updatedAt": "2026-12-06T02:12:00+09:00",
  "note": "최상 난이도 두뇌 게임. 정답은 글자로 넣지 않고 확인값(h)만 두고, 풀이(x)는 맞힌 사람만 열려요.",
  "items": [
-  {
-   "id": "b261105a1",
-   "date": "2026-11-05",
-   "slot": "am",
-   "n": 1,
-   "kind": "수열",
-   "title": "두 갈래 걸음",
-   "text": "일정한 규칙으로 이어지는 수예요. 첫째 수를 1번째로 쳐요. 둘째 수부터는 모두 바로 앞의 수와 자기 순서(몇 번째인지)로 정해져요.\n7, 19, 54, 31, 88, 50, 32, 24, 21, 53, 148, 86, ?",
-   "ask": "?(13번째 수)에 들어갈 수는 무엇일까요?",
-   "input": "number",
-   "hint": "수가 크게 뛰는 때와 줄어드는 때, 바로 앞의 수에 어떤 공통점이 있는지 살펴보세요.",
-   "h": "0d7f2fb980ffedb164d6960bacf7819570fb09218d7521e7ed687b3718ae377e",
-   "x": "v0xxbL7Yap1x2BxdNhRIqNYO8Ciuv39CXb8EyGOTkjDKzakASR4Nd25Qn1vQfCKnYpHkJbtMrqoo6KYWMPZEhU22S5VKWCM0h6eucKbeg8LXlfXChGFCI/PkIYenbBw6rXIWTKVA5qsGkTM89GEBt1GdIwbWQQGGFIsRcUgd9mElU/El4Cu0kr52JgsLUP+k5qrtsG2AgClvxS2p3U0EeAZGdVfIyyQmAa/Fb2eVVgSFe/2IawR+GGyXTeqk8CnkJGI1q8S8h7p94Plz1m16C2ihJak9Fru+5OfLkyrERbKH5giMEAgFSd454dHF9REBO9SzBzRj2Dqmi/BNgHEnuBZkLeKX9R/XE1IJgVxFGy5xSbmokK9J86zkrgZoQ78=",
-   "level": 5
-  },
-  {
-   "id": "b261105a2",
-   "date": "2026-11-05",
-   "slot": "am",
-   "n": 2,
-   "kind": "논리",
-   "title": "여덟 번 구른 주사위",
-   "text": "마주 보는 두 면의 눈을 더하면 늘 7인 주사위가 있어요. 그 밖의 면 배치는 알 수 없어요(흔한 주사위와 좌우가 뒤집혀 있을 수도 있어요).\n주사위를 굴리면 가는 쪽 아래 모서리를 축으로 넘어져요. 예를 들어 동쪽으로 굴리면 서쪽 면이 윗면이 되고, 윗면은 동쪽 면이 돼요.\n이 주사위를 동→동→북→서→북→서→북→서 차례로 여덟 번 굴렸어요.",
-   "clues": [
-    "굴리기 전 윗면의 눈은 6이었어요.",
-    "네 번째로 굴린 뒤 윗면의 눈은 5였어요.",
-    "여섯 번째로 굴린 뒤 윗면의 눈은 3이었어요."
-   ],
-   "ask": "여덟 번 다 굴린 뒤 윗면·북쪽 면·동쪽 면의 눈을 차례로 이어 쓴 세 자리 수는 무엇일까요?",
-   "input": "number",
-   "hint": "처음 북쪽 면과 동쪽 면의 눈을 글자로 두고, 굴릴 때마다 여섯 면이 어디로 가는지 적어 가 보세요.",
-   "h": "bb247e803933996f0ef153d36854b556e13470acc023defa96d5fe971d6dd0f1",
-   "x": "pQxacNE9YUV1nLD9kkItl0DFTaYNtXaUhqlWNJ4fKL/fIwurMH0Q+rp0qwjtJ+ha/pBkdAfSgjELSa1DuGPGM9tUgN3yY/ojjNbFXWjtJjZj1ZAai/dS+6SQlYC+K7Wso7a5iQlEGrblSuu0Dr61hopdVgMHX9cdjtMh1PpkxlNTyi6c0hix0p8Rb5IBh+TzcY5xLBKL2yKXryMCPfDoVimJ6Jl8nmDGrhyIGFIRsAlF0NrZ4oJsLhgnwAAZE18eVc4jwYSUFnedTFeVHcqPByQrLIu0f8SIFo7z3ZHsi5QEi0r8sVpIafrHc6kYZC34+t0HtdvuzWM5T7BReHpiqlZaSl0mGzeTo/yuQTflk9WQO0fzh3uft+WxTeJQk5ikrwEtEV9Tymsbx88BIiSOHMQHefiUePOe9+AwYUaVo3ipJXw2vkiMmDERam4mMuDcfbUq/H0aJil2UUjzGBBDAB+Td7c1W620R3NBnKHXLO24MZmvxNypDxXu3OCu+e/ovNGOZPMaQW0xuXq5P8bxdvQQTHF93P+ZbNpgc8VwU72dyxP76HHni1IVx0jDNx0VqSxfHUCv9c5gLZ/1mZ7qq+c57swQ/i25lObNZgmalQ+FyRigKHHDdXAJlyOwxayoxk2647og16OPbRl8DuSlAUmj95S/vBUIb+zLvqqDivpSPDpflAd4i5me5KbX1awtEg+R/c03dWtu",
-   "level": 5
-  },
-  {
-   "id": "b261105a3",
-   "date": "2026-11-05",
-   "slot": "am",
-   "n": 3,
-   "kind": "수리",
-   "title": "77로 나뉘는 거울수",
-   "text": "앞에서부터 읽어도 뒤에서부터 읽어도 똑같은 수를 거울수라고 해요. 예를 들어 123321, 400004는 여섯 자리 거울수예요(맨 앞자리는 0이 아니에요).",
-   "ask": "여섯 자리 거울수 가운데 77로 나누어떨어지는 수는 모두 몇 개일까요?",
-   "input": "number",
-   "unit": "개",
-   "hint": "여섯 자리 거울수를 자리 숫자 세 개로 나타낸 식으로 바꿔 보세요. 7과 11로 나누어 볼 때 각 부분이 어떻게 되는지가 열쇠예요.",
-   "h": "b6ed8b01e2f4a331d2f244da9e8db740e913b3faeb8e2f78847f8cf0d33dd4c2",
-   "x": "EV+SXj9JMpSKyAfA+DEjGXsu7QK92i6p7FTKGbdFD0bLbpWyVqJuMQixM7IA6akOP2dketr21EwQIBIRjk9sgIzMO+NOQIFpo8L237rt6eBWBgM2akxhv2iDe72ANawGVRdiCcZBoT4apPBNfG2XZitAraC16Tao+STabahHs4pRTta2acbPtTj4YgbpfqD6KUOL6Bu77N/89vHFdy1USDKz6JLvRNarFSYq80fAOFb+0bC3gEnIAUT2kgBRHPlc22gMkPX7csdjyzYPVsoNwSqC5oeWCPN78N3ew8kFR+YMHhUNiAx87zAhp9fm9JrukIpu/nPMeUmSWJgfYkbT3kB6DBq94NjJcr5FRKT0gPRxjQ3N0luL35VeyYOn1I81jNu5CtEV38wdk+xg+Ec1CbdQMkcr3b+4QP0xVk0JyTcyJ37c70PUGaTp7FGYkjwgWEmYRxIXPdKbzbGcnDJP2OqR3CvzSCSwwndYn/7r6YbtpZJS5Ilt0xomuB/SO5cc6IBMR+s=",
-   "level": 5
-  },
-  {
-   "id": "b261105p1",
-   "date": "2026-11-05",
-   "slot": "pm",
-   "n": 1,
-   "kind": "참거짓",
-   "title": "말한 차례를 맞혀요",
-   "text": "1~5번 다섯 사람은 저마다 참말쟁이(두 마디 모두 참)이거나 거짓말쟁이(두 마디 모두 거짓)예요. 다섯은 한 사람씩 차례로 말했는데, 그 차례는 알려 주지 않았어요. '먼저·나중'은 말한 차례를 뜻하고, 나중에 말한 사람이 없으면 그 수는 0명이에요.",
-   "clues": [
-    "1번: \"나보다 나중에 말한 사람 가운데 참말쟁이는 0명이에요. 나는 2번보다 먼저 말했어요.\"",
-    "2번: \"나는 1번보다 먼저 말했어요. 나는 넷째로 말했어요.\"",
-    "3번: \"나보다 먼저 말한 사람 가운데 거짓말쟁이는 2명이에요. 나는 1번과 바로 이어서(바로 앞이나 바로 뒤) 말했어요.\"",
-    "4번: \"나는 첫째로 말했어요. 2번은 거짓말쟁이예요.\"",
-    "5번: \"나는 1번 바로 다음에 말했어요. 나보다 나중에 말한 사람 가운데 참말쟁이는 1명이에요.\""
-   ],
-   "ask": "말한 사람의 번호를 첫째부터 차례로 이어 쓴 다섯 자리 수는 무엇일까요?",
-   "input": "number",
-   "hint": "1번의 둘째 말과 2번의 첫째 말은 정반대예요. 그래서 1·2번 가운데 참말쟁이는 딱 한 명이에요.",
-   "h": "af96dc858ed4d1aa93ed4890a2ce0cf1f31cba9892f9ecfd7584c007fe606592",
-   "x": "oNo2fddIbk6EZxRk1LHfBmQpMQTCE15EJYMLcpNYFERNG3stxwdELJ77vpENYQdB9xJoQbRWqoJpwjUur3+7Hc/go9E8SVtkHNXCn6ltZ9Kc6b+QrDr16ky2zYM/wSx4TivF4F2Rhj7hpO3hU5Qcz1S0uMBExOPzXBI1syYpCMjSeqx6+PrXmvTsBfjtfm15WGzBvR7AJuDS+QpV9Dh/hloRRvkvXPOPMAmVpCy+v+tml8XJdAGojSxUcWKYWiUyu+V9qePrkIewQoWreYgjVLz/KOe2Yxoo+4xa9DGsQCBEsDIgiARa++eH83kMNaJxgvBb7a3tTar79DQc72aE4WUJnjIvALQ2fLJ+SfS9IAYSk6lN8o2nxeFGF4xKyjOquFDNkLOa1c18ryw7tgsP8nmL2uCq/Jxwqm0c/dbpTIU9ROpvyKMQTxGMPs/RCShvroaQI97I9cJPZV3e9joQHn+XTqGEylzd2CW1ahEzCtdey5uCuK1ta1jmxIpjY1jDqscevZA/oIaKjcPWsNPFL1RVpUA1OmVxhvZVAQPClhoDJIpvH4fhAN3WEg9eG8sB7uZaDZi4MLqURrsSoU/Kp16MQdj6yt+j6lmt7j5IJEoBEvM8fdUDO2eLraUGARUW/q9KGxgn4HlzmPVrNYf3OLiMKXwl+OsOSoJlr2VT8i6gz5WtPqF2iig2xgfsuOPJn6NGsw6F91r+a6F36huM7l1dzKtR0LblcaO0tNIA4wN6JFvuYp+zNcYu2q3hXTl2U8NEQIzAag/v1ZX0tz89qElBY2xZp/G7Q7qaCwVYVWRfmH//wGhGTsevzHqS/f89GCRlpXRU4KwhSEEhpX8z5h4hnAwB78+jFeN8AMLF6fhe1c91pnIvdj9xKXKN5iaXwgv7TvdgIE1lKgdGizwMSj3tlx1MsAS6DUARYrrRRtKklCINlJhmn5ulMTV9dQnG65IT5CwNKg5vx+8guKCghEKSdICUeLap96ok+oatjsM8pRC45g9Enk+pTfhCLKOEaVoIOAvdrMFUB7MVnYCxq9P16JkwnRE2LdPo3DNm2gZJy+qOknRuw1Og0sfAlxrcLDW9T424u+zsI1/Fx5wAeDIKGCmxlZim2QmUXA==",
-   "level": 5
-  },
-  {
-   "id": "b261105p2",
-   "date": "2026-11-05",
-   "slot": "pm",
-   "n": 2,
-   "kind": "암호",
-   "title": "제 자리를 부르는 수",
-   "text": "숫자 1~7로만 된 일곱 자리 수를 한 가지 규칙으로 일곱 자리 수로 바꿨어요. 규칙은 모든 수에 똑같이 쓰였어요.\n2531746 → 5732614\n3317552 → 1132553\n5262714 → 7212452",
-   "ask": "같은 규칙으로 4172536을 바꾸면 어떤 수가 될까요?",
-   "input": "number",
-   "hint": "바뀐 수의 숫자는 모두 원래 수 안에서 골라 온 거예요.",
-   "h": "1ef0f49e2ebc97c545c2e00cd2f2815756551a89e94b8d66aecdbdf65b4b4503",
-   "x": "MOKFXRqdd6z7vhccmxZ3suLsDm+qIILX6C5o3Yfv+WANkEvL+Kq3sJn5zOnNs68L6yNOfDc3gEe+QthBrGohGsLhHxB/7tDE8N+cLur37UW+Ql/92mDqUnJnUguisV0LyiefErSM+Sbp453W9kKTSFKTD/sAi2HAl5WRypnWCV1H4Cz2d+fy1Vhj5ZwztozM89MN2p+KHnp+Zejag7C8yTa7dEfrnpbIB0Fh7ryE4RiG+UcIYiDXJ5N+1ttsWhZ8Qo3w6R9OkYmIGB6RLokJaJScapSZRv3aD1CIQqKQ2ZQpQAaAykuWRfUU+PpZXQTP9m1oM2OyU4Ykdi8uvGUy/usYo+PgG2n2sUfAHHOxBvWvCip1SFf5pIZxTs9EjL9ueN3ftizigm02JtOxEmjdDLlJ8KB5k2rerYpkjhqYrXmiFzopfXRT2SMU1JJRc/Mgsxys3GuRdaiJlzjR2azTjVmI1f36IRkXTuIgk5JL",
-   "level": 5
-  },
-  {
-   "id": "b261105p3",
-   "date": "2026-11-05",
-   "slot": "pm",
-   "n": 3,
-   "kind": "논리",
-   "title": "다섯 열쇠의 짝 찾기",
-   "text": "열쇠 A~E와 자물쇠 1~5번이 있어요. 열쇠마다 맞는 자물쇠가 딱 하나씩 있고, 두 열쇠가 같은 자물쇠에 맞는 일은 없어요.\n열쇠 몇 개와 자물쇠 몇 개를 골라, 고른 열쇠를 고른 자물쇠에 하나도 빠짐없이 꽂아 보고 '맞은 짝'의 수만 적었어요.",
-   "clues": [
-    "열쇠 A·C × 자물쇠 1·5번 → 맞은 짝 1개",
-    "열쇠 B·C·E × 자물쇠 1·2·4번 → 맞은 짝 2개",
-    "열쇠 A·C·E × 자물쇠 3·4·5번 → 맞은 짝 1개",
-    "열쇠 A·B·C × 자물쇠 1·3·4번 → 맞은 짝 1개",
-    "열쇠 A·B × 자물쇠 1·3·5번 → 맞은 짝 1개"
-   ],
-   "ask": "A·B·C·D·E 열쇠에 맞는 자물쇠 번호를 차례로 이어 쓴 다섯 자리 수는 무엇일까요?",
-   "input": "number",
-   "hint": "C 열쇠가 1번 자물쇠에 맞는지 아닌지로 나눠 따져 보세요.",
-   "h": "d54f29052b19dbfe4428fa31c5177011afb026e67b32a561e0f6a1773eed3f18",
-   "x": "OLomsvURTVQxY/S0lWfh1SWI2HtouPkF6Z6qmcqSobrxht/6/X5JTz8NkVfWR7L/HjxCGbaN0zL4bB8gaw8xEd//9CJwWEW0jsQyJA4iheCtbglKCudgnvO2HmpXFktKDiuiL26Pns/ypyCX5w/J4zEZsUhNLq1CFjs+V24OC1uxl8sy6SDy133L3ICUXBO+JTKNCCFjtsVbnesffQCmVrU/ZCxIrXwYiiHZUBn6bSWAqF0p7jsIVmtQxZaAvwhXfPVZZlTdRnUV9L49ymzMbRISpoFltmZhPnS/3LfJW1zhZmiZ2XruaQZI0Mu/CjFKNDuDf6QPo/JddLjq+N3HBLLKHNDw5tU1Er76df8czcIguFhV+7cFVeY04t5QoWkQfd9EQQfdEWgmRuBHMzptvVxPPVTv6suXlVWrlenCcdQmASrBUCAePiJYg9i1aXB4sWCL/kDZt5XdOrTkA7yNieiQxf4vEiK1pP3zN0RjKiWe7LM2suKgO60hTieMS+Ppz56BGE6/Do0Y27epWOn2C+0dk+9464rTS+0w5Pw+vHwBwJwmzEwW2z6KJfd4sNuJp60+ZrYoB6Avz2vijYtqZASuVObpvIYRdT3+U7IWl5BhIFLyL1izgx/rPbA3vlcU37ZAEOEpJHDMkuKPUJIjvUrqGhpyjRaV/eOV8HBRCPqWeP0PNhvhgLJcleq1aftH4kPNvXwulC8VfTUwLlI2Yn/XpEawh5xGrNaRGSesRXpEhqWhkhvHG8QlUT6f4iOdKLoMKQ==",
-   "level": 5
-  },
   {
    "id": "b261106a1",
    "date": "2026-11-06",
@@ -5277,6 +5167,158 @@
    "hint": "2번과 3번의 공통 친구 두 명이 누구일 수 있는지부터 따져 보세요. 공통 친구가 있는 두 사람은 서로 친구일 수 없다는 점이 열쇠예요.",
    "h": "aabc131cc49737a28c4788d35022c1fa5d77d5866df219e9816e3e6e9c08db7c",
    "x": "TwASAFNg2oPbRSgTcDozeVNTsR4Xx828Uep+iSCl2Sk4RfPFF39Xv+Hgpknky28jubykyf/d3TZkcWaGH5lNgtRebseCClJTGmz+RvExfOdvnRArQNx4NtacN4wdd+kWp/s1GQc+TP4sDbgNY08hYwkWVC93EugJHEU6sjZOd3T/jrdfulhY18iYKs+ySuhq5zBDEr/8S8bkiL+fl40bFEwJ3Zl+o/6kreVYIxuWqv1Fxz4NQ3OLSYTjb66WrgDgzz1ZytwyOrc2JhyeqvWxDwTWtoKoMoEVuWGTB5Ob3ikCfZVA6OkNuV8L58FUYbdk77Z4Q0yDUmTI1lmQohca8++3p4mPz2bqXa64HaGx6vS5JSEubB8UhVuj+njde7KqUKgQl84obVW8IwWdX30qeM+fhL5m9EUuXf1Eq8/F/JWSeiiQmiYAoxKmcP6c0IxKjz+QAy+0IodNtKIAWAzNdhty+oXDM2ES6tcGp9dBLysg+ov2/NskWLQCYFUdYZyraoPXlhiQQYQdLP2HBZCEMnNWQ9A8gh5nnteCYKqZN0vBFR5QD0i8ZIG8ErLKllJ2rQu1uk6Tui9EGxmMjkf4PIQDymngIm/e/8+b4nJEm05ig2Q1Zsog3OZADfAFH1qHcVXXHCSLv3e8e0Xzoz4q8vjGqB5I+pdEzxIN2CoSjAPcKIad00gPO3hLVDXjVyGAjjkQ0v1PsyxggHRAQzqitoNOL5Kou+i4bOgNBua00U4kSUmfgl4=",
+   "level": 5
+  },
+  {
+   "id": "b261207a1",
+   "date": "2026-12-07",
+   "slot": "am",
+   "n": 1,
+   "kind": "암호",
+   "title": "거꾸로 선 짝꿍표",
+   "text": "영어 낱말을 한 가지 규칙으로 바꿨어요. 규칙은 모든 낱말에 똑같이 쓰였고, 바꾼 결과도 글자 수가 같아요. 알파벳은 A, B, …, Z 차례이고, Z 다음은 다시 A로 이어져요.\nBRIDGE → MSJYZD\nHONEY → UMNQV\nWALNUT → FINHAO",
+   "ask": "같은 규칙으로 JOKER를 바꾸면 무엇일까요?",
+   "input": "text",
+   "hint": "결과의 첫 글자가 원래 낱말의 어느 글자에서 왔는지 먼저 찾고, 알파벳 차례가 한 칸 차이 나는 두 글자가 무엇으로 바뀌는지 견줘 보세요.",
+   "h": "881c9fae35cd2701da682b8f86c0898027790f8099d9fe722a45f2ad3343ccfb",
+   "x": "7+zzbYba0N6uj4/u8CwxseQiCpfN6fdVcx8KYSWzss+KViWts9lvS+eBOIbqlJKI60Msvo8HttshUk+ob5chwnn93y/YSOgFw3hbdUfRB480B/Khb4yr/8qudXPUwNvn0rrk4RP2D+lgCLFrpzBIMqV4Go6ObQB+VEFyzv40zcON/36eR3RKBZKPhsL66wkbF8MWC2+I9O0A8Cq4NfP98C1VtfYPVlg/xf9zp9G5unfOO+lM4iGi0DnozSPpGFTPGq/zWRzU+mLYrsRNO9iF9eq1kRypMqjCSAejNZyaj+gpp0TQP5tqy5pZ7v7ensdkvvjhQrS9IUFEM0j7Qf5dxNGJ3AIyibyGRLPc3lTDujP6qTOjXWeWheUpHTWwYO2o5sTFn27CmDWZuIRrbWDFxBgWLIz6URSr54ZfSbc5wQBi8l3e4vWY/wmhclnHtyq6z66XcdZwCpMKUDD4AZJmwZkGb4ZK+7M2gYZIIoKdsXjX7d3H6XAB2QjLXCZnkFKGngDzsta2JJ2acBNtjP8KrgFpDH1yS2g3mxs8djpuNiL2w0zE1WPLQM39",
+   "level": 5
+  },
+  {
+   "id": "b261207a2",
+   "date": "2026-12-07",
+   "slot": "am",
+   "n": 2,
+   "kind": "논리",
+   "title": "두 장의 단체 사진",
+   "text": "민준·서연·지호·하은·도윤 다섯이 한 줄로 서서 사진을 두 장 찍었어요. 두 사진에서 선 차례는 서로 달라요. '왼쪽'은 사진을 보는 사람 쪽에서 본 왼쪽이고, 자리는 왼쪽부터 1~5번째예요.",
+   "clues": [
+    "두 사진에서 같은 자리(왼쪽에서 몇 번째)에 선 사람은 아무도 없어요.",
+    "사진 1에서 바로 옆에 붙어 섰던 두 사람은, 사진 2에서는 어느 쌍도 바로 옆에 붙어 서지 않았어요.",
+    "민준은 사진 2에서 사진 1보다 딱 두 자리 오른쪽에 섰어요.",
+    "하은은 두 사진 모두에서 도윤보다 왼쪽에 섰어요.",
+    "서연과 지호 사이에 선 사람 수는 두 사진에서 같아요.",
+    "사진 1에서 서연은 하은보다 왼쪽에 섰어요."
+   ],
+   "ask": "민준=1, 서연=2, 지호=3, 하은=4, 도윤=5로 바꿔, 사진 2에서 왼쪽부터 선 사람의 번호를 이어 쓰면 어떤 다섯 자리 수일까요?",
+   "input": "number",
+   "hint": "민준이 두 자리 옮길 수 있는 경우는 세 가지뿐이에요. 그다음 '옆에 붙었던 쌍은 다시 붙지 않는다'로 사진 2의 모양을 좁혀 보세요.",
+   "h": "72b914c80cc91844f31aadcc4cf250d084c87a938081305da11b7196bc78db97",
+   "x": "TnwR3hkCnDKVTs4o4VpkF9uTHQymSyJzWSsYJxLkbIhnoritPrp46OQlWV3+Qt0cCpKpszWuMfI5b3ArSUy/veBneaWEMNtZ+lTqFakZxqQK4C7YZdEI3NVukEch8qst8E1YzIz1ND6ESiIpljNcBJe41ZQcvd9N/4gJkdy2/VBYhcqPOwbIwFpSOYmk1Yhao0wXUMqw+OI4lTdySlQ353eZT/ClfIVhdM85/zn6cHllE7QnuNmwtKt7ASYU3cLZWC97qxggBjq+g8D6Pt5kvoI7n5bxBmAgym3kRB6N7dcieUxsk2Qh58pLPqZqwS+WuIKqyIM4PntcdTMsOZIRjDcjYX6MKIsVkKbcZ/tllYD4ECB5J4ZE0WDrOBux9XXydw2+xCiWQiEU9RSz8EkvFHbjTLM9Hhm91M+4rjhrmGClFL/kvCATQm21yaXB1eayv8G8Sm+GvYzs+KSlwVl9Qov/mcx8XDLT9RgP5jIzk4wn1FaNp7istjuZ+Y8TOO1i+fXYxyDc2E+PgYw4Mhxrv6QIC12F/cnKMbtyj3HL85nXE3q6jVvQotKylWCvL0XqqiTCt28Ips8tfYyaP3R5nknKHHsoXqeTG3yzvIv/yjmgrMq7TwPKMmK70ERKmFUZErTNKz4YY6ALIlZ4wUtIHdPGNDHjxWenM9ZSDfooNa12IfCsKanDWc3J5UkFF3VLbQQJhZGRHVQvysZtCPPiCF+K8jLbyC+1oQ3RoFiiKCmUoLvrouBBVP9hfFB4EWlEhr+RxqdJwKrNIZmDwnjF14UHI1QJG2U=",
+   "level": 5
+  },
+  {
+   "id": "b261207a3",
+   "date": "2026-12-07",
+   "slot": "am",
+   "n": 3,
+   "kind": "수열",
+   "title": "덜어 낸 합",
+   "text": "일정한 규칙으로 이어지는 수예요. 셋째 수부터 모두 바로 앞의 두 수로 정해지고, 늘 같은 규칙이에요.\n3, 8, 11, 19, 10, 29, 13, 14, 9, 23, 16, 13, 29, 14, 43, 19, 31, ?",
+   "ask": "?에 들어갈 수는 무엇일까요?",
+   "input": "number",
+   "hint": "앞의 두 수를 더한 값과 실제로 나온 수를 나란히 적고, 어긋난 곳의 합이 어떤 수인지 살펴보세요. 6으로 나누어떨어지는 합이 특히 중요해요.",
+   "h": "44b8c89dcf1e33c44f845e994db083230eb5cc08283112ce00419bacc2a05ac1",
+   "x": "p3zm48QtHCv/OOnTbGCQ1Mb5F63JgKgFWMKkxgZFcJb7quLEUkcdh2wOBIQKSR3fzWej+qvxw8TuvVoI0hXoqnHI3UGo07wCyORPgsEDRo5nauXQpCkzicblMADdSnTvoD8WFuH+h81VzMyZm5CrRECuh/dozbo9SKu/r8eKUZw3F2/4fJoYjABkL95gmNcZ2Wfn7m2sViiNgSDVD2JARf4IV3PjpYuqsUP4HqseHy8br53ranDv1xB4Yx/+buTfhPFEIPVRkjMDrT43oxPzYGecVjsWo880/5jxd5CKagsjmHcRWgXAH3aW6yVMlC3NG80eHJQ3c+1EuR5xxpHPdmXgZWATJPmis2Dk4i8wVTn7auTvBrGe9FQc0N4Y3SejvHUts23sbi9plVJy9VbzT3s3AXu5xrA16YR4y6HceCIcD65LJdbAoZUfPTg6ag9B5eCQeOu4+Q4sKL4fRIvlkW1aeMEwQoZHqExjSFJLs91L9TB48phCBHaxkDlkdGh0ToIenxU=",
+   "level": 5
+  },
+  {
+   "id": "b261207p1",
+   "date": "2026-12-07",
+   "slot": "pm",
+   "n": 1,
+   "kind": "참거짓",
+   "title": "열쇠를 가리킨 다섯",
+   "text": "5×5 마당에 A~E 다섯 사람이 서 있고, 사람이 없는 칸 하나에 열쇠가 숨어 있어요. 저마다 참말쟁이(두 마디 모두 참)이거나 거짓말쟁이(두 마디 모두 거짓)예요.\n'위쪽 가로줄'은 표에서 더 위에 있는 가로줄이에요(같은 줄은 아니에요). '거리'는 가로로 떨어진 칸 수와 세로로 떨어진 칸 수를 더한 값이에요.",
+   "clues": [
+    "A: 열쇠까지 거리는 1칸이에요. 열쇠는 나보다 아래쪽 가로줄에 있어요.",
+    "B: 열쇠까지 거리는 1칸이에요. A는 거짓말쟁이예요.",
+    "C: 열쇠는 나와 같은 가로줄에 있어요. 열쇠는 나보다 왼쪽 세로줄에 있어요.",
+    "D: 열쇠는 나보다 아래쪽 가로줄에 있어요. 열쇠는 나보다 오른쪽 세로줄에 있어요.",
+    "E: 열쇠까지 거리는 3칸이에요. B는 거짓말쟁이예요."
+   ],
+   "grid": [
+    [
+     "1",
+     "2",
+     "3",
+     "4",
+     "5"
+    ],
+    [
+     "6",
+     "A",
+     "8",
+     "9",
+     "10"
+    ],
+    [
+     "11",
+     "12",
+     "13",
+     "C",
+     "15"
+    ],
+    [
+     "B",
+     "17",
+     "18",
+     "D",
+     "20"
+    ],
+    [
+     "21",
+     "22",
+     "E",
+     "24",
+     "25"
+    ]
+   ],
+   "ask": "열쇠가 숨은 칸의 번호는 무엇일까요?",
+   "input": "number",
+   "hint": "A와 B가 둘 다 참말쟁이일 수 있는지부터 따져 보세요. 그다음 B와 E의 관계로 경우를 나눠요.",
+   "h": "c4c328ec098fe5c6d4ccbb4070c5d578007f7bee91957c2be14938ab13887af6",
+   "x": "sVuMM0bUPlzhMZxmtdF1KSi42oyTHmdFEePSpUAhBfM+G21R2et7QOhJzVcqY2MOxx63hfz1gZST1g48gOk1K/+bJFAHnJ4ecON3HBrQeG0GXIz7qyA5OlENin6zgVv3QexvfLxxGxkc8Nod81ZYga2LShh5P+3e6aDJHkmJhcdMe59C8byTFcQefjJfSsuPJ7WiNeiRgGUQlbNmPii60Yu2rAguBw73Zt5D+UtkXAoBEWU/UfAWsVMQ5tgausCdvRhYbIy7siqL/9ADdNTgY3kR0KFywGz92nApmKZ1wtWhRgwZtfkNLFdEA/SsJ/TXvHMhP4VovYtvtBXDkdlS4PjjmOmueG+VUH4urScdQmTba9kY9d9fUD6OQTVEWadASChxfpF07XxcYxwct3vKUy/ORXam+mKby2iPRZOwBBJyxPNBGrdECompeDbotla8qydJua55LtohQ3Xw634q30z1CdMWkt0qg218h/GKOtCKWBgVSetpDk+6dkMt7ggZeYOlGbYy7HB75NwbNRUkuF76baTAEsOIUJlrncWjRjZYcUUrattX/QuY3nprviy9uenC5ZtxMvFLCQptPuE=",
+   "level": 5
+  },
+  {
+   "id": "b261207p2",
+   "date": "2026-12-07",
+   "slot": "pm",
+   "n": 2,
+   "kind": "수리",
+   "title": "한 꼭짓점만 쉬는 선",
+   "text": "볼록 팔각형(안쪽으로 움푹 들어간 곳이 없는 팔각형)이 있어요. 대각선은 이웃하지 않은 두 꼭짓점을 잇는 선분이고, 이 팔각형은 어떤 대각선 세 개도 안쪽의 한 점에서 함께 만나지 않아요.\n꼭짓점 하나를 골라, 그 꼭짓점에서 나가는 대각선만 빼고 나머지 대각선을 모두 그었어요.",
+   "ask": "팔각형 안쪽은 모두 몇 조각으로 나뉠까요?",
+   "input": "number",
+   "unit": "조각",
+   "hint": "선을 하나씩 그을 때 조각이 몇 개 늘어나는지 생각하고, 두 대각선이 안쪽에서 만나는 것을 꼭짓점 네 개를 고르는 일과 이어 보세요.",
+   "h": "4a80d0bfa92c2a684bd3bb65b10ed375a1ecd00bfefd66c48f24001a560507ab",
+   "x": "vzJxHE6nxbAuTMN8rBZtZgQizAnBeVigVp1X/9f3MrO5N2zRyX70AK/0cpIJ74DDb30Nw17/9Hz3jUfaggksVYdRXPR3u4Sk+dWhdqh0/e6OVLb8fm6ZZvtGN1hllFChgUjq7ZNkT7m51iRal8pKZ9hWb5EYRZzRPZdRF8m6uibIOAUQ/RKyeHi653Qe+MkwfVl/NWjg5IVZza/EyDt2qj2QeKfsTFPzgVHnyQys+Pgl/crzq8PQxlSofxzYfdncclRI5DNJb0kCJoi2z9BG4cAkBCbbxnH4NZY0AxJngqzYeg97Jbcutr2/5LATqtQh9TZGo92NiqxEH2IADPBAMPKb9UBUSwxcCdAgaqe8ngrOA0Oaaiw3yyWQLwO5dmlUu/qfrxvovyKVhHL6eZXbGpJv+pCTo4iGuWFRRfY8UFl66mcF3ZTD50zjgEvJx4N1kO6w0LnngA2afXLN8sPDN08Tmy3MPYAZTkWVa8hOEkuIkujHRzZdiEHFkZuqd09FK8jpHqSW7xakEhBjUMFsj0vjoBcyB+kleFoSIMPvTosK/0I4kspG3Eff7YGggX3Gz0X4swthK3m7Z+s2vDmmkeXNL8+k/5dFmdQOEuSq5pfXpu4KiRoD3q2I2KueNW4CJuSGwhCkIorGZ6KY/ND8JG8+mkckgTd+1kZyviaMnSdGIrQev/PxfFyVhHk81BdcTz5uF9iBqOyFJ3mZxgW2zx+BywmaO1cUV1BapwUF0dB4/qK7184WCm9KdT61tTRYXftzA6jY3KmP4mcNA+in7TIbYavL+QrNtEELqENY0kAw",
+   "level": 5
+  },
+  {
+   "id": "b261207p3",
+   "date": "2026-12-07",
+   "slot": "pm",
+   "n": 3,
+   "kind": "논리",
+   "title": "다섯 점수의 통계",
+   "text": "민준·서연·지호·하은·도윤이 퀴즈를 풀어 저마다 0~9점 가운데 정수 점수를 받았어요. '가운데 점수'는 다섯 점수를 크기 차례로 늘어놓았을 때 셋째 점수예요.",
+   "clues": [
+    "다섯 점수의 평균은 6점이에요.",
+    "가운데 점수는 7점이에요.",
+    "점수가 같은 사람은 딱 두 명이고, 나머지 세 사람의 점수는 모두 달라요.",
+    "가장 높은 점수와 가장 낮은 점수의 차는 8점이에요.",
+    "도윤의 점수는 홀수예요.",
+    "민준은 지호보다 점수가 높아요.",
+    "서연과 도윤의 점수를 더하면 지호의 점수와 같아요."
+   ],
+   "ask": "민준·서연·지호·하은·도윤의 점수를 차례로 이어 쓰면 어떤 다섯 자리 수일까요?",
+   "input": "number",
+   "hint": "먼저 이름은 잊고, 처음 네 단서만으로 다섯 점수의 묶음이 어떤 꼴이어야 하는지부터 정리해 보세요.",
+   "h": "d969a6daab97ffa0181df99620ec1f0a88a0286fe2f685aaa1547b5bd01f6028",
+   "x": "SFEf1RMPz37QLpS4AaP4QA8rTTtU0m1yRhGfIYiwixO5kodnLkEsPMP7FLrQkXc6RHnNHVOmc6JvbOsefaAuuxrwa+NpbbVgYJCu6nVqcz+FITusBw0uspet80lm+F2q3yFmhbpNB4SzJ7SqQ4j5Hy7eCgpABYo+6fDS2Jf63+q/pn53b4H5rbRLq9BAjtJ1jzX8km03WZBFHIuJJZ0O3RBfpmfb3UQgHNpjD307Cn3EenOVaOPFjziM+nAF3by/9VmfiFlIuHigorEjoeMuI5SLPOlhv0CiawcYc0MKg35qIlQTT+ei49njULSGd3VYohnK8Ym14IWXt/oJJP5HeTiFnDhr0rX86yAsIkLN0OrpDSCvB/nYq1F9VCKSBIMm52LPAJKLRKwgadEFP1WvRfA4JrqHhe5jTsWsJNiojZSXsLB2u9aGvhIp0z3cyigVbUzR68oMxu1SO5iqxYPJspOu7Ab6YPt8urlj6r+4YhTbGjGx071tTdPh5ZjDNydpMt1LaN38O99xlzJ7AauEI0AU1OeDlL3JiTHt9PMRC0xILXkGrPKSTOC79woSfMOsEU+ndhft",
    "level": 5
   }
  ]
