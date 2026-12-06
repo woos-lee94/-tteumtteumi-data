@@ -1,228 +1,7 @@
 {
- "updatedAt": "2026-12-06T02:12:00+09:00",
+ "updatedAt": "2026-12-07T02:11:00+09:00",
  "note": "최상 난이도 두뇌 게임. 정답은 글자로 넣지 않고 확인값(h)만 두고, 풀이(x)는 맞힌 사람만 열려요.",
  "items": [
-  {
-   "id": "b261106a1",
-   "date": "2026-11-06",
-   "slot": "am",
-   "n": 1,
-   "kind": "기호",
-   "title": "수평을 이룬 시소",
-   "text": "칸마다 시소가 하나 있어요. |는 받침점, ·는 빈자리예요. 같은 기호는 무게가 같고, 받침점에서 n번째 자리에 놓인 기호는 무게의 n배만큼 시소를 그쪽으로 눌러요(바로 옆이 1번째). 양쪽 누르는 힘이 같으면 수평이에요.\n여덟 시소는 모두 수평이에요.",
-   "grid": [
-    [
-     "●▲·|●■",
-     "●■|··▲",
-     "■▲|·●▲"
-    ],
-    [
-     "▲●●|■■",
-     "■■|▲▲●",
-     "●●▲|◆▲"
-    ],
-    [
-     "▲■|●·▲",
-     "■■|●●▲",
-     "?"
-    ]
-   ],
-   "ask": "?에 들어가 수평을 이루는 시소는 무엇일까요?",
-   "input": "choice",
-   "choices": [
-    "◆▲|■●▲",
-    "◆·|●●▲",
-    "◆▲|■▲●",
-    "▲●◆|■◆",
-    "◆●|●■●"
-   ],
-   "hint": "받침점 양쪽의 같은 자리에 같은 기호가 겹치는 시소끼리 견주면 무게 사이의 관계가 하나씩 드러나요.",
-   "h": "583d9298e09a71a329138e863f99c3b343e7d22bbbd9bf8c025cfe6d524bb5e7",
-   "x": "19wo2zd27Ub5oON13qIXe1S7JzdjvKjdAkfzph8Oo5QbwbvTSojdfgqMWkYD16uS9klIAPsmrZKaOqqFNfeuKxZNgIToAOSPNyRV7P4lzygq3VSo66XvHZnZji+UNglNKWB/Kmo+sNLNOkyogYH6TZlTQvEaSxA1mDLlSPN+7L8zcxJ39IAL3YlkTy51nYBq2I2sW2Hbth+/62voCrIJQ+I868MS3xHLuDntQm/6JzYJv0wG3hHdALw9e2OcNZhs0/feac8EGYsyv19IvGDSwE66qz/NyEiI5SPJly28QHpMUZqUAZGu+P6zN0NjG7+RBYrOivFTOf+FeW2GkRbjZ+lZSzIY1jCREh1eDdOwaQAwMeonG2xEEbYF2OicyZxxDOFrZX1EgrZnRIoGIBmkQsLYB4ggCLMTTics9k7IQ/fbw8YNb0XnpO67vLZBadV42xkPyMbkQcIxDfYsOwkkVBxabRf99xAZvzYzcNdw8P9+3j55hirY4jKDPup4kZgi1ShhmmzQfLxSSXL5j4L7tsoFpuIJcFhu683xRktAgvXs09eno1z1sUS02rOssS5BY6/u3KFuyQu/H9/GgVs+8Xnc3sA60iSeCegHI6YrenDGgqoRVNQ7zWYm1rDvGI57bHiG0VM=",
-   "level": 5
-  },
-  {
-   "id": "b261106a2",
-   "date": "2026-11-06",
-   "slot": "am",
-   "n": 2,
-   "kind": "논리",
-   "title": "섬과 섬 잇는 다리",
-   "text": "7×7 바다 지도예요. 숫자 칸은 섬이고 ·는 바다예요. 아래 규칙대로 섬 사이에 다리를 놓았어요.",
-   "clues": [
-    "다리는 가로나 세로로 곧게 놓고, 사이에 다른 섬이 없는 두 섬만 이어요.",
-    "두 섬 사이에는 다리를 놓지 않거나, 1개 또는 2개를 나란히 놓아요.",
-    "다리끼리 엇갈려 지나가지 않고, 섬이 아닌 곳에서 꺾이지 않아요.",
-    "섬의 숫자는 그 섬에 닿은 다리의 개수예요(2개짜리는 2로 세요).",
-    "다리를 따라가면 13개 섬 모두 하나로 이어져요."
-   ],
-   "grid": [
-    [
-     "1",
-     "·",
-     "3",
-     "·",
-     "3",
-     "·",
-     "2"
-    ],
-    [
-     "·",
-     "·",
-     "·",
-     "·",
-     "·",
-     "·",
-     "·"
-    ],
-    [
-     "3",
-     "·",
-     "·",
-     "·",
-     "1",
-     "·",
-     "3"
-    ],
-    [
-     "·",
-     "·",
-     "·",
-     "·",
-     "·",
-     "·",
-     "·"
-    ],
-    [
-     "4",
-     "·",
-     "2",
-     "·",
-     "1",
-     "·",
-     "4"
-    ],
-    [
-     "·",
-     "·",
-     "·",
-     "·",
-     "·",
-     "·",
-     "·"
-    ],
-    [
-     "1",
-     "·",
-     "·",
-     "·",
-     "·",
-     "·",
-     "2"
-    ]
-   ],
-   "ask": "다리가 2개 놓인 곳의 수를 십의 자리, 1개 놓인 곳의 수를 일의 자리로 쓰면 어떤 두 자리 수일까요?",
-   "input": "number",
-   "hint": "숫자만 맞추면 되는 배치가 여러 가지예요. 섬 몇 개가 따로 떨어져 버리는 배치를 하나씩 지워 보세요.",
-   "h": "530b72440c9e5ebe79c35bf31bfd6f10b9d208716df482c0e99c2e76e6a830ac",
-   "x": "NPvVyj/DtqhR4/7UsFXq+XsYA3DP7tnbCNIvWZoLeoPJUPNwFlA18NhZsgoEcVnCwQoKg+UJASuItYNGsvopg/opdNjfkbPpqTHw8dbgnHPN52DQA77lNSHW9yAzxMzsHGN6wE8ioOxUv+iDAUQYGC5WVn/WJ3FjFjZbQCcc2TqchJpfP4wwCLEopYcU3w47SLGpg5Zx2S+to9vWOjv6CY1QtcgON41dF9lTQL/v889YFTxCUpvR1isqez10/w8kqbN0rQK81oyTDSPEc0wztRhdTc3LiwQff5vfQwpLP9vaAm6dDYcOUznD/wM0ab+ciCWhIHujl8b1ns1SwRjhe+lwBlw/V6TDuzR1v9DKBFHUyHpf9mJQwQp3VDTqy3+EIuohsDKXjNanL4w+fMrRUOcoKDPOUZtWvButmf/oW6IBG9+Li3gfkOR15VL2yZEeGludoWAdwngTXb+vLi2CfkIX/UY2huzfTyMzxVQjn1etxl2IIcHkj4Bw6MJGcIoRHOcB6bfIpNwI4lKgkgrzw3r6YHDQhvngjf6WDUUypQHUzejrU1yMFbcHQ9YYkH3zs8vWu7x081JS2jPFEPusch7ceeIzey1zjLkQR+GMefS4Pm9YloFFPcgIxqqA7fqjINc4aEAVQlcou0nVOsQUMYJVUI4rEFSjmS6/",
-   "level": 5
-  },
-  {
-   "id": "b261106a3",
-   "date": "2026-11-06",
-   "slot": "am",
-   "n": 3,
-   "kind": "수리",
-   "title": "가운데가 빈 점판",
-   "text": "가로 5개, 세로 5개씩 같은 간격으로 점 25개를 바둑판처럼 찍었다가, 한가운데 점 하나를 지웠어요. 이제 점은 24개예요.\n이 가운데 점 4개를 골라 꼭짓점으로 삼아 정사각형을 만들려고 해요. 크기는 상관없고, 비스듬히 기울어진 정사각형도 세요. 꼭짓점 4개가 모두 남아 있는 점이어야 해요.",
-   "ask": "만들 수 있는 정사각형은 모두 몇 개일까요?",
-   "input": "number",
-   "unit": "개",
-   "hint": "먼저 지우기 전의 25개 점판에서 기울어진 것까지 모두 센 다음, 한가운데 점을 꼭짓점으로 쓰는 것을 빼 보세요.",
-   "h": "3a0d1437f7c8ae1f06078ad61c2908d8dda2301eeafbf483a487fbb84eb42c77",
-   "x": "0/YmBrkL8DzPPlQY1dn87LMK/EMeRsH4WQZCqyC67nqriTa6caceZVgagGrhizlnFRVcLsQ2n+kVOZ7pr80PSNHLeIbOGP3r8edj+kdpzgfRYclI2bpqvGfbkcSEG4zsoSHij8alpDFBhEYPjJ7TXaJQSf38jtSOcOy3DnIqaIClvtmJ8SLSh9GzhbtPOK0eUWldwzVXT/Q0ylJSveR9DbJlB3tbt7tKPsmMYcZFjb1sBaRc+ujUU29FMinYDJCqkschGPWp0BiEmXGHbBEjo/+bv6UFkKulsJL2YbvCxpLlmae7hR2kZs8/bBQo3+nuR9i0XYRxE4gXl9Mv+AhQVXSCBc0oBgyNlVBdJRfkTwnXlen7OZ3XWKpFCzynsq03dMQbotEyK77yoNhI8tg19WdRkWrNqXZ2ANs5kKX2+3S27L45JbtGKQKc4M+euF0iq5OBW62nZqHa2MmzBA6Q9jmRZSICUc8+0KbsMRxS7C00KTAXwzk=",
-   "level": 5
-  },
-  {
-   "id": "b261106p1",
-   "date": "2026-11-06",
-   "slot": "pm",
-   "n": 1,
-   "kind": "수리",
-   "title": "같은 보폭은 싫어",
-   "text": "민준이 바닥에서 14칸짜리 계단의 맨 위 칸(14번째 칸)까지 올라가요. 한 걸음에 1칸, 2칸, 3칸 가운데 하나만큼 올라가요.\n· 바로 앞 걸음과 같은 칸 수로는 걸을 수 없어요(예: 2칸 다음에 또 2칸은 안 돼요).\n· 6번째 칸은 부서져서 밟으면 안 돼요(뛰어넘는 것은 괜찮아요).\n· 14번째 칸에 정확히 멈춰야 해요.",
-   "ask": "올라가는 방법은 모두 몇 가지일까요?",
-   "input": "number",
-   "unit": "가지",
-   "hint": "칸마다 '그 칸에 마지막으로 몇 칸 걸음으로 도착했는지'를 나누어 경우의 수를 적어 나가 보세요.",
-   "h": "11ba857356f2fb13d900007b42079a3ba08b73c660fcdb27e510160899c83831",
-   "x": "5o9Vz/ZpJ9mVLB0d7dLPRn2vxFxQhW4qdDTYJVaHQiQAwC86O01AQswjen9FoYjHNTe411Xy1lIW3ZSps50/JLwTj6DWY2YlHT/MofppQH3uVO3pakWIzdTzrrussUAARIduOWONNeQG6r3o8hYqiy6TLOUKn8wH5xvWzxygcMe1qFQzUVZsnfiDBfg6+/dlwGrns2tNWyHpbniCqkXVo58RDQJMNhYhEo8Kurx+A/kZ+EzlTV7MYnAh6Kez7yIuMNmkhgUZn+NcnwPknLQwxOnVbBBGGvCE4FdXcvbTiF4rZ7a9NNPHdP5dtr+DMqriJajrGge1K0xgTr4/CbBM3pAomDekMgC1vOWWzq/hKsG2YsN6rxER2m0w4K4b5+uEJRe8j668p4etwvQG9WfhQhzjWkW0KbyC8sJwvD3CZDWNl/Cmvb0RiQ0vM/W4fQWLs24ioyyH4AAkjEys7vQAjKXmpVotPWtzy+fIy/i7",
-   "level": 5
-  },
-  {
-   "id": "b261106p2",
-   "date": "2026-11-06",
-   "slot": "pm",
-   "n": 2,
-   "kind": "참거짓",
-   "title": "저울을 본 다섯 사람",
-   "text": "동전 1~6번 가운데 딱 하나가 가짜예요. 가짜는 진짜보다 무겁거나 가벼운데 어느 쪽인지 몰라요(진짜끼리는 무게가 같아요). 양팔 저울을 세 번 달았어요.\n첫째: 1·2번(왼쪽) 대 3·4번(오른쪽)\n둘째: 1·3·5번(왼쪽) 대 2·4·6번(오른쪽)\n셋째: 2·5번(왼쪽) 대 1·6번(오른쪽)\n저울을 지켜본 다섯은 저마다 참말쟁이(두 마디 모두 참)이거나 거짓말쟁이(두 마디 모두 거짓)예요. '내려갔다'는 그쪽 접시가 더 무거웠다는 뜻이에요.",
-   "clues": [
-    "민준: 첫째 저울은 오른쪽이 내려갔어요. 거짓말쟁이는 짝수 명이에요.",
-    "서연: 셋째 저울은 평형이었어요. 거짓말쟁이는 딱 1명이에요.",
-    "지호: 둘째 저울은 오른쪽이 내려갔어요. 민준과 나는 다른 종류예요.",
-    "하은: 첫째 저울은 왼쪽이 내려갔어요. 민준과 나는 다른 종류예요.",
-    "도윤: 셋째 저울은 평형이 아니었어요. 가짜 동전은 짝수 번이에요."
-   ],
-   "ask": "가짜 동전의 번호를 쓰고, 이어서 거짓말쟁이를 민준 1, 서연 2, 지호 3, 하은 4, 도윤 5로 바꿔 작은 수부터 쓰면 어떤 수일까요?",
-   "input": "number",
-   "hint": "지호와 하은은 같은 말을 했어요. 두 사람이 같은 종류인지 다른 종류인지부터 정해 보세요.",
-   "h": "60a322759b47fa6e93086588ca243ccb4b3f8a2c69406ea41106eaa8a6ae9c91",
-   "x": "qaET+BE0I2bcCZX4xWjBOIrfHI4xabOfxR3Oh+9DPu8ZA5RqUgO8rGychH/+K15wlYnFKm4Ev67HpBybRo5pd/DfFyHfmq9emgfAOnttT2xcYPCIDmWAyiB/mS9vBlx87+J8UbYMxCHkSsBlktyHxqCgJxVdBxwcG3M1hHwEvQL5y2azwBisM1VcqDaTeio1wwiTtMUl7e1C85HujEnWxiOpFFDW2v8HsUl9xZY7ELm689vVhWb2bOKNP6m5ioFtF6aEd322UKjrVDkhSqYVkhFnblm833Zs7lsbSsD7tKNCOYJTQgOKe3O7ap4N/WdGJnHu3CRx4IbrXDEsDHwnTpT4nwZmgldZLgc9NVVjPV7Xbp8RqJ1WKXaikyN+2awKuw7vzIygAQPpmuFjgcxWoAU2t/84sijEaWt3AJS1/dP1z8VQo+oISMuJTrOfTrIERi4e7onBeZlQviCR6UN2qJ1cztrGs3DoRSiv/4jGowjnSEpI1U18/cG9aKe5tTp2APUMOP+6V+RUFtz3OHTVSg5F44iMDenb+A5aAJOnmLJ2khJoIJWNfAOiFwi9uW6iemNDSF5K2NuJS7EVnNyvF4pectO4qvCUCoTk75g/a6hs5qgJW1f1/7+yqrd1l0cp49pFX8Tc6/ADz68NuEf/oqe3NHltVNf2waEPPdbukrzXm+hYaJBvvtF8t4cOnADaJ9/7Ax+VRQpc+ck8cqAhPVBeMnJFANMGdrsULV/K57CZCf3NgZru8EDR2UxfqNUy3h0fiFaEKb9NCjlNaA2ncy1iURqxIb6mTu0iwWpam5Rm5chH67UO1LjCawa6mM2RdAjmGFiqIBmmLxRjK4hrkB1rXCVnG4Zi/fHbdYHLnqyJ/sx3tTobmhmCCuLmxrn6WV2qlslnkzF98rZ6weKGRWwBA5wuMKBoduILkGdJ/2faGiVYJbBn2iDiKUVtsrkZWW5/Qj2i8xDvjTRvr8vYD572mtRar48zqpupaWifqw9ptvYIFlB/xgahsDLZc4OnNhn8AYn1jwapM/DN1xQi4sXnKY+/1Zjxt/NMsU3yYKKfRB3gwChupqDcT2VYCysNx7PI+SX65PuCbbbVKmr1B/CfiTmOqm4B5E6JvJ6Tgo8DdAjh0+w7PKH0KXVurCZqe+YsfMiILNp+sDZisE2t03uoeMcUn/9/6keTQcYRWh2XzacH3riz5VpBPs0Cb3DBC5etmCchAnFHWpIIjIr0XP7xF0GK9ChJpGEkwW6+ErCjoW8lZzYo2MAZ/UyZBOTWnWlTn76BvnfCCmyezL9mQQIz80TKxvgLRZiZrrzs8uEkw516R9aT4pp/efseK1G0/7n0h8w6isUh19F8FJN3x3UqeA==",
-   "level": 5
-  },
-  {
-   "id": "b261106p3",
-   "date": "2026-11-06",
-   "slot": "pm",
-   "n": 3,
-   "kind": "행렬",
-   "title": "엇갈린 두 셈",
-   "text": "4×4 칸의 수예요. 가로줄마다 넷째 칸은 그 줄의 앞 세 칸으로, 세로줄마다 넷째 칸은 그 줄의 위 세 칸으로 정해져요. 가로줄 넷은 모두 같은 규칙, 세로줄 넷도 모두 같은 규칙을 따르지만, 가로줄 규칙과 세로줄 규칙은 서로 달라요. 오른쪽 아래 칸은 두 규칙에 모두 맞아요.",
-   "grid": [
-    [
-     "3",
-     "8",
-     "9",
-     "19"
-    ],
-    [
-     "4",
-     "?",
-     "4",
-     "10"
-    ],
-    [
-     "5",
-     "2",
-     "7",
-     "33"
-    ],
-    [
-     "7",
-     "46",
-     "29",
-     "157"
-    ]
-   ],
-   "ask": "?에 들어갈 수는 무엇일까요?",
-   "input": "number",
-   "hint": "두 규칙 모두 곱셈 한 번과 뺄셈 한 번으로 되어 있는데, 곱하는 두 칸의 자리가 서로 달라요.",
-   "h": "3db0e7c164b9963231d44b605a75f9f4f0cec9086c8c89f6f255cd29d3abe07f",
-   "x": "uELT7Q6hok95ooKYYf41fmn+DLFLh5gqG9miVS+Ww7N96dTvCb39kkJfDQ2ylUKC7ofVHmG7ETvyK4DTkiIWhgn2G++ZakmAWekMzEi+8aR/T0YpqRZR9eWI97yCcAr1H3ENao8fLxGHjpf7k2LMevSJxdJiMpQYhIIe4mDTnLZ0pOChA359nUMF1bBjnCnJSwUnL4+TGtxIYb+U0vwEvkLMEKmrhZyuZSXNuXnhqhuigXq40DGxKs7/TqYZnDAVxRQgy21iAS92CqM8/MKbiLJYaGaepqH6jflcLiv73DNckndGprHVZhrOOzKUKcolYZHiAtNeI5x/Jo2AjOUDxQNTlR3jWnQJQpWMnJ2TPvdKqg2tuLreTvwDWmlWBQ==",
-   "level": 5
-  },
   {
    "id": "b261107a1",
    "date": "2026-11-07",
@@ -5319,6 +5098,115 @@
    "hint": "먼저 이름은 잊고, 처음 네 단서만으로 다섯 점수의 묶음이 어떤 꼴이어야 하는지부터 정리해 보세요.",
    "h": "d969a6daab97ffa0181df99620ec1f0a88a0286fe2f685aaa1547b5bd01f6028",
    "x": "SFEf1RMPz37QLpS4AaP4QA8rTTtU0m1yRhGfIYiwixO5kodnLkEsPMP7FLrQkXc6RHnNHVOmc6JvbOsefaAuuxrwa+NpbbVgYJCu6nVqcz+FITusBw0uspet80lm+F2q3yFmhbpNB4SzJ7SqQ4j5Hy7eCgpABYo+6fDS2Jf63+q/pn53b4H5rbRLq9BAjtJ1jzX8km03WZBFHIuJJZ0O3RBfpmfb3UQgHNpjD307Cn3EenOVaOPFjziM+nAF3by/9VmfiFlIuHigorEjoeMuI5SLPOlhv0CiawcYc0MKg35qIlQTT+ei49njULSGd3VYohnK8Ym14IWXt/oJJP5HeTiFnDhr0rX86yAsIkLN0OrpDSCvB/nYq1F9VCKSBIMm52LPAJKLRKwgadEFP1WvRfA4JrqHhe5jTsWsJNiojZSXsLB2u9aGvhIp0z3cyigVbUzR68oMxu1SO5iqxYPJspOu7Ab6YPt8urlj6r+4YhTbGjGx071tTdPh5ZjDNydpMt1LaN38O99xlzJ7AauEI0AU1OeDlL3JiTHt9PMRC0xILXkGrPKSTOC79woSfMOsEU+ndhft",
+   "level": 5
+  },
+  {
+   "id": "b261208a1",
+   "date": "2026-12-08",
+   "slot": "am",
+   "n": 1,
+   "kind": "수열",
+   "title": "큰 소수만큼 한 걸음",
+   "text": "일정한 규칙으로 이어지는 수예요. 첫째 수를 1번째로 쳐요. 둘째 수부터 모두 바로 앞의 수 하나만으로 정해지고, 늘 같은 규칙이에요.\n2, 4, 6, 9, 12, 15, 20, 25, 30, 35, 42, 49, 56, 63, 70, 77, 88",
+   "ask": "?(24번째 수)에 들어갈 수는 무엇일까요?",
+   "input": "number",
+   "hint": "늘어난 만큼을, 바로 앞의 수를 곱셈으로 잘게 쪼갠 모양과 견줘 보세요.",
+   "h": "544a4f547bdc13a66db5112fed6c0ea70cd5a35a6c5b8979405e4320068270ed",
+   "x": "DetWESuj0BVBvfueysm25u8mhS4m+biKFMOhux04CAAeIx1fFO8kIM7kCqoDCwN1lAkWFtUS5s1vve+gZq8akJhxSHgW6otQptFhcLSxmn92rJAe2rW8PKOXNV29Rs9u4sf64w9QY8i/qcmYwylHs4fu9H67vzQ2xVsHnXS+fwiDpl9wKdKYLwsfFNf/0ROV/K735g1emHXVe11FVti6XqhTZewmFdLQgjW9a8a8WGvfgF22KmgERfpZuRdqO/T4taCuAE0dqN4UHutofLk2fi/fkdoFUIq6EXB1Eqx1orkVdPz8QMnharEr8IthSoIAmwmHgK50vcfEOiUxBxOPOkfQD3YFcxfcN78qAoyOn33vIOl/3xvQuT++UQde0GOr9pLDAzkAS5xIFygvSg+EcWfMlvWiM3t2qbyFZSvovzeLWOfQnWh8Esma",
+   "level": 5
+  },
+  {
+   "id": "b261208a2",
+   "date": "2026-12-08",
+   "slot": "am",
+   "n": 2,
+   "kind": "논리",
+   "title": "찢어진 리그 기록표",
+   "text": "가·나·다·라 네 팀이 축구 리그를 했어요. 모든 팀이 서로 한 번씩 겨뤄 모두 여섯 경기를 했고, 이기면 승점 3, 비기면 1, 지면 0을 받아요.\n'득점'은 그 팀이 세 경기에서 넣은 골의 합, '실점'은 먹은 골의 합이에요. 기록표가 찢어져 아래 내용만 남았어요.",
+   "clues": [
+    "가 팀: 승점 3, 득점 6",
+    "나 팀: 승점 7, 득점 2",
+    "다 팀: 승점 4, 득점 5",
+    "라 팀: 승점 1, 득점 4, 실점 6"
+   ],
+   "ask": "가-다, 가-라, 다-라 세 경기의 점수를 (앞 팀 골, 뒤 팀 골) 차례로 이어 쓰면 어떤 여섯 자리 수일까요?",
+   "input": "number",
+   "hint": "승점을 모두 더해 무승부가 몇 경기였는지부터 세어 보세요. 그다음 득점이 아주 적은 팀을 보세요.",
+   "h": "7c8aec275775e7ea84940794f71993f37cc84d0bc6009d22c04f7719510d7030",
+   "x": "wP6+MZrh9oBCwfJOfP8MHp8acdGS+Lk7WBgjODmKcBJ3tjnAmk6P7AdNFTCwtnN+/2MPYVRqL4CkPdbIP+94yT3MPt52IWM0Va8PAJkBYFOyDVn0nNxXmYVFOWiiGTvvmZ82EQyeVtjWRFlBDIR4/9FFdF8jqspDjzj6CJbKDg+he0QV0R+Vj+TtypLPkzZdjuKbUWvyvfGCe79i2bFQMaDzwJM1yIc0W162pZZEfqQbpOow6B3r510JRSKjAcxqbdrQitPj5iUkos7ev/Ga3WbP+RB0rNlh7CngPI/gd8eFMQeIs0izBf1CXs7jLFCj71WTFHm5mRAEggaU8AYS4mgEpm5oS11rkr3eBnPyZESOBqx7Y5Uwa8gFRh9QFRsqOPUXSN+ELMIb3VExS+D5F3m8C/GWdsW1x2M9jeXCl1BG/taPTYQXABs8OIp6zbEdjeU+tEYbeiCoEkvJWNScYnre8cRDbWz8q01MwnAIHdxIbsYdH6pkKH+ADQ2j1lJJZULktnvxTq4iqyC6DUmFXD0ozCiMO/RJbazKvLQ8nIfLkj5RPNUxOXixO34ny4pczhEjIGsiPx2NIRMrE9CRcUKnu08sxKxND9e13ont8r5z+1hKtZZ3tIjlBb+dz6tfKaNl356EcF+ImwXEwkt6S/i9rGHPtCG+RLiBhHZqm/e9i6wvMg8yknt3WHS+O3+EmtxYUVpm7ns6aPg/cRBimiqBfmdLXKP9E4VhP2ankkrugAOtx719+LhEPuIqdvPLxmLGdaiEdZdZe4no0kzrL21cGOsozRzt9eOp/+6JvP1hZIz97y2hHUETENxL2Ae5N33SLDOY8xyYSz3nv2bDuEgPK049AQ==",
+   "level": 5
+  },
+  {
+   "id": "b261208a3",
+   "date": "2026-12-08",
+   "slot": "am",
+   "n": 3,
+   "kind": "수리",
+   "title": "모서리 위 개미 길",
+   "text": "개미가 정육면체의 모서리만 따라 꼭짓점에서 꼭짓점으로 기어가요. 출발은 꼭짓점 A이고, 도착은 A와 같은 면에서 대각선으로 마주 보는 꼭짓점 C예요.\n개미는 같은 꼭짓점을 두 번 지나지 않고(A로도 돌아오지 않아요), C에 닿으면 바로 멈춰요. 지나는 꼭짓점의 차례가 다르면 다른 길로 쳐요.",
+   "ask": "개미가 갈 수 있는 서로 다른 길은 모두 몇 가지일까요?",
+   "input": "number",
+   "unit": "가지",
+   "hint": "지나는 모서리 수에 따라 길을 나눠 세고, 정육면체를 뒤집어도 같은 모양이 되는 점을 써 보세요.",
+   "h": "b4c34bcea5e8493775da025f8bd8127c0ddeacf552a062f3f667f1f5662e4242",
+   "x": "+ojp+Pg7SqdAeTW/i1FM1oqKJUW/pGM7GL3IZmSuAvpAwJxFwuKF+20yvNynsliAoMhc455wW37QLLa/gYdX8Sj6yHS38crjmQbtOzdjiNQSzbl4/QakqzDPfxDVDBTU0BTyicdWEAmKHRFui+Molc3Er3vAhH5BZNGH/Ka4ngrDVp8jyf+nAWhRxJXRvNuTs1J0rNog6xXPp5GDvWLCO/ClnZBJgZJWlf2N789AZp1Q0RI26M+FFuj+HZi07MHJiTOGgthgIQ8j/40RiF2htd9RI6NFFYBdL0HgG6xmRNHht92aOYW/lTn6Cdc2GYjER8TZiwqJasWqvohskxW26FCfzxYGfdRQwZXHmi1jIw==",
+   "level": 5
+  },
+  {
+   "id": "b261208p1",
+   "date": "2026-12-08",
+   "slot": "pm",
+   "n": 1,
+   "kind": "참거짓",
+   "title": "지붕 색을 말한 집",
+   "text": "1~5번 다섯 집이 번호 차례로 한 줄로 서 있어요(1번이 맨 왼쪽). 지붕은 저마다 빨강·파랑·노랑 가운데 한 색이에요. 집주인은 저마다 참말쟁이(두 마디 모두 참)이거나 거짓말쟁이(두 마디 모두 거짓)예요.\n'같은 쪽'은 둘 다 참말쟁이이거나 둘 다 거짓말쟁이라는 뜻이에요.",
+   "clues": [
+    "1번: 2번 지붕은 내 지붕과 색이 같아요. 파랑 지붕은 딱 한 채예요.",
+    "2번: 내 지붕은 파랑이 아니에요. 1번은 거짓말쟁이예요.",
+    "3번: 같은 색 지붕이 바로 옆에 붙은 곳은 없어요. 참말쟁이는 딱 두 명이에요.",
+    "4번: 참말쟁이들의 집 지붕은 서로 색이 모두 달라요. 5번 지붕은 빨강이에요.",
+    "5번: 4번과 나는 같은 쪽이에요. 노랑 지붕이 빨강 지붕보다 많아요."
+   ],
+   "ask": "빨강=1, 파랑=2, 노랑=3으로 바꿔 1번부터 5번 집의 지붕 색을 이어 쓰면 어떤 다섯 자리 수일까요?",
+   "input": "number",
+   "hint": "2번이 거짓말쟁이라면 1번이 어떻게 되는지 보세요. 4번은 5번이 어느 쪽이든 정체가 하나로 정해져요.",
+   "h": "a04eaf0caa0f6a98f262364ab5052f9a53328c4e5de50a8b1a7a1562aee98555",
+   "x": "k7fo/TZIl3MJYPp9nIAvjT1PjPlrZQO1mcbtTRTVG1RaMzmvDX/1uxSJmXoPkluR0uV+U5dg3WYPjE0fO8JeaMMPgPmt8qAOwGYTnCh2LlYB961dJVu1cGWSx0P4lq7xQ3fj0PFj1xnoT1dF2wq2OWZPo+OBb1rorxY5KHq8H0z6goykz4b2KX0gJiipItpN8sv9OKFLHmwJAQ7VaRkJlp5FA9KVoidcuHsRkKRSM0NZCp5eHDpuzbktpfz7GEhwJSVccpvMenIEcU/eTqBAU8HFbh2g4RrgneQBkNALRaD1Ft+96062ztpKZ3FJBqE8J17P4s3ER11aO2lQd+AeHBfErzNanWXNq07pjCd3I/a9o+imausWWTZEbwtawihwq2ETj1WYQAyVE8rms45KewNZ0VSiF5GMgkRE2udZ6xKEhnWwNxhdRsjZHcmwUfy3gdr2ymQw6R9mddkoxPNswgAwjwhfrQsiriPbuop/pSdexW6ac8hxbP+xghiFL2nev63Eo5hG+TW983hBZWOsBVMLYFQbyJc57WpjJ8IE7lxnVbyQO2vEv2E/zkFe18Kp3/RzEMWcYMn2leEJV8+yRtBoEcmz8iho8kktwYw/GrTpja9iQvelGnW9rNnJGX7gVhZFexk6FO2280v1gi9wXWRU8NLzOfo8hr2oRSq3js/oaIXcYtdaXoefGXRNj/6HQlYIWiXfay1h4OVtQlQrnwQVws4lQ9pakR+4ESfY/6CGTHInyxaqKyCi43pfLlw6mc6SYqGnFlj7xG64kFSHHSEV2ijYLaOQExJC+q7to6QG8zuTfmcLwockbcTUJ1FZeRu+mONyQYgq2FDkOc12rZ1/r83w0goewj/BM2Z+/YKzngjBhPD5kZzKKPS1vVQXFNO+y+ae1AvvdZDVfaGImQ1NLxDgdD05EFJqjRR/Rh20xOz1RjZUoSWFZkOU4+IVevmPvAzvB+UmLROWwBP5g70cR9r8FUFU6wjIyIi4siCflaQuN0d4r8ej460EiU1zuNgQ8Y+rs6WpfwozScC2mDOZJtxr9F6uI6DjavY=",
+   "level": 5
+  },
+  {
+   "id": "b261208p2",
+   "date": "2026-12-08",
+   "slot": "pm",
+   "n": 2,
+   "kind": "암호",
+   "title": "건너뛰는 알파벳",
+   "text": "영어 낱말을 한 가지 규칙으로 바꿨어요. 규칙은 모든 낱말에 똑같이 쓰였고, 같은 글자는 늘 같은 글자로 바뀌어요.\n알파벳 순서는 A=1, B=2, …, Z=26이고, 계산한 값이 26보다 크면 1~26이 될 때까지 26을 빼요.\nGARDEN → YIXDKV\nMONKEY → OCVAKU",
+   "ask": "같은 규칙으로 QUIZ를 바꾸면 무엇일까요?",
+   "input": "text",
+   "hint": "알파벳에서 바로 이웃한 두 글자가 무엇으로 바뀌었는지 짝을 찾아 견줘 보세요.",
+   "h": "0b92574221ddb07b8f5f8ed9b7bceddc82ce49118079930f5e9e2566abe5946a",
+   "x": "OLJ5idnr+QjuV56WtLJPRq9J6kRwrAf70LPzxe4NpiSWvJ4KFxoA7F5EiSUuFpo21eYBcCelhihLtjRkuhySv4lmwq8BcbliZ4UtG+A3Ar5IpSlkK65UdZ+9sCMgBcZBzJd0ZHgztbQa9Bl1s2i2lb2FcwkvkWPz6HRv4HZ8encBiGTFFNDlCMq0cM+oviJGNOQvO+qu6+YFuDI83ubio5ec9zdx5OBc7m5hKLhrVK7Zr2oIQNYRLyVxGxTpdJ6i0lXYGR+RW9D7nOWd9KL4w+UxvBjV1XaxtKs2N5CsQDTCeIV/X6bVF0o=",
+   "level": 5
+  },
+  {
+   "id": "b261208p3",
+   "date": "2026-12-08",
+   "slot": "pm",
+   "n": 3,
+   "kind": "논리",
+   "title": "과일 가게 영수증",
+   "text": "과일 가게에서 사과·배·귤·감·밤을 팔아요. 한 개 값은 저마다 1천 원~9천 원 가운데 하나(천 원 단위)이고, 다섯 값은 모두 달라요.\n세 사람의 영수증이 남았어요. 합계도 천 원 단위로 적었어요.",
+   "clues": [
+    "민준: 사과 1개, 배 1개, 감 1개 → 합계 13",
+    "서연: 귤 1개, 감 2개, 밤 3개 → 합계 35",
+    "지호: 배 2개, 감 1개, 밤 1개 → 합계 14"
+   ],
+   "ask": "사과·배·귤·감·밤 한 개 값(천 원)을 차례로 이어 쓰면 어떤 다섯 자리 수일까요?",
+   "input": "number",
+   "hint": "지호의 영수증으로 감과 밤 값의 합을 배 값으로 나타내고, 서연의 영수증에서 귤이 9천 원을 넘을 수 없다는 점을 써 보세요.",
+   "h": "01358796dc63bd1434dabce7030525ae5da969ae0f989baa591af3f9b75f70a4",
+   "x": "pSmfScRhMaS2NPYLzAFlTs+i0/GRsJWcxZy2+GmnP7o+tFZhwJRs4gJdmi+AOv9kFFOrl02/Z4pVqSMr/TILMU1ef7enWsLLiiIWi9p4hM1B4Nas4rLMdtDS8D2Or6UFAG+z6c4DIsm2GI3vp8W4WLHezyY+w+Z/y22mYW255/bplpkhZdcsca0CpW+UdPH8f50iOuOJ+yfPs2bqUeDSacAgKBSmGAjkJJpFcP09g7xNTztiUb+cApoDpPfr7NMgihgPOWzCMGYYmqqkCT17AxbZE8jQzKE86Z9KcGh6fTsBxlU0zY+cjU3tSBxHDSZDrJb6JEhuGVFbbwcV+4g8Ne9zzvycRsOJeLK6rdNjpCevJP5pfdK/AkTe3mVrCnXoFlKvinAjuK/DuUzcpl3Jt8BdrG9zOP+8LyuIAbxNaaiR7ScMLKp11VD/C7abBLE5wqDe0UVFXxcrkA8YQl1/S3JfGAQvivGRSezPURn49nAQKiFIJhgcpVM1vkqK6jqa8H/8pSPRZlHRPgPk1U5tU5RsqYRPSeZwUstrlbJaM5zafAJ4eNzgdJiqfDWsq/80xr1lSWokNuu18yzWXTnw8KEcHdswstD5j973ndbFipQoOAbNttTpdA3XOst/XPbGFNHHShvCQa4jQK87BNfFEAOGpR5T055N8GiVkC/a5Ks1CykzMqEo+VUk0lLnqU0i20M=",
    "level": 5
   }
  ]
