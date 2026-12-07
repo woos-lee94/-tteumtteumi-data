@@ -1,113 +1,7 @@
 {
- "updatedAt": "2026-12-07T02:11:00+09:00",
+ "updatedAt": "2026-12-08T02:36:00+09:00",
  "note": "최상 난이도 두뇌 게임. 정답은 글자로 넣지 않고 확인값(h)만 두고, 풀이(x)는 맞힌 사람만 열려요.",
  "items": [
-  {
-   "id": "b261107a1",
-   "date": "2026-11-07",
-   "slot": "am",
-   "n": 1,
-   "kind": "암호",
-   "title": "짝지어 섞은 글자",
-   "text": "영어 낱말을 한 가지 규칙으로 바꿨어요. 규칙은 모든 낱말에 똑같이 쓰였고, 바꾼 결과도 글자 수가 같아요.\n알파벳 순서는 A=1, B=2, …, Z=26이에요. 계산한 값이 26보다 크면 26을 빼고, 1보다 작으면 26을 더해요.\nPLANET → BVOMYO\nSILVER → BPHJWM\nCANDY → DXRPY",
-   "ask": "같은 규칙으로 ORANGE를 바꾸면 무엇일까요?",
-   "input": "text",
-   "hint": "글자를 하나씩 따로 보지 말고, 앞에서부터 두 글자씩 한 묶음으로 보세요.",
-   "h": "be58b89f3b403bfa259113f63d4c5252d82c1ca5a5a6e53bfacc20b3017feb36",
-   "x": "dftBcrl/ww63UiqjvGkM2YT56PSud1QE4ruc9ka92aHP7ZKz+WKBqsFaxE1Ak1Pi2SBtO4nSxXVDOvCJDzqsLFEnLDgg7q0aS87tfzxmZFShSDFeU4ExBH/RrAlQp4/gyBy8IECOZsuQNtq7/gCPgOXVCOPvGGTE3nzAsO//7B7eabcmyafjjMjk0BFhcUQXCkmpNSDHQ4T5GJLkSP/YOn+3UXiZCYQDmmJOrhGBSn/F4X4gnNBOvlmQL+yKfGjAp1bKfIHM+kjWSxTo0oELCYNalEESSXeFexAVIraLvtL6TPT1uu36lynT81TSed9/o3IkCCBUKN03B4kwylnheEg3dMSx2FpuFo5l/io1uWzBcyurpOvWA5iPP7nSfXE8pgo56UVCrSpUHIvVqOG0R+O/PlS2CbAeMx8JbJySPmVOq5SYP9Zjhvbq/lAVlAFV1PZp/qrQNU1Fxci5VmHgZUrKElD34tDsD2hJfjTQ5pK/4jwPVpJLr9ycBGu10heY8at/SuS56PHFh84Pkiywz/wWCfGu+Q==",
-   "level": 5
-  },
-  {
-   "id": "b261107a2",
-   "date": "2026-11-07",
-   "slot": "am",
-   "n": 2,
-   "kind": "논리",
-   "title": "아홉 장의 개표",
-   "text": "민준·서연·지호가 반장 선거에 나왔어요. 표는 모두 9장이고 한 장에 한 사람 이름이 적혀 있어요. 표를 한 장씩 열면서 열 때마다 그때까지의 표 수를 셌어요.\n'혼자 1등'은 그때까지 받은 표가 다른 두 사람보다 모두 많은 것을 말해요.",
-   "clues": [
-    "세 사람 모두 한 장 이상 받았어요.",
-    "첫째부터 여덟째 표까지는 열 때마다 서연이 한 번도 혼자 1등이 아니었고, 아홉째 표를 열자 서연이 혼자 1등이 되었어요.",
-    "민준이 처음으로 혼자 1등이 된 것은 셋째 표를 열었을 때예요.",
-    "아홉 번 열 때마다 살펴보면, 지호가 혼자 1등이었던 때는 모두 딱 두 번이에요.",
-    "지호 이름이 적힌 표는 모두 홀수 번째(첫째·셋째·다섯째·일곱째·아홉째 가운데)에 나왔어요."
-   ],
-   "ask": "서연 이름이 적힌 표는 몇 번째 표들일까요? 그 차례 수를 모두 더해 답해 주세요.",
-   "input": "number",
-   "hint": "첫째 표가 누구 것이어야 셋째 표에서 민준이 처음으로 혼자 1등이 될 수 있는지부터 따져 보세요.",
-   "h": "eaf4d3adb08577cad95f02f0651e108078ed7b893011536b45d5aa7c5634d411",
-   "x": "8tk2f4Fzx6RRHgJ5qLOEOeHeltL+DFpavmV3qWSKSPBZwVTGty4RLUb52Kfw3s9TSf4YMO1gPcQ8iYv3CvXBDMv7y0fvpc3UzoS0ipHaxM8+X20J6EilX/HM0y1O1ELqrXyGCULQEE6euOwARAd3ddeMDd9+ado2rDWgMs+AXvrC44T4xeR+mRzSoNuCQ3p0kRMQJOpeOOVl+tbb7lpYI2jwKGuYmWvbALI4ObvxxIrnZEJBPELVRmG5PqS49+LDvvkqFLu9Jcbx9pmiMZpK2nUjRa1ybNF7ciSTOhwHriVWG+4DnLgDnDdYlaMBtq4pNdEB+QJITd0e5zkUu0hfJS8Wpn55KqBVRKfkho3ypuudpZUrkC3inolHgcou40eaeB1vmqoPdq9oMHgHMkoUxJO8z+ynXa54joXdzZswb8xRnEvoCOgSMAuk0y6e6Tn9IF1MgEp8b5WXN+XGyQJfclaQTZUo0iYX5aUl+br5K7VVL7D/+dTspXm7twBTnGQkewMb55zmlCldJbW+XJBpNjQJ98xsYQ7NsqqWY7/Qa6nxcmuyy52YEEqj2OtJaumh6khu0w7z6a/dGkKtUqBeU9MtW0nUeTTu2U5zHsgJUpYwAycTS4FGov3+rgFTfbqw673i9J+TkeTrG5mTlQafI8bs9AHR5L5OAcH3ZXtQERyjEMVGI52J11f1XLWd5HiVpwCtXLpUp94YhX07ORKDy/fhNCplR5kUjarSORBH5l1UNAORLACqGDztnRF0PcZEBcTxkRJpfeFFsVKKmmyory87zLQi466QB2UE0LjNCggb+m+ZJFXJM+gwooB9FrNI8s3uczu7sC/fbgzLdflYyTdB0ewn5Po3aSy88zjubFitSmGBjBeGlzK1ghSEQ6HffrkonSJYqfWh5BN2dxU7fVsX8ZJ6l67jpiYB",
-   "level": 5
-  },
-  {
-   "id": "b261107a3",
-   "date": "2026-11-07",
-   "slot": "am",
-   "n": 3,
-   "kind": "수리",
-   "title": "흔들리는 반 평균",
-   "text": "어느 반 학생들이 시험을 봤어요. 점수는 모두 0점부터 100점까지의 정수이고, 1등과 꼴찌는 한 명씩뿐이에요.\n· 1등 한 명을 빼고 평균을 내면, 반 전체 평균보다 정확히 1점 낮아요.\n· 1등과 꼴찌 두 명을 함께 빼고 평균을 내면, 반 전체 평균보다 정확히 1.1점 높아요.\n· 1등과 꼴찌의 점수 차이는 33점이에요.",
-   "ask": "이 반 학생은 모두 몇 명일까요?",
-   "input": "number",
-   "unit": "명",
-   "hint": "학생 수를 n, 전체 평균을 m이라 두고, 1등과 꼴찌 점수를 n과 m으로 나타내 보세요.",
-   "h": "f48d00459e02fd124be5ed218c38ca530145d7616ecfc995c7be2359ca85a8de",
-   "x": "E/egPT/x74yHh4ZLafUPVO2oI1UYV8gktr7UoMQ623vlh8Laarb131lh64pl6y4iWKRRSlfYtAjBA/hUjMQBn3MqBzCC6TDxN5SkReZdWSxLHLkKzvsLMRdWs5fsSNXPrxXmF9rRhWYpp+6SMCH8TO+r3qiwTL4k9ISIz24ut8k+RUlqsAFb5Lc0awAQ0NbBJAGRBd/h75F9tWoui12XtXxMv1SMrax3rXOJVaLS+W0WBqPRi9rBL1xwgD/++iczPFQOAQz7mJ/4Exld1dXqIjAQdXVyPUg4qUwOzDF6CYFYlmTQ/HlssYZ+Spknw7J299AfCAD+vNFiP64Y7byE4To3JVK1GSQBmvMabJMydLtBMUoCftlLCAkPKIIP1ZOp/cIedB391BkXWluAD5bnnwi1POyuH8X3jz2FgKIDyoJgCtBXIlH1OfeiFArIuCxl2dwD7oSGWvOC+xgEeiYnf0hu1gwT4e7TxtxbIkUPPYzrt3+kTGkzqC9KAryPq5ebIOR6DaxBt24rceMb3oNRHP4r86t54fjwKNxXlHdNlxjcmPer3DQNvZRuo9JREj/yxyWAiHm4mkz6rDMTFyxPqwmKP8eB5Bn5dJwID6d4gvVNMMSUKD2ENSvOUxWVYAmXtgMFGl+UBR0MK6/h9zGeElEVfol/aE30cuzky03G9QvJLDgBU/RrbN54YepiHcB7E7sVMa0s2v7nzl+lk+cmnegfhKN+J1ixbNRP",
-   "level": 5
-  },
-  {
-   "id": "b261107p1",
-   "date": "2026-11-07",
-   "slot": "pm",
-   "n": 1,
-   "kind": "수열",
-   "title": "아홉으로 맞춘 수",
-   "text": "일정한 규칙으로 이어지는 수예요.\n18, 54, 117, 207, 333, 504, 711, 999, ?",
-   "ask": "?에 들어갈 수는 무엇일까요?",
-   "input": "number",
-   "hint": "모두 9의 배수라는 점은 규칙의 결과일 뿐, 규칙 자체는 아니에요.",
-   "h": "d0c4d47ecaafd8994f6e16a25bb1205a31ac2b5297058c417945728a8a182500",
-   "x": "1t0bHYUL+TiWHlVL3yHbsLE4KA10XInDz+kxHZG/e7MBuMahFV8FYZYPzQDMR/nzJ/NsOMW1cL64c2Ob2dWuQdMhTGmyquhvbcE8X6l+AZMq4ETxYBQ76xi93UElyK5uSN3NoEevK6LvlRVtDUnfLAXrgevkRdctokG/pf8F54edlaZqLGOvlUhD5ZVVMtgYja+yxCpAN5sOuOQRwAt6j+49XzRQd6cvvYqLzWqgnt8dByfF2uTgJbwludbN88xCKgLcUS4dRr8TDVmfck7xKKcctcT0EnsVgTljYFp1/ZTHBrKSbuEKoTsfcdWRUyXcQ2NjlwmoQ+Q6eqtSsIBCPu7z5ba1ZLdDZY0g41e4fu1YIhgdscNm1aY7XyGzgzSnAUCrxgsNkXssQWfJZXqIqJy+wlmTZDH/LAK9Xu/8PwuFpHwgOm9CCEh+vhvUQ3DPSv+2fb7BT5MmYkrkCXRAsXljaq+W",
-   "level": 5
-  },
-  {
-   "id": "b261107p2",
-   "date": "2026-11-07",
-   "slot": "pm",
-   "n": 2,
-   "kind": "참거짓",
-   "title": "지난주 비 온 날",
-   "text": "지난주 월요일부터 일요일까지 이레 동안 날마다 날씨는 '맑음'이나 '비' 가운데 하나였어요. 여섯 사람은 저마다 참말쟁이(두 마디 모두 참)이거나 거짓말쟁이(두 마디 모두 거짓)이고, 지난주 날씨를 두 마디씩 말했어요.",
-   "clues": [
-    "민준: 월요일과 토요일 날씨가 달랐어요. 비 온 날은 모두 4일이에요.",
-    "서연: 수요일과 일요일 날씨가 달랐어요. 도윤은 거짓말쟁이예요.",
-    "지호: 수요일과 목요일 날씨가 달랐어요. 민준은 거짓말쟁이예요.",
-    "하은: 금요일에 비가 왔어요. 서연은 거짓말쟁이예요.",
-    "도윤: 화요일과 금요일 날씨가 달랐어요. 비 온 날은 모두 5일이에요.",
-    "수아: 월요일과 일요일 날씨가 달랐어요. 비 온 날은 모두 1일이에요."
-   ],
-   "ask": "비가 온 요일을 월=1, 화=2, …, 일=7로 바꿔 모두 더하면 얼마일까요?",
-   "input": "number",
-   "hint": "거짓말쟁이의 '달랐어요'는 두 날 날씨가 같았다는 뜻이에요. 서로를 가리키는 말로 같은 편끼리 먼저 묶어 보세요.",
-   "h": "e4ff31ac8eaf8d08d3c7e367fce03be7915444c03affd1ebce916f557b9a8116",
-   "x": "veEi85Uj3CTleG8U3Med7JQdpiIR87HRqiwH/Xol4oaS+aZMfgFuZ2qU9U29fH7GcriEQorlVppRXl25PhBhXkmWINvT/OKUW2Kn4L7cVDx+tDhPbLTQPh6jy8LR0IFnrWvoln6Iie2YpqHD+rGe/cuMPvP0k4jNrremhgBVeuRSzTozvTqNCgyb2yJGO147b7rudbJy4aaAGck5B0qPX2hEYwqSSc5ygIl3e8shWlVKvP5t3dLqlkI702ess5uoU+5eoe0wFtWIYGC7C4TU46PHmFU8gNOw87Mpxk/KvQLInVe1QJYbvM9L2H8/32Au5IqB+8DhQX1/NGp9fNRlBGX0pgSMbWHxrTvG0kwYCOL1Brj34vFaO3wGRgwhGIR6XyNErVC8e+rgKz8d+bX2py8A0mW+ODupRsJXRq/iR0b6q9cWYSeCPEeSmzE5/1X7QZQn1uJhrqfWlQyqxAw3c0jW1I5jjR34vZQVzdhVpToocJ72BMhFijFH68mt1TGBOqcRnrH3TupcpQn1M07pwoAMPu5+t5xv1yChRXAQyB8Tm+IZWD59UnSz0HGgA8ZWqUReU7ljiv+9/iOudtkmbxaaNWQttAapyteg1dXFk1LXIW8FGCE/ZblKgQuJykaI30npherNL5utha9NrKRavHlPEStamd310bKu9EzWFgf3eHlLXzwdesG5kk58rHJF2rOpRFZYKu9ulnglEYF4LUPsgfjkVu+FjKtO5zfaqLdvYVwGzLeecZ3jl3I9JYFwVuwPBOJUCS78",
-   "level": 5
-  },
-  {
-   "id": "b261107p3",
-   "date": "2026-11-07",
-   "slot": "pm",
-   "n": 3,
-   "kind": "암호",
-   "title": "0·1·2로 접은 글자",
-   "text": "영어 낱말을 한 가지 규칙으로 바꿨어요. 규칙은 모든 낱말에 똑같이 쓰였고, 바꾼 결과도 글자 수가 같아요.\n알파벳 순서 값(A=1, …, Z=26)은 0·1·2만 쓰는 세 자리로 적을 수 있어요(3진법: A=001, B=002, C=010, …, Z=222).\nSTONE → OQEJS\nBREAD → XROAI\nFLOWER → AOPEHC",
-   "ask": "같은 규칙으로 CANDLE을 바꾸면 무엇일까요?",
-   "input": "text",
-   "hint": "글자마다 세 자리로 적은 것을 한 줄로 죽 이어 붙여 놓고, 바뀐 결과도 똑같이 이어 붙여 비교해 보세요. 바뀐 것은 순서만이 아니에요.",
-   "h": "616f77fff2daf89525cbdd7e8a8c6bd2ee33d8d1bed5397e264b25118618d1f4",
-   "x": "hKbNzR4lA/zJt3OP4DP9vhIZ6Ym5o3ozePAZUObjuQFKo5AIODljgDK5iJ4/Po1S70fq/0rZAW6BnUFPBfYs1K/77cpt19WbNJD73ojG5uXfH91afAtN27+aiqYXQThLmY8T/0cPuxNlxFWkmi7qL3JsvAzLtKeVJ4PFlJ9YEgdzLQ5BLLYe8JDBzhvu6sBWCMJPW6I/zFadoItUEAAF27uAsVHE+EFJ9dYW6hw0KjyUVvd/ueQx2KbnLfPy9EUaSg0/IKvhPv9NSv8FfdVxn5KL1O/BgmvqFWNZCwGNZrlo8uIybgvBuO/txuqtnb/U0dR10GHPrNRabSi8Hz1h3WzOekHcdM9Xm1D8h/RD3RZlG4O3qKWGzctEBVWnKOqnNlFRc6MamoRlBZsTbRyDcN8RXH49j0SQXunZgpeqBHQoO9s1Em2hCJxZO7sLzN32BXH805UQ6xS8WNB0asVulITbCAiQsACMB2yBG56Hs3HDbHUOCPE+qb1bCBLURisaUGMP5BKpU+pohv5d/fOwnHCk0b1QZ2sVZk74XRtima5ma4+NDZBfrb1qdX0S/DTCoU5Lgyx1K9QSD2pB8WsNmBqSvUGmptl8cQTtY91ibdxxE/2Uintnc1KbBwgjObuSJf+M7DAx0cOYJ9KSpg==",
-   "level": 5
-  },
   {
    "id": "b261108a1",
    "date": "2026-11-08",
@@ -5207,6 +5101,199 @@
    "hint": "지호의 영수증으로 감과 밤 값의 합을 배 값으로 나타내고, 서연의 영수증에서 귤이 9천 원을 넘을 수 없다는 점을 써 보세요.",
    "h": "01358796dc63bd1434dabce7030525ae5da969ae0f989baa591af3f9b75f70a4",
    "x": "pSmfScRhMaS2NPYLzAFlTs+i0/GRsJWcxZy2+GmnP7o+tFZhwJRs4gJdmi+AOv9kFFOrl02/Z4pVqSMr/TILMU1ef7enWsLLiiIWi9p4hM1B4Nas4rLMdtDS8D2Or6UFAG+z6c4DIsm2GI3vp8W4WLHezyY+w+Z/y22mYW255/bplpkhZdcsca0CpW+UdPH8f50iOuOJ+yfPs2bqUeDSacAgKBSmGAjkJJpFcP09g7xNTztiUb+cApoDpPfr7NMgihgPOWzCMGYYmqqkCT17AxbZE8jQzKE86Z9KcGh6fTsBxlU0zY+cjU3tSBxHDSZDrJb6JEhuGVFbbwcV+4g8Ne9zzvycRsOJeLK6rdNjpCevJP5pfdK/AkTe3mVrCnXoFlKvinAjuK/DuUzcpl3Jt8BdrG9zOP+8LyuIAbxNaaiR7ScMLKp11VD/C7abBLE5wqDe0UVFXxcrkA8YQl1/S3JfGAQvivGRSezPURn49nAQKiFIJhgcpVM1vkqK6jqa8H/8pSPRZlHRPgPk1U5tU5RsqYRPSeZwUstrlbJaM5zafAJ4eNzgdJiqfDWsq/80xr1lSWokNuu18yzWXTnw8KEcHdswstD5j973ndbFipQoOAbNttTpdA3XOst/XPbGFNHHShvCQa4jQK87BNfFEAOGpR5T055N8GiVkC/a5Ks1CykzMqEo+VUk0lLnqU0i20M=",
+   "level": 5
+  },
+  {
+   "id": "b261209a1",
+   "date": "2026-12-09",
+   "slot": "am",
+   "n": 1,
+   "kind": "기호",
+   "title": "닿으면 사라지는 짝",
+   "text": "칸마다 기호가 왼쪽부터 한 줄로 놓여 있어요. 가로줄마다 셋째 칸은 첫째 칸 기호들 뒤에 둘째 칸 기호들을 그대로 이어 쓴 다음, 사라질 기호를 지워서 만들어요. 세로줄도 똑같이 셋째 칸은 첫째 칸 뒤에 둘째 칸을 이어 쓰고 지워서 만들어요.\n●○▲△■□ 여섯 기호는 둘씩 세 쌍의 '짝'으로 묶여 있어요(어느 기호끼리 짝인지는 찾아야 해요). 짝인 두 기호가 맞닿으면 둘 다 사라지고, 짝이 아닌 기호는 그대로 남아요.",
+   "grid": [
+    [
+     "▲△▲",
+     "●▲△",
+     "▲△▲●▲△"
+    ],
+    [
+     "●□□△",
+     "●▲○●",
+     "●□○●"
+    ],
+    [
+     "▲△▲●□□△",
+     "●▲▲○●",
+     "?"
+    ]
+   ],
+   "ask": "?에 들어갈 것은 무엇일까요?",
+   "input": "choice",
+   "choices": [
+    "▲△▲●▲●",
+    "▲●●□",
+    "▲△▲●▲□○●",
+    "▲△▲●○●",
+    "▲▲○●"
+   ],
+   "hint": "모양이 같다고 짝이라는 법은 없어요. 지운 뒤 새로 맞닿는 곳도 살펴보세요.",
+   "h": "298aab7fa7cb9e33468b9e08a3aee7ced8876a63290595f94fab48be3a91d6ef",
+   "x": "bGF3rTetWjzqd8g11tJz/DYKDoiVAfIn4pu+D+UYqv0SujEzfip5vDcVjLhQ0Y1CbKnSDyoQ34Lnqo1QpF0rIHb03OLAFXWMM/IPeD7vc/AaXJKc5WwkU+/t29enagL94eK7fru41O+m0lxv53cZ43EVgTbVuCgbxN+9o5t2DnDmJDWEVd/oEYyRWTGQ1MwtEnimYL19Wa1aIRKWj8WP0TZZ53seJSynoTIo54+tSHh5PmYV1dwZyPZRB238tb2YObyu9Tk5GYNCXMlDpqmqu82EdxIuQraa4bfCiblATIkOy9BtSum6OI6CXuQATawcdr9YxSSQSxzN3BzIGU3ifZF69CPu3FRVezl0grEl+rBe5FXjgltcrFYi8VxvvG2z1v4AXZM5BGtu5EkaX4lHoXtXm2R86LMO6Fs/v/xE4h8RbjGYSgaVG9ZyQMXE62MTCkIf4CVwDpbNmG5g/IJ+4kFcZWjkxnRyiZxiuVdZkmbF31khlOz9khOu6MGnsNEzWdy13UW92rdH4vH7ZuF1HSU6/i/FOpEK1qe7q14rwgk5KhbAgOZ7k219i9GQIJG1kJ1vDSZc5dSlWJARka85P8UXr9NfzeZOa4Om8R5y9dfv7Zhh9HeSnJAaD8ECFwMKIn0r6XcYWLUrAEFr35tJdhhOA9C/Iu8XMjWOqp3lCirHgrvtXKcH3o8ZIAwMIeOjLJMtOZ3x3IEEJWs4pkkiXYzGKWyNYcUt/NDaIqg=",
+   "level": 5
+  },
+  {
+   "id": "b261209a2",
+   "date": "2026-12-09",
+   "slot": "am",
+   "n": 2,
+   "kind": "논리",
+   "title": "길가의 다섯 집",
+   "text": "곧은 길가에 민준·서연·지호·하은·도윤 다섯 집이 있어요. 길에는 서쪽 끝 0km부터 동쪽으로 1km마다 표지판이 있고, 집은 저마다 서로 다른 표지판 자리에 있어요.\n가장 서쪽 집은 0km, 가장 동쪽 집은 11km 자리예요. 그리고 두 집씩 짝지은 10쌍의 거리는 모두 서로 달라요.",
+   "clues": [
+    "도윤네와 지호네는 10km 떨어져 있어요.",
+    "민준네는 지호네보다 서쪽에 있어요.",
+    "서연네는 맨 끝(0km·11km) 집이 아니고, 하은네보다 동쪽에 있어요.",
+    "서연네와 도윤네 사이 거리는 지호네와 하은네 사이 거리보다 길어요."
+   ],
+   "ask": "서쪽 끝 집부터 차례로 주인 번호(민준 1, 서연 2, 지호 3, 하은 4, 도윤 5)를 이어 쓰면 어떤 다섯 자리 수일까요?",
+   "input": "number",
+   "hint": "10쌍의 거리가 모두 다르려면 1~11km 가운데 딱 하나만 빠져요. 먼저 그런 배치가 몇 가지뿐인지 찾아보세요.",
+   "h": "2d60c053f15f66e955594029c288cd2a317b022c915b4d8722462de5d2da90e4",
+   "x": "T3z+/mJYmPH1fR4IwELxxJDF5EhcjDCtOLJZHvAXPEnUck2RR+EiV/8OV+vEd5HXmfrrOniYs+KRzxIayz0/X7ufA+Yb+xOaoKlPECCjR2Og4gbghi+nuFiAj6NHUVJH8VbprwgHbMmyw6Phz5g0Y0OPGjiVvXc4PuL4pV7xPVD9os4vD0Xrb4olrzqp1J+1M/wBKkHkK+hx4JsNxibVcDg68MhXrlUOhQD8Mf1sZ8NlChkF3gDibhj+1FmvZZuqhYHnTs/BL+O5y7e970eyrFxHH+biYtc0PDkz37CemLSbt8Of/2VBdYSzsn3iQXekSErtCXjJLvS9qlZxDrvPlINolBr5p3qJ/M+rsiXbnsVekbO9yW7cqlzk/tUeSpZocZZ25MI7mZNGLVGE1/Li8BjIC5H2U58SqF+oIeFlsiO4nmy98dxsBvtZV3aDAAsD+9BF3MbN1b1t7rg+Wmv452sfV+oYT1jkrkdv9IvZVW7CXvEQx4FiSQ3taAwgwMf4ZC0uxPDWC0XjkwQv5OJlj1gG8+245p9ElVXX/0QwX8Pi9kXgO5jFGhV2aC5IR4Ocrumvd7sxjAERs01pi/nWKWQZJNZd510KbqOe6NFRa6XzXJ9sOm/7J/h3Yu7ae8+uwF45dOD4nN5MRkfYtYM0YAT0lqVDg4woxxGxH3YjMJWtd0hEuYwkNKNspQXCaN8yLhLufDou4vXrffVmoHazYvh0ZDqlZdtnr/RtDF56+iFNw9eBKNsclhkMhxiTIbgxuvx9Ez0QQ0Y1dhUcHC9qkYY9nBXyBO8KCF3Hyo2JJtuyjcRKoWoa2lUWJP7sRzN6r1laYXm0i/YrRFt5HfYwEN4GK+3i+D+TnvSg7lesZsVG2tYfGL0IISfJOW988bN4Do+dvutDmB/J0Ohw0N/hYODTY6wldqq6d7RMGCRtnDxoRTORichd4yoMlOrhWStbSwHUH86fE0DJn7zdkzuq/Ce9",
+   "level": 5
+  },
+  {
+   "id": "b261209a3",
+   "date": "2026-12-09",
+   "slot": "am",
+   "n": 3,
+   "kind": "수열",
+   "title": "제 숫자를 밟는 줄",
+   "text": "일정한 규칙으로 이어지는 수예요. 첫째 수 1만 정해 두었고, 둘째 수부터는 모두 앞에 나온 수들로 정해지며 늘 같은 규칙이에요.\n1, 2, 4, 8, 16, 17, 23, 24, 31, 33, 36, 38, 42, 45, 46, 49, 52, 55, ?",
+   "ask": "?에 들어갈 수는 무엇일까요?",
+   "input": "number",
+   "hint": "두 배씩 커지는 처음 모습은 함정이에요. 이웃한 두 수의 차를 한 줄로 적어 보면 어딘가 낯익을 거예요.",
+   "h": "abe3c6a2d5806c4f3a7b90f5b025211c990ded2d05c4966ac039c93e0bfe6094",
+   "x": "X02CrWbl3/UC8pFV1WFnTPai6rtiIjX/VsX+iUtYGpf6IM7ATYH2yvDceL+svNED2LRgAiO1nT5q4wV35kEZUwmRjMWSbVngOAr1tUxV0BhzrCFgKKxm3rfEoM4obxLrF5fR3X3Uk5CKwwEinGG207VwaAlT1xsfeohpnF+5gmocB9pWGAHKxeddgecjLq1X234qfhaSjzV8VDgua9tyzPs6L+qRMsDoZpRuuOFzJ3IlqCX1hT5vgcugNKMayEzSGNWe7KROcFZBQpHnIO2aYm3vMkB7D617nDQyrfW5COX2JhzGZpE+HSJBLCB+r0msQprLRFIb10oStUrGUagIpU0mI3+VyZA2+CLDbytGI18VGyvxjjE+eK5ztSL4kQCJ309SNMRhCe47/NMttXVlbWtpS7xwF96Pi2P3zSUGJ2iCzwiE88z8Tm36QE6hWWrxYkg2YLszXBxMvoxoCbpf6OX0C5GqMJlGbUMLX0gyVXmxCcEo9+THT7C0kaMsZRRgQe5O1Q5PXhpf7xDJxA==",
+   "level": 5
+  },
+  {
+   "id": "b261209p1",
+   "date": "2026-12-09",
+   "slot": "pm",
+   "n": 1,
+   "kind": "수리",
+   "title": "삼각형 없는 조각",
+   "text": "길이 100cm 막대를 남김없이 잘라 여러 조각으로 나눠요. 조각 길이는 모두 자연수 cm이고, 길이가 같은 조각이 있어도 돼요.\n조건: 어느 조각 세 개를 골라도 그 셋을 세 변으로 삼각형을 만들 수 없어야 해요. 세 길이 가운데 가장 긴 것이 나머지 둘의 합보다 짧을 때만 삼각형이 돼요(합과 같으면 삼각형이 아니에요).\n이 조건을 지키면서 조각 수가 가장 많아지게 자르려고 해요. 자르는 방법은 조각 길이들의 모음으로만 구별하고, 늘어놓는 순서는 따지지 않아요.",
+   "ask": "조각 수가 가장 많아지는 자르는 방법은 모두 몇 가지일까요?",
+   "input": "number",
+   "unit": "가지",
+   "hint": "조각을 짧은 것부터 늘어놓았을 때 이웃한 조각들 사이에 어떤 관계가 생기는지 먼저 살펴보세요.",
+   "h": "b2fe5b58732a415694601c5c43155cfc93dcc56ec355fbda5a9c79943d242a5e",
+   "x": "qXJ5pRK4h28h7g9/3aSW11TZCVaopRxvzYkIrvv0yoJqaL2jlcISiBlobtMQkpbYRv3s3TBajvyCvuIMCZFU9zZPpFmiN1tc0NosyfPle2i5CfQRDW4AdiRp70sBivTfOhC7PNcEZUH7kZ5P164wFnjnR8zOTTKM2pr9mL0gEu3Y7Yt7QdvnnJYhDfFagtoDIGDH+0wc/GDkhvs+GZ1sTLtdfN+t+5Ac34lttCbxU/g121DfcyxuQdXt23BTODCYE3EYmbCCCwKbZgOTBmvvJUKEIWX6PU/h2HiVV7S7REagrUz4yxzAvkKMdce1e88ORaQFoA7SP6FF3hL/BPxuiBRHb5NkbP9ysIYBBxQwdsoMxuKaB25ig2ffieR+5+gOG1VhxHwud9m21PaU1KbsRKILE8cl5F2jmFJWR7+2RSBrexqcMUnt/B3ePyBlIHMl8Y5NYlt/XKkj+tr8uzuZe1uZgU7uewVcTbv2e55yc8Skwhgky9fIVJDUwVphK8P8jYEyMoZui/1uvMM7bnucUx4iFqCFdxxnk8Pp/yMGne6IWvJFBjwgdfAI4MxJq0RoNO7Bag21AfLoDjQ2Ih4xrDD1KkIDrbkH6ba6scoxyP96xJfOu6UL+NMxn+6d/NTXVlG/mLMNH6mrFg20EvSq7F1xRWInk5On+okiKxjXZC8+shsJGBU9+2a1tUw2/S0jJ/g6BRBpIrP9hjRLZGxD5f0xcTX5fLo2oDjOfJesJf/2xGMl4VkHdw8XY8SbOiJKl6BvaenPdZm6vyAAqb6a5Yr1wQG+3w==",
+   "level": 5
+  },
+  {
+   "id": "b261209p2",
+   "date": "2026-12-09",
+   "slot": "pm",
+   "n": 2,
+   "kind": "참거짓",
+   "title": "주사위가 정한 말",
+   "text": "1~5번 다섯 사람이 주사위를 한 번씩 던졌어요. 다섯 사람의 눈은 모두 달라요.\n짝수 눈이 나온 사람은 참말쟁이(참말만 해요), 홀수 눈이 나온 사람은 거짓말쟁이(거짓말만 해요)가 되었어요. 다섯은 서로의 눈을 모두 봤고, 한 마디씩 했어요. '같은 쪽'은 둘 다 참말쟁이이거나 둘 다 거짓말쟁이라는 뜻이에요.",
+   "clues": [
+    "1번: 3번 눈이 4번 눈보다 커요.",
+    "2번: 우리 가운데 거짓말쟁이는 딱 1명이에요.",
+    "3번: 2번 눈과 내 눈의 차는 2예요.",
+    "4번: 1번과 5번은 같은 쪽이에요.",
+    "5번: 1번 눈과 2번 눈의 차는 3이에요."
+   ],
+   "ask": "1번부터 5번까지 나온 눈을 차례로 이어 쓰면 어떤 다섯 자리 수일까요?",
+   "input": "number",
+   "hint": "거짓말쟁이가 딱 1명일 수 있는지부터 따져 보고, 차가 정해진 말은 말한 사람의 눈이 짝수인지 홀수인지와 함께 경우를 나눠 보세요.",
+   "h": "9155571335b3ffd38e3694db61478020ca1647c6ef4547d71f706b1524f4828e",
+   "x": "i29cdK2CW/oslsvBzM6UjtSGq/4cv8HXSU7Q9tvXV0RKUOqaK96cBsimb7PGWvoShHlDGUTqQK9YRogVRJ48Q3G5yxLR5HI4VuzGnKGiR0iNU41uddPiC8DIctLoBm2hpKfFV020D3wBBNEJYx5Hh48REiyTY/a+cYTSQY4TQJ9gjBoZVtHcIuSVAgnvnSOLYe4hGvD2eeqAZX8xugu4xaF9p6BRWSDuLAGTbmV/FuQa9JI/9ymtZC39Kw2TZownY57Tur+oZSkg8tdQ6esC2WdnzqFt0vS+UFvpX4YMZQKQYkhxZxk/N6q6crWfufw3lcA2tqp0a3fjBLtbx5u5JQyw2GTDB/I1qykxqu9xVuXU4qGdiuPqPcQTTL0eRk/bU+z1Bncwey9OpCOLD34WmnMy40XCuwBTUorhRontPRAEWIXnc9ZwNQtDb1WaGgREuHVx9E7G3dg2vycXKq+iJfuAsY0stMmpcVipfER6S85d/5xM+MI6cuwVy3CCsLgRh2yvswJQMJPAVa0Duk/ID8bJbtl/eLGTSIpDP7CFt/7z/UkzNzHJZMm6I+QrtcFW5H6jOV5oPgaBnmkK6+n01XbkOT70x4qXb7p/sdRkm61DAwtS9hYo727B3pkbrb3Sp2zkegDynFgXwEILVH70u+LRiMWsyqouCuwm5aiBN4OVwKO8Q+wRMncDDo56k2/YhGNmStymaRjkeJQ=",
+   "level": 5
+  },
+  {
+   "id": "b261209p3",
+   "date": "2026-12-09",
+   "slot": "pm",
+   "n": 3,
+   "kind": "논리",
+   "title": "줄 번호를 더한 칸",
+   "text": "6×6 칸 가운데 몇 칸을 칠했어요. 세로줄 번호는 왼쪽부터 1~6, 가로줄 번호는 위부터 1~6이에요.\n오른쪽 끝 수는 그 가로줄에서 칠한 칸들의 세로줄 번호를 모두 더한 값이에요. 맨 아래 수는 그 세로줄에서 칠한 칸들의 가로줄 번호를 모두 더한 값이에요. ·는 아직 모르는 칸이에요.\n예를 들어 어떤 가로줄의 1·3·4번째 칸만 칠했다면 오른쪽 끝 수는 8이에요.",
+   "grid": [
+    [
+     "·",
+     "·",
+     "·",
+     "·",
+     "·",
+     "·",
+     "4"
+    ],
+    [
+     "·",
+     "·",
+     "·",
+     "·",
+     "·",
+     "·",
+     "7"
+    ],
+    [
+     "·",
+     "·",
+     "·",
+     "·",
+     "·",
+     "·",
+     "12"
+    ],
+    [
+     "·",
+     "·",
+     "·",
+     "·",
+     "·",
+     "·",
+     "17"
+    ],
+    [
+     "·",
+     "·",
+     "·",
+     "·",
+     "·",
+     "·",
+     "18"
+    ],
+    [
+     "·",
+     "·",
+     "·",
+     "·",
+     "·",
+     "·",
+     "20"
+    ],
+    [
+     "13",
+     "15",
+     "13",
+     "13",
+     "18",
+     "18",
+     " "
+    ]
+   ],
+   "ask": "왼쪽 세로줄부터 차례로, 그 세로줄에서 칠한 칸의 개수를 이어 쓰면 어떤 여섯 자리 수일까요?",
+   "input": "number",
+   "hint": "합이 아주 크거나 아주 작은 줄은 칠할 수 있는 방법이 몇 가지 안 돼요. 그런 줄의 가능한 경우를 모두 적고 가로·세로를 번갈아 맞춰 보세요.",
+   "h": "d2dd12c63e1c6395dc205045c429808d43f91009785902edfa2c5ea65bfa1d79",
+   "x": "hXAEsxEMB8qHxEbwIAjgmfhTvMiW5dDxCHAsSMH5+fg9wwOL4+DKosnALUyNgDlLS+p/NRrt6zL0bMvSc/Dbr4Tlc4OWd30F208WhPV02clpoiGW1U0fU4JqNhe+s5aNNuX5MZaxzv5rXhD9O56xpIO6+cXCPCkem9nUdtfUn4QqBXLVevcc8WgO7yLpV7PcS3FErKg6F52GYHc6KhmPC7lt8gQL02RoPZhrgIanm0sukZdk1eYyPruSwDj6vkfHx8t3wnogO8n6vJ6rEA92Uw2ASkU/qm7GWB7T/g74UfTcGC5/MfOerCbFeDqsp5qp5TRzKfRumtM1DQcWgcUywLBaz3Jk6BzsBMeSpRyfY3EElJ8mBnZi4da8se73K09Fu8U/qgcfJqpeEKs3pw4k9QTXRU60WaEC86eafMODic/zAP6xbCAlZBJtjIGhmDDDPpPtU79Dh1QwmxZST9xdOqTIuJu7GPzBdK3Tk2dq7ACwP1QEA2OZkqGg6pLUcLGxHw2mMBPTEyqWl7X2AXMGhzgub7RQV5GRTr30wqspJrVarXJwS+ynoFW62W1rFdIQQwfg+CQR1Vl3+7xqmx+Anxp0+ScsHrZPCUJwaXoLncW1wNavb1hb5GqJhT/GpOvJ",
    "level": 5
   }
  ]
