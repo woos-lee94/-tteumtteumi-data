@@ -1,7 +1,7 @@
 {
  "category": "trivia",
  "label": "오늘의 상식",
- "updatedAt": "2026-12-07T04:38:00+09:00",
+ "updatedAt": "2026-12-09T04:39:00+09:00",
  "items": [
   {
    "id": "tv01",
@@ -3136,6 +3136,81 @@
    "source": {
     "name": "Nature Genetics(Yoshiura 외, 2006) PubMed",
     "url": "https://pubmed.ncbi.nlm.nih.gov/16444273/"
+   }
+  },
+  {
+   "id": "tv209",
+   "title": "꽁꽁 언 빨래도 마를 수 있을까?",
+   "answer": "네, 얼음이 녹지 않고 바로 수증기로 날아가요",
+   "body": "영하의 날 밖에 넌 빨래는 금세 뻣뻣하게 얼지만, 며칠 두면 조금씩 말라요. 얼음이 물을 거치지 않고 곧장 수증기가 되는 '승화' 덕분이에요. 0도 아래에서도 눈과 얼음은 천천히 승화해요. 속도가 느려서 바람 불고 건조한 날일수록 더 잘 말라요.",
+   "tags": [
+    "과학",
+    "생활"
+   ],
+   "level": 1,
+   "source": {
+    "name": "Wikipedia 'Sublimation (phase transition)'",
+    "url": "https://en.wikipedia.org/wiki/Sublimation_(phase_transition)"
+   }
+  },
+  {
+   "id": "tv210",
+   "title": "눈밭에 오래 있으면 왜 눈이 아플까?",
+   "answer": "갓 내린 눈이 자외선을 80%쯤 튕겨 내서예요",
+   "body": "갓 내린 눈은 자외선의 약 80%를 반사해요. 모래사장(약 15%)보다 훨씬 많아요. 위에서 내리쬐는 빛에 아래서 튕겨 오는 빛까지 겹쳐 눈의 각막이 화상을 입는 걸 '설맹'이라 해요. 보통 6~12시간 뒤에 따끔거리고 1~3일이면 나아요. 스키장에서 고글을 쓰는 까닭이에요.",
+   "tags": [
+    "날씨",
+    "몸"
+   ],
+   "level": 1,
+   "source": {
+    "name": "Wikipedia 'Photokeratitis'",
+    "url": "https://en.wikipedia.org/wiki/Photokeratitis"
+   }
+  },
+  {
+   "id": "tv211",
+   "title": "콜라에 멘토스를 넣으면 왜 솟을까?",
+   "answer": "사탕 겉 작은 구멍마다 거품이 한꺼번에 생겨서예요",
+   "body": "콜라에는 압력으로 눌러 담은 이산화탄소가 녹아 있어요. 이 기체는 매끈한 액체 속에서는 거품이 되기 어렵고, 거친 표면의 틈에서 쉽게 거품이 돼요. 멘토스 겉에는 1~3㎛ 크기의 구멍이 수없이 많아 그 자리마다 거품이 한꺼번에 생기며 솟구쳐요. 화학 반응이 아니라 물리 현상이에요.",
+   "tags": [
+    "과학",
+    "음식"
+   ],
+   "level": 1,
+   "source": {
+    "name": "Wikipedia 'Diet Coke and Mentos eruption'",
+    "url": "https://en.wikipedia.org/wiki/Diet_Coke_and_Mentos_eruption"
+   }
+  },
+  {
+   "id": "tv212",
+   "title": "스키장 인공눈은 어떻게 만들까?",
+   "answer": "잘게 쪼갠 물방울을 찬 공기에 뿌려 얼려요",
+   "body": "제설기는 물을 압축 공기와 섞어 아주 작은 물방울로 쪼갠 뒤 공중에 뿜어요. 물방울은 떨어지는 동안 얼어 눈이 되는데, 습구온도가 영하 2.5도쯤은 돼야 제대로 만들어져요. 인공눈은 1㎥에 400~500kg으로 촘촘하고 단단해서 자연눈보다 2~3주 늦게 녹아요.",
+   "tags": [
+    "과학",
+    "날씨"
+   ],
+   "level": 2,
+   "source": {
+    "name": "Wikipedia 'Snowmaking'",
+    "url": "https://en.wikipedia.org/wiki/Snowmaking"
+   }
+  },
+  {
+   "id": "tv213",
+   "title": "눈에도 '젖은 눈'과 '마른 눈'이 있다?",
+   "answer": "덜 추운 날엔 물기 많은 무거운 눈이 내려요",
+   "body": "영하 10~20도의 추운 날 내리는 눈은 가볍고 보송한 '건설'이에요. 그보다 덜 추운 날엔 물기를 머금은 '습설'이 내려요. 1㎡에 1m 쌓였을 때 건설은 약 150kg인데 습설은 그 두 배가 넘어요. 그래서 습설이 쌓이면 비닐하우스나 약한 지붕이 무너지기 쉬워요.",
+   "tags": [
+    "날씨",
+    "과학"
+   ],
+   "level": 2,
+   "source": {
+    "name": "YTN '\"전봇대 30개 무게\"...뚱뚱한 습설 원인과 위험성은?'(2024.11.29)",
+    "url": "https://www.ytn.co.kr/_ln/0105_202411290102578572"
    }
   }
  ]
