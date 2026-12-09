@@ -1,170 +1,7 @@
 {
- "updatedAt": "2026-12-09T02:05:00+09:00",
+ "updatedAt": "2026-12-10T02:12:00+09:00",
  "note": "최상 난이도 두뇌 게임. 정답은 글자로 넣지 않고 확인값(h)만 두고, 풀이(x)는 맞힌 사람만 열려요.",
  "items": [
-  {
-   "id": "b261109a1",
-   "date": "2026-11-09",
-   "slot": "am",
-   "n": 1,
-   "kind": "논리",
-   "title": "변을 따라 한 바퀴",
-   "text": "5×5 칸의 변을 따라 선을 그어 고리 하나를 만들었어요. 고리는 한 줄로 이어져 처음 자리로 돌아오고, 갈라지거나 스스로 만나거나 엇갈리지 않아요(한 꼭짓점을 두 번 지나지 않아요). 바깥 테두리의 변도 쓸 수 있어요.\n칸의 수는 그 칸의 네 변 가운데 고리가 지나는 변의 개수예요. ·칸은 몇 개든 상관없어요.",
-   "grid": [
-    [
-     "3",
-     "·",
-     "·",
-     "·",
-     "·"
-    ],
-    [
-     "2",
-     "·",
-     "0",
-     "2",
-     "1"
-    ],
-    [
-     "2",
-     "1",
-     "·",
-     "·",
-     "·"
-    ],
-    [
-     "·",
-     "·",
-     "·",
-     "1",
-     "0"
-    ],
-    [
-     "0",
-     "·",
-     "1",
-     "·",
-     "·"
-    ]
-   ],
-   "ask": "고리 안쪽에 들어간 칸은 모두 몇 개일까요?",
-   "input": "number",
-   "unit": "개",
-   "hint": "고리 안쪽 칸과 바깥쪽 칸으로 나눠 생각하면, 칸의 수는 이웃(바깥 테두리 너머는 바깥쪽)과 안팎이 다른 변의 개수예요. 0칸부터 안팎을 정해 보세요.",
-   "h": "8687f3052d72f2560480262d73abcaece3230e4a6b3ce819bdf7d754cff8bf5f",
-   "x": "SyqR3WmbbudFKaVclf462BSY/RJIZYIm8d5mEp8k8VE4oG9D10oi1MG2O/WZoqdwi2Idb71f7iDiW9g/lkZT8uLgp+WkC/LhQTrLw1KpZD28KhsQYQjYHdCIagYF1Au5DCcC6dSP2GnXy0y83OOiNSyxTz1hZfcu5szDJpNNThsOjHkUFQdTqx/gr1uynD9upORDzY79oeQt0Fyixk6uyF28rhGo7GzbMCG95aryphN/a8ufB293Mrf9OA7i/kKgJNfsbdN6RHjh/hkr5gz4dexryNzk2jtMbmpHUA/8IUyB4oY+GbZBa9UrGh78QCQENFOEuevq2Nz3aYXJBy2QUvesBrZJbBjW2MtXpl4x8rOn59M/P9qYJwaJV7zIYzOW5uyBEprp5QB8CMGwukHh4m6ktZg+8zpcWtAKEfw1RQZRWIf0V14rrxqzia/VT5aQ1GwkeFLGmCR210umN2M8F21Vm0oxuZUIkiudmam+rEucTzmPunMkIyVOm2DF3ZaVbFflNHfENBeTxuNuY7xsPH/GToaGFbsIgBg/YFTeZotzrcTm6iqhTe2RjskjD0Uh05AR75f1aw8YNEI1eBzfqeht34Qzu+KH97YODkmzJWenhsJRWIYzs4/L/L9bRKqQhIcihgDGrcs3G8CA/kMXae6vztRjjVA0CBItA5PhLAqG6YtwuCsO6tFDkWrE0fWZzdIttuMZtOtRyuCcTtGCcPyzIIvzJsdfezDmiJQzYQGptV4+IPwD3geV8fjCciOqwCRZV7o08vWJ8HL6qiBxxWAolYoZ6Yj7wd7pezCbUBEMMWNivR0vDOX0RR/WC2sDlcAeee2TZrBkQvFNyha8jUBTj/UXsdCdTYD5nyiEC72wZ26SW01oCMd55J0ZR1ZVch5OtTyb2PuDHkjpyB/5Fw==",
-   "level": 5
-  },
-  {
-   "id": "b261109a2",
-   "date": "2026-11-09",
-   "slot": "am",
-   "n": 2,
-   "kind": "수열",
-   "title": "거울에 비친 덧셈",
-   "text": "일정한 규칙으로 이어지는 수예요. 셋째 수부터 모두 바로 앞의 두 수로 정해져요.\n2, 5, 7, 12, 28, 94, 77, 171, 248, 1013, ?",
-   "ask": "?에 들어갈 수는 무엇일까요?",
-   "input": "number",
-   "hint": "처음 몇 수는 앞의 두 수를 더한 것처럼 보여요. 처음 어긋나는 곳에서 모자란 값을 잘 들여다보세요.",
-   "h": "ac285eb7e48cb53086a2e5d8a472592d1b8f27824d78a6fa9563db8f0dc99398",
-   "x": "M1cxiILbjjpBXgjG1EQuwSAFYRt1v5Bd6/gq3/llZeKW5PqhHAjUQMD4RODSMT34PD37AYctqh2keCGenqDNBkLjGfvT5skmz+HdFSnGT3ZhfBjeG8jceFZ0SuxU/yt1FtNAlwvTyJO0nO7aHFMkQTkLUWlsBJY0oaxuLQ13Qlq76v09N9gYu5jqvBLVtW9HK26H2vuWWRobkTHrrRngAVgFTe6Evv0QoY9e8zqbTahXchrnbiO/O0Ju+efFLFglRttaY/XGPdtik0C9+jm2bLaqT8mxr4Ah1DMEGt6sJXEpSMODiDACH8ktGU1NfHTe2zzmsiTgu172MiKtqYF5eA7YPhuP0pJnvGTJwv6VKaxL+Ux23rxDPLsG8daA1HJU8083uW+tjOGm0Yul",
-   "level": 5
-  },
-  {
-   "id": "b261109a3",
-   "date": "2026-11-09",
-   "slot": "am",
-   "n": 3,
-   "kind": "참거짓",
-   "title": "번호를 더한 말",
-   "text": "1~7번 일곱 사람은 저마다 참말쟁이(참말만 해요)이거나 거짓말쟁이(거짓말만 해요)예요. 일곱이 한 마디씩 했어요.\n'번호 합'은 참말쟁이들의 번호를 모두 더한 값이에요(참말쟁이가 없으면 0이에요).",
-   "clues": [
-    "1번: 참말쟁이는 2명 이상이에요.",
-    "2번: 번호 합은 8 이상이에요.",
-    "3번: 참말쟁이는 2명 이하예요.",
-    "4번: 번호 합은 10 이하예요.",
-    "5번: 번호 합은 14 이상이에요.",
-    "6번: 참말쟁이는 6명 이상이에요.",
-    "7번: 번호 합은 6 이상이에요."
-   ],
-   "ask": "참말쟁이들의 번호를 작은 수부터 차례로 이어 쓰면 어떤 수일까요?",
-   "input": "number",
-   "hint": "참말쟁이 수를 몇 가지 경우로 나눈 뒤, 번호 합이 그 참말쟁이들의 번호로 실제로 만들어지는지 거꾸로 맞춰 보세요.",
-   "h": "c6b51f04991fe722591683fc649e76076183738be8c7338b8b5904ff0838b297",
-   "x": "VNmqZeP2Zm+qYtNCsDChhymXsoTUx6m6mHiOYTCj4d+wUH9jSK0ckydp7Zo4bKAkOeN42BDh8ijBtmTpwz1PVgjPgM5fI7P6bsgAus7A6siYwhi4BDvkpbQPLs19eTky4P9MXnevBLYRuiXwfu8OA40A+RXclzuQv07HYw0TkYJ10TBwfJZvvMebj3CFEIDYsi5mqGIiNhrNoaPYceRW0uMwSHkGkClO/6JB//wzxzcEGnjQv8P5c2v1dFWTFHQkzrDgTQfMW2oMTWDURwfpAZ5INCEhPXbpCWjzObNlBr3JY8waePn22Byoz2K+24nD7X80MggRL6cWpfUJ1sVq0G1z3FgdQKPSQEjakPpHB2aSIs1Cya95AIdUZRW234BS/EVOo9t9nPV03bjFtR52oLjH0/6z+ey3+h0VTRl9j7n0tQO/rH5e7j6/XA4vIfMxrb4mIDWuqFHyiaIZ7iLSoc8dTWHhVMZB2T7xZQy2dstZ/y0elwEhfL7WeV+WyqhPvd8GHwwVTM5VAGV3afpVwTFIGdWj8MRHshtxMJiOV7LeQ50kogAqWG8o8Zdx5Hcne+pCaFuDLhD6LNipl1ITbmM8LbFZX0t33f28aTBUeEFV6lpdE7D5UYRoFru2RK2UFJixD+q6xgNgkDQwE7Lsem9zeMkLI1JOpIGC/hMzeR0VuT65uoZG/OfcRaarc4yeGQg0jMO06nwIZ3703Ao0GeR6PxQksInYjHZSiZbF8XwaSaGQ16AFeK+v2aMamd9L/5piCqaNmqZy5u3RFc2rzv75AStORIgYRXpPdefumSfwuvAs0shCUaDa4m9PIKyxJ9W6l1a7gfydWG7tPflBwJAvaJKG4p040ubcjnRXfVdyhQpqhVvpIDN4tlJhcmZiGgu1JcJqJaDCdVxLrDLj+/rf/+C30xBJKiFlvBgDGqizNTwzl+6b3vYPrru2ZmpY515EVWDJiIxgsvxSlhfozUjds8JKpJzamfrCRFKgGRNw/vAi+UoceFzDbO8o7ug=",
-   "level": 5
-  },
-  {
-   "id": "b261109p1",
-   "date": "2026-11-09",
-   "slot": "pm",
-   "n": 1,
-   "kind": "수리",
-   "title": "바닥 빼고 칠한 상자",
-   "text": "크기가 같은 작은 정육면체 조각을 빈틈없이 쌓아 직육면체를 만들었어요. 그다음 바닥에 닿은 면만 빼고 윗면과 옆면 넷, 모두 다섯 면의 바깥을 칠했어요. 칠이 마른 뒤 조각을 모두 흩어 보니 칠해진 면이 딱 한 개인 조각이 63개, 딱 두 개인 조각이 28개였어요.",
-   "ask": "직육면체를 만든 조각은 모두 몇 개일까요?",
-   "input": "number",
-   "unit": "개",
-   "hint": "바닥의 가로·세로와 높이를 미지수로 두고, 두 면이 칠해진 조각이 어느 모서리에 있는지부터 세어 보세요. 아래쪽 모서리와 위쪽 모서리는 사정이 달라요.",
-   "h": "93523ecde798350c43093e47156769f25be2f7c8bf6aabc98e4ab06db69294f3",
-   "x": "jzVo4+63+lDh1UrsZXTz9s6m+fzSARZE1DaK2fL8RNS6nG5W7YlvEcRxCp86G7H6/OvR4kyUgwq673Joo6A9q3ca9OjawHo6sep3aKOGH7e4kHspV0CVbDB7rwxtiHV20GqmSbJkzMzJaE07ct20J/6oo7wEnlegcSXsly+FvMCYS27Ib1hmAAM1fvBp4r9y6thQFH2829MDdDWCg6mTGSHU35Na00RdqpWCj4nFjEIiEV01CmAQGulG9TecHnJKK4UdQp57eEYPSmoGwzjzSg4XnReiX2wvXHmfy7LkJRT/2LsOMll/WeqYSAilCb7aIVeuKRVso8kpDwBBzvslI/qoDo66ZQ9f38fEKmat1/OXV2AAZkVUgAwEJkI+VCcFwH2vf5geVAHw7f76dlBing7kkszzz65o6bzRmaBy5/PLSsHDSqq5hzl2irN2z2Hiu/I45qRvmZVfzMv9N+dSd4dt4SASfkg4uZ322NSwDYaSAI6YlqyNJB7rtRcaentSjHEB2QXgxuLYZrCci6QV6j0BC0LRmhQb93A2ss5+/wpG5geAcg/7iEDj4bYJo5IEUBjz5rcIsva/LgWcrW0Dt10ULF/OYC+eSDpiTzBrG/GZMqh3OV2b12Af7efgbWdH5soaTCZmLBLuaGyKouh55Q7puJed46A5EPEa6D5kvnnJR9pOHF3wMIIKaSqk",
-   "level": 5
-  },
-  {
-   "id": "b261109p2",
-   "date": "2026-11-09",
-   "slot": "pm",
-   "n": 2,
-   "kind": "참거짓",
-   "title": "청팀과 백팀",
-   "text": "민준·서연·지호·하은·도윤·수아 여섯이 청팀 셋, 백팀 셋으로 나뉘었어요. 저마다 참말쟁이(두 마디 모두 참)이거나 거짓말쟁이(두 마디 모두 거짓)예요.\n'우리 팀'은 말한 사람이 속한 팀(말한 사람도 셈에 들어가요), '다른 팀'은 그 반대 팀이에요.",
-   "clues": [
-    "민준: 다른 팀에 참말쟁이는 1명이에요. 서연과 하은은 같은 팀이에요.",
-    "서연: 다른 팀에 참말쟁이는 1명이에요. 우리 팀에 거짓말쟁이는 1명이에요.",
-    "지호: 민준과 수아는 같은 팀이에요. 다른 팀에 참말쟁이는 2명이에요.",
-    "하은: 나는 백팀이에요. 우리 팀에 거짓말쟁이는 2명이에요.",
-    "도윤: 서연과 하은은 같은 팀이에요. 우리 팀에 거짓말쟁이는 1명이에요.",
-    "수아: 우리 팀에 거짓말쟁이는 3명이에요. 다른 팀에 참말쟁이는 0명이에요."
-   ],
-   "ask": "청팀 참말쟁이는 1, 청팀 거짓말쟁이는 2, 백팀 참말쟁이는 3, 백팀 거짓말쟁이는 4로 바꿔 민준·서연·지호·하은·도윤·수아 차례로 이어 쓰면 어떤 수일까요?",
-   "input": "number",
-   "hint": "민준과 도윤은 같은 말을 한 마디씩 나눠 가졌어요. 둘이 같은 쪽인지 다른 쪽인지부터 따져 보세요.",
-   "h": "0a3ecbf805f306b52ef59c456e78240133f511b449308301f03f07a759de1fe1",
-   "x": "FRBTSmNnJz4/MnliOcs4RBpsQnbCD205+izYJJ4OPWAF92iiGcAbmZpjwVqAc295TyiXf3TcSpUOZqh6Xx6tVrBse51ZF3PuprBnLt/r6lvfFY0JmqVQ5jWTDDBs1DZRAO7mnnAM8A8+71ppWxww0UxwrviXGY2V13sufvrnqb6eBZEvhgmCxUtTcww0E82D5oFbxVAgdQYHP2T8bYI88mStZKdIsBSHjlw6oSKdhBtkyHf65pKhL+TeYuMhcHh6hUolpBIkYgWYs/MQqeh7FNK7S2X3FYT/qW6GTG3sc+68iMxzaynLGOjuL8vCz7MSQshQFjrjOaHtI3QUipkyWHuqyNSamHqOldNMSl2GIlZJG7jFNzjsG2DEiuXarJ+wM2jb8tMISHO0eUroxyI2ORFqd3+H6Hlb8loBvP76h9V6PvKRm2Y6d/TlPzY8h7BgHPeMTeG+x6xpxQf2sGxgnLfvI+XN9Pwyd2quAjzF1K/+pt8XuQAT0GUUkArND5cND3Wv9wwk4FuXMVLY3Aax1JkYQ/LghmuXLxP/8NdujA7M42D2YiBQuAwEe0MUO2pP49/1O8Ik3ie7Ra0YUz0k9Vby3IBiz3wonybdnwIXg/mfc7xZG2XI7JFvu5nIGXdPYRKQzXujdi1WK0vgjv5NX9IHg4xNFJ8n9CzkR/FaP0FsIOG1e5W/XpFYqiqrtwOrTFrJDLjbjOarfkxFnKK/KtNW6FcExl0kaSc8OFIRcd5UZYGmA9Q+egUjzypwDI85oJfJUmVpXLIU5A==",
-   "level": 5
-  },
-  {
-   "id": "b261109p3",
-   "date": "2026-11-09",
-   "slot": "pm",
-   "n": 3,
-   "kind": "행렬",
-   "title": "곱으로 맞춘 판",
-   "text": "3×3 칸에 서로 다른 자연수 아홉 개가 들어가요. 가로줄 셋, 세로줄 셋, 대각선 둘, 모두 여덟 줄 어느 줄이든 세 수를 곱한 값이 똑같아요. 그 값이 얼마인지는 알려 주지 않았어요. □와 ?는 아직 모르는 칸이에요.",
-   "grid": [
-    [
-     "□",
-     "36",
-     "□"
-    ],
-    [
-     "16",
-     "□",
-     "□"
-    ],
-    [
-     "18",
-     "□",
-     "?"
-    ]
-   ],
-   "ask": "?에 들어갈 수는 무엇일까요?",
-   "input": "number",
-   "hint": "같은 칸을 지나는 두 줄의 곱이 같다는 식을 세우면, 겹치는 칸이 지워져요. 맨 윗줄과 왼쪽 세로줄부터 비교해 보세요.",
-   "h": "650dec0828129e20e5aa93b9742ebed48e4961357d74e4b9950d1ff603a27c71",
-   "x": "oUKUWW1jZQ7poR0BX4RtTJxyr7cr4St/EJSxlb3A8aYohDBc/jTXEKDXf4TWKQR6tUW62IR1dyszgV3ooz6x7WM/1Gr04NENALyBuvDNSjQQhhsHbVuYzKOAbmDTeza6sop6uRtxFNDlraeGeK+DGkj8ZxmaW5oglAyO8vfrUPxDUIE9+o1qnOb5uIdiy0k/VZqoom9cqRC+sGmcPTwjl1jqK2aQesM0l23013EK9X/izZGEiIfB+hNjIMaR7VjkNJBF/uQAFbbnS6DFSv3yBNpss0EnW6SNNjTJErSoJbny2fJrAZDQJOj05puYtBiF5FOyxrKzvnZtNmNUhUpkgukgdfXvRzZIpMuJPOi44SdkKL0cDWQ1r38vQ186AFS2LxMDnn7yjvXYXdRfd/HpwvWermMUaDoQ0yNgAzt6Qgt6odUpE+NMyYDEVwSwxjG7juKKBz8TgghHBw8kCtVBlVSzQS2pg3X/vRkmNrVqynVL9WGJLHf1I6L2Vytdnb8EUovwtV3AlvYFO3eYA+JTcWfSURvY3YDXJY12Cy9hNdVsKW3iV8ZfQvBYwsH8Rqzv8MP/koq8JeQIDZb9r3YkmKKhNpEV9LQ7ZKafI/wjt6GsmJq3MbkuXmzTEjyXz3WiMfBKQ2POf39OH/Tws65um9Zp2rJLC6MDZJqVW6sQvzkQMjobG1fbcVUgPi8U0RAiXzPCUNJTAqNr+W/j+EmuoTZmlZxwrnGxdBSRmCbHfLS5xY2h",
-   "level": 5
-  },
   {
    "id": "b261110a1",
    "date": "2026-11-10",
@@ -5303,6 +5140,314 @@
    "hint": "'지금 몇 번째 칸에 서 있고, 방금 몇 칸을 걸었는지'를 함께 적으며 아래 칸부터 차근차근 경우를 쌓아 보세요.",
    "h": "930f6058ad236adb0c91cd22071dbd82a624a5d30e26c55c60f2d01c2aeefe03",
    "x": "S2kYFLBtPD4u8NKDQNS5/zHu7FeXWqDreZ7CD8/X97vtWYJlA87vGMCm40fWBGyBeKOg2pXnX+rH3Z9ky1z4zoi+booA2V/3A8EFGNOCtEm7KFhRqelHPJshsImFAZ6YUkW3LdVQnQGIbSZN1FIjur9Xg2hlwCenjQkFYlGRqzxQ6SjiVJI4m+snYXw2RYwtu1owYuUML96/lGnf3W1nFbc32H9P6HIPcu3lAUXaO+SUPiywJt4VAY67RUQK/R6zse/GAeRc5ecaYLgAwLMyoXlRyj2ZOjJ4/E4UGvHGUlb/9PbAQdvnJhjmdfKcCRUKhaeiIJRQom1HDEnWi2HeIc2lApzDuPN+DlrbSx7TRgs7P/9hau6KDqaYTtF0jbAHDaXmisHcck9fGy6p3idigTz1yps3z5m4Cd54WYLD4K2szPGD7TZOxS3XPIT99URfQeEDhkQip67aeKM7",
+   "level": 5
+  },
+  {
+   "id": "b261211a1",
+   "date": "2026-12-11",
+   "slot": "am",
+   "n": 1,
+   "kind": "수열",
+   "title": "뒤집힌 제곱에 순번",
+   "text": "일정한 규칙으로 이어지는 수예요. 첫째 수를 1번째로 쳐요. 모든 수가 자기 순서(몇 번째인지)만으로 정해지고, 늘 같은 규칙이에요.\n2, 6, 12, 65, 57, 69, 101, 54, 27, 11, 132, 453, 974, ?",
+   "ask": "?(14번째 수)에 들어갈 수는 무엇일까요?",
+   "input": "number",
+   "hint": "처음 세 수에 속지 말고, 각 수에서 자기 순번만큼 덜어 낸 값을 들여다보세요.",
+   "h": "f4bb5e4c5e06ceb4397dc548456ca162554a6cc846827520afac3c0cef5d6b69",
+   "x": "49KqcGgwiWJ20Ks4mfJDeR8JXN9NXgypzvgXIBhCxtMxPmhgHse0Qc8Mioyx0tjOsz24hzCD6BcG7Yn5ikPcWs+/VWBzVUdTkfttHedEP22Ke2oHjSb8NLOgW81low7RbbvjsMvWvl0jKgWb/P58i4Fj/1XJZkJMIXVwIeOjHNYRtYY5uwAtNwBKe4r1X5MKP+6KjZFCXt5T5nlS95ZpKAvFOoET+lA9vSFwc2sCuEDQGe17jnNr45tm0DV32NzbSrYxYVMGcnuv5vVMKT9Png1+sXvpp/q4",
+   "level": 5
+  },
+  {
+   "id": "b261211a2",
+   "date": "2026-12-11",
+   "slot": "am",
+   "n": 2,
+   "kind": "논리",
+   "title": "섬을 잇는 다리",
+   "text": "8×8 바다에서 숫자 칸은 섬, ·은 바다예요. 아래 규칙대로 섬과 섬을 다리로 이었어요.",
+   "clues": [
+    "다리는 가로나 세로로 곧게 놓고, 두 섬을 잇는 사이에 다른 섬을 지나지 않아요.",
+    "다리끼리는 엇갈려 지나갈 수 없어요.",
+    "같은 두 섬 사이에는 다리를 0개, 1개, 2개 놓을 수 있어요.",
+    "섬의 숫자는 그 섬에 닿은 다리의 수예요(두 개짜리 다리는 2로 세요).",
+    "모든 섬은 다리를 따라 하나로 이어져 있어요."
+   ],
+   "grid": [
+    [
+     "2",
+     "·",
+     "·",
+     "·",
+     "·",
+     "2",
+     "·",
+     "2"
+    ],
+    [
+     "·",
+     "·",
+     "·",
+     "·",
+     "·",
+     "·",
+     "·",
+     "·"
+    ],
+    [
+     "5",
+     "·",
+     "·",
+     "4",
+     "·",
+     "·",
+     "2",
+     "·"
+    ],
+    [
+     "·",
+     "·",
+     "·",
+     "·",
+     "·",
+     "·",
+     "·",
+     "·"
+    ],
+    [
+     "·",
+     "·",
+     "·",
+     "·",
+     "2",
+     "·",
+     "3",
+     "·"
+    ],
+    [
+     "4",
+     "·",
+     "1",
+     "·",
+     "·",
+     "·",
+     "·",
+     "1"
+    ],
+    [
+     "·",
+     "1",
+     "·",
+     "4",
+     "·",
+     "·",
+     "2",
+     "·"
+    ],
+    [
+     "3",
+     "·",
+     "·",
+     "·",
+     "·",
+     "·",
+     "·",
+     "2"
+    ]
+   ],
+   "ask": "다리가 하나도 지나가지 않는 바다(·) 칸은 몇 개일까요?",
+   "input": "number",
+   "unit": "개",
+   "hint": "숫자가 큰 섬과 구석의 섬부터 정하고, 섬 몇 개가 따로 떨어진 무리가 되지 않는지도 꼭 살펴보세요.",
+   "h": "4201a5202edb4969b9275538417be7826f370733ad467674dbaad023df8fe74d",
+   "x": "afzJbyT637qLlgASyNKM3I8V85gBPJ4QES4fgFZXCis8jQQX5drXnyCmyQzZM62ATsiFJYKVI539Srfunssq/gASrvYNrZglVGKVbvQMUr9Wq1FQpy7iRybPdbdDyzKmLQS/xCjtKEj7ofj/bLXLUQbJmyB10Vt54cI2trvz8xEnzjBIFnWVFvxRf9wFte0UhMYj8LG/3+JPzyzbL2w3pF3/nUvmSoptxtKP/ovvu5dfxvevqlzcD4wzpYmlcQ/bUra18WLhpUmPQXJB85kUuW8uNttQmE7Y1RHQJu4pdHxHvYKpQCguLlLU2fMBgcVKjPLLWz+4MlsHZevZFY9lHbhIa1RSU6mrQNi7jiXJPeRAX/tnbBAmC5S4jLZLkFYracdm4riSr9zg05eQnEWvXEARSEblLs4Ns3zR9fUwnYORyrNCVA3Lk+4Y1H64fLaFNsSqwFx1WtltHJNm6lO+FpNlpslUFd/spy1u2PaQ7FpPEYs/HAshrqkDRo0TNfrIFA9UiRD/WcbjHqHajz4QrjF/0cTtL36WVTH67xnR+yvLEg9PHRjkw9YpHrzW13yVPgkxsCWimpju+Dilmx1K31IrhM58A4Q6zS6LzObZbEa8bg8p0nnCIE6y/msUpX/r7aU76upbr2NxaZ/I95AMimvEI9eiFlLJ3ELVV8KJELKNA4iN1ojcsmmDPq+548K7tBk+ayljxEA7Dm+sfzmZ9qcmON8qyetFKFR7hTUJoZ0Ynj6i0M2pM0Jjj7bSbeSMsO+DTG20pq2Vw+Ehne7k1Bdvr4Vo5X8jAG83oc+6KxJH4D/Oi9dRQH+pgcHZiDu2W/z5pS7YEe36aZFfSNS/ew==",
+   "level": 5
+  },
+  {
+   "id": "b261211a3",
+   "date": "2026-12-11",
+   "slot": "am",
+   "n": 3,
+   "kind": "행렬",
+   "title": "한 붓 숫자 뱀",
+   "text": "5×5 칸에 1부터 25까지 수를 한 칸에 하나씩 모두 넣었어요. 1과 2, 2와 3, …, 24와 25처럼 1 차이 나는 두 수는 언제나 가로나 세로로 맞닿은 칸에 있어요(대각선은 맞닿은 것이 아니에요).\n표에는 몇 수만 보이고, □와 ?는 가려진 칸이에요.",
+   "grid": [
+    [
+     "□",
+     "□",
+     "9",
+     "□",
+     "□"
+    ],
+    [
+     "□",
+     "□",
+     "□",
+     "□",
+     "□"
+    ],
+    [
+     "□",
+     "□",
+     "3",
+     "?",
+     "□"
+    ],
+    [
+     "□",
+     "□",
+     "□",
+     "□",
+     "□"
+    ],
+    [
+     "□",
+     "16",
+     "□",
+     "□",
+     "25"
+    ]
+   ],
+   "ask": "?에 들어갈 수는 무엇일까요?",
+   "input": "number",
+   "hint": "판을 바둑판처럼 두 색으로 칠하면 홀수와 짝수가 놓일 수 있는 칸이 갈려요. 그다음 25가 있는 구석에서 거꾸로 따라가 보세요.",
+   "h": "74b61d379c642ed709c257f9558c7a21852c02be214e50aea1759aac8fbd5617",
+   "x": "tCMUKsp2yBsfwp0apbx1WM4fYgzvH9OOB1iEM9begUQpWifRcig9fJEzQWVvrtIqgi7kAXsfSo7YtQX7GGFa6w0FEyGZIHKpZ/fDEIu0ChpSy8jjGwWSz08wSA2NYr8rxnSoyX7aFqvSKTt7F0S8T2RtWdP/rf7WPJWzJacm46xS0MOFjIm+q+geH5mfCioGMboLogWZzGQjAX2xFf5SGR+LowNT3+SYZTTRXOtyLxhGsx6vHfoaRVhqdHyPRxGOaBUGrypeT33/pCqd33NXO4TVhm3DKFqlwKZC2P6HN20iHKHjguQDztn/0hkesXE4k42cgADLATc9au1SonHj3FcAMGw2DNy4EEEh/NwTcNCOlhk+kmcsY57apDhdWiqvyaxh8F76yWg7oYY3NTatfuUshLwY5/ukAZIRXJWwy6Pf9TJf3QS9nWM6//ErTePsyy6X6OP6XOYof+8fO5x3nDC2/kJJaDd0jyUtLcn+jYBwmgIO0FjVOyLRoqJPhImgrmjnqu2EoLUGHMW3eG1ZzCZP5mQT2MBysm73wadYfd4QJoZCk2QolS6q5fOHsjQQslyoeDUS3+1vdfYl40DCO8TVhMtAx4LsCMB4vd2e4iSH56LkdTmDpi2MF4zm4KGivXZ7AEgddht/yaksHEfDQJY3sg/wyHpXoW5TqNjRZcpxhFhF1kCP01j7qRFqwjl9iWOlHQbMqlza4hUTbAqKXH0=",
+   "level": 5
+  },
+  {
+   "id": "b261211p1",
+   "date": "2026-12-11",
+   "slot": "pm",
+   "n": 1,
+   "kind": "참거짓",
+   "title": "자기를 말하는 일곱 문장",
+   "text": "아래 일곱 문장은 저마다 참이거나 거짓이에요. 문장이 '참인 문장', '거짓인 문장'을 말할 때는 그 문장 자신도 함께 따져요.",
+   "clues": [
+    "1. 2번과 4번 가운데 참인 문장은 딱 하나예요.",
+    "2. 5번 문장은 거짓이에요.",
+    "3. 참인 문장 가운데 번호가 가장 작은 것은 2번이에요.",
+    "4. 5번과 7번 가운데 참인 문장은 딱 하나예요.",
+    "5. 참인 문장의 번호를 모두 더하면 홀수예요.",
+    "6. 짝수 번호 문장 가운데 참인 것의 개수가 홀수 번호 문장 가운데 참인 것의 개수보다 많아요.",
+    "7. 거짓인 문장 가운데 번호가 가장 큰 것은 6번이에요."
+   ],
+   "ask": "참인 문장의 번호를 작은 것부터 차례로 이어 쓰면 어떤 수일까요?",
+   "input": "number",
+   "hint": "2번과 4번은 둘 다 5번에 대해 말해요. 5번이 참인 경우와 거짓인 경우로 나눠 보세요.",
+   "h": "7702a31408a1b1ad875ab4b5263698cbe397e3da7fcf593fe149fbbf880d1d32",
+   "x": "UBLYiwEv/l+3sWnW/Kf892TK1K5cYx4US7Bi7Jr00dbBx6hlckxda5NnKYJ62POlN0WIneytPAhxjfBGjn4qTlRSeov+empWLsacDT696nvqtnnXdfGt28RnYr90sh26exxWtdfEAmX6C8XzWuYVlVjzbrz4epI0qWwHXs0jZssx+TfWSb8Cqh86Xw9w4w6W8wpoOv6Sil1yNZtzgn80G5waY0zLPNfwJ65D1Rpy1a8jft+oCdOtsrYy+a4enL4BvjtdInRMGp2y8dxPdpUVp2DYOCGV2O5V2Iem4XvowEqGXOZcJ+mpf84x8dxKcESXaPHgqo//A+ztM4DRJ6uTgNFCS+/y7vwEYIjTyCJhi+Fm5mcunNa4KvYiHv7pJG5gFJ+6C35np0XIOStiYgQgUdW1L3elwsFNxYalBkPy5HiX+kAoGikFbRNmSH076HcM5fO2+c+NsdyBaZ1Bo7J8dZPgnmACr5tD2AJD6BbDXXU9NoDcqQQd5D5kzbL5L+tSmZYP5iowqOF3zxVxWYCKiFY0WEyi6ufG5/2dKY+snQDcre5WAscMTTTXQKSNnd4M7k+DZJQ3hzzf04VADHZSUL2CC5sBCc2czpR9kAYiWnGQAT+/Vg3r4g54fkyqADjbCoBRTefmh6POPkKwnbUh3rY8+2xVMSLueqvKFIjULjDBxzYiFKybTQ==",
+   "level": 5
+  },
+  {
+   "id": "b261211p2",
+   "date": "2026-12-11",
+   "slot": "pm",
+   "n": 2,
+   "kind": "암호",
+   "title": "줄 세워 뺀 수",
+   "text": "다섯 자리 수를 한 가지 규칙으로 다른 다섯 자리 수로 바꿨어요. 규칙은 모든 수에 똑같이 쓰였어요.\n52813 → 72963\n47196 → 82962\n38524 → 61974",
+   "ask": "같은 규칙으로 69173을 바꾸면 어떤 수일까요?",
+   "input": "number",
+   "hint": "바뀐 수의 각 자리 숫자를 더해 보면 공통점이 있어요. 그 공통점이 생기는 셈을 떠올려 보세요.",
+   "h": "7bc330785a541cc649d1ada298e5f2a317df4ffc38c055f6cc5ab2ed596bf19e",
+   "x": "2UrGr7+pqX+M8N6P+bg2yWEpDM1pSJySf84SZi7g05mFxHWL9UnMLCLLi8xl5ghRFg+R39UoNpLzHaX8j19cWWCA/sAXOlqhhhvePPVQ8LMGGnC0w9CMt/6lHSbFZRVl+Xl38PV734PDnPJWI1Xc0YUX2oEDB9UYalQ0rJFSFUZWfHPkJT9KhYRh+UG4AN0OJw2g8KAWqH9oGijvLEeooXgcDMNfhjrfb50cyJz/sNS8ayqeJg==",
+   "level": 5
+  },
+  {
+   "id": "b261211p3",
+   "date": "2026-12-11",
+   "slot": "pm",
+   "n": 3,
+   "kind": "논리",
+   "title": "숫자만큼 넓은 조각",
+   "text": "8×8 판을 칸의 경계선을 따라 잘라 직사각형 조각(정사각형도 포함)으로 빈틈없이 나눴어요. 조각마다 숫자 칸이 딱 하나씩 들어 있고, 그 숫자는 그 조각의 칸 수예요. ·은 숫자가 없는 칸이에요.",
+   "grid": [
+    [
+     "·",
+     "·",
+     "·",
+     "6",
+     "·",
+     "·",
+     "·",
+     "·"
+    ],
+    [
+     "·",
+     "·",
+     "4",
+     "·",
+     "·",
+     "·",
+     "·",
+     "7"
+    ],
+    [
+     "·",
+     "·",
+     "·",
+     "·",
+     "·",
+     "8",
+     "·",
+     "·"
+    ],
+    [
+     "6",
+     "·",
+     "·",
+     "6",
+     "·",
+     "·",
+     "·",
+     "·"
+    ],
+    [
+     "·",
+     "3",
+     "·",
+     "·",
+     "·",
+     "·",
+     "4",
+     "·"
+    ],
+    [
+     "·",
+     "·",
+     "·",
+     "4",
+     "·",
+     "·",
+     "·",
+     "·"
+    ],
+    [
+     "2",
+     "·",
+     "·",
+     "2",
+     "2",
+     "·",
+     "2",
+     "·"
+    ],
+    [
+     "·",
+     "·",
+     "·",
+     "·",
+     "6",
+     "·",
+     "2",
+     "·"
+    ]
+   ],
+   "ask": "정사각형 조각 수, 가로가 세로보다 긴 조각 수, 세로가 가로보다 긴 조각 수를 차례로 이어 쓰면 어떤 세 자리 수일까요?",
+   "input": "number",
+   "hint": "맨 아랫줄과 맨 오른쪽 세로줄처럼 끝에 붙은 칸들이 어느 숫자의 조각에 들어갈 수 있는지부터 따져 보세요.",
+   "h": "72e36544c925c705ee4afd594067b0b222db20c4d26eabd651fc275255cbf545",
+   "x": "y5AT0XwdcpCddfQQsCD/rT+mfG1T/xFRjLOBDuxlMHmASnR7FQUGBO8KYBig713qiZI0OEDKnv5GZV6/FvHfAEJOjvqNxQGpjyXRNdNhNuZdm6iaDQHtnTdn6aJYBySPButxNWcsNrzNXnPl/8VdwVb7KUwFqS/avYRoKxSD3NRJjV2+7pFTOlIV9+ZyO2TaFMm3a+tgdwYt/s6gN6t6JKp5qL7nCVvmg5r13KnARxLuKgAgN8oQzfuHi1e2vEeb/cKt1aBBRHHQBZ4sA2Tg28ICqgbiutNZf+cCO6Sceayjpc1KzO/x4yIqKxHr+WuRyJnfwbFw7gUn/ElmIY3YyR3ASsXvuiXmBwEQJV6scCdkoPtIDC68afxv+SSA3oAbIJRzTxBnyvc4Ms1q6DeECT2Bz2OIbKAmtXCVEdoqUscWaUp6b5TgkxjrywsvF6Sgsca9ds6/clsbuY2/J4D7uMcw4SfLxOQqHKZHZT+EMI3/LSWO1MEDX2Tdbz7/hSn2FQAKukaxsYAqjpad6g5ipxR9aXJC/XiuYNYC4IIhlS/jqmVisTO03mDoF4z6PKeUzbP2pGY4mTCp2Px4ZVTJFMSAyp2HTFkv2jiEU20X1/J2TAZxLNv2TXEEH3kuxyOij5284Osjmltx+EOaOvZyRtFVHFlJvGP6feasZjgVpC2dRh3zGyL8FoGzy9vUAT13lUdaa9Z+w0ey",
    "level": 5
   }
  ]
