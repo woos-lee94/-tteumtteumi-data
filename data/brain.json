@@ -1,190 +1,7 @@
 {
- "updatedAt": "2026-12-10T02:12:00+09:00",
+ "updatedAt": "2026-12-11T02:06:00+09:00",
  "note": "최상 난이도 두뇌 게임. 정답은 글자로 넣지 않고 확인값(h)만 두고, 풀이(x)는 맞힌 사람만 열려요.",
  "items": [
-  {
-   "id": "b261110a1",
-   "date": "2026-11-10",
-   "slot": "am",
-   "n": 1,
-   "kind": "암호",
-   "title": "소리를 되감은 글자",
-   "text": "받침이 있는 한글 글자로만 된 낱말을 한 가지 규칙으로 바꿨어요. 규칙은 모든 낱말에 똑같이 쓰였고, 바뀐 결과는 뜻이 없어도 돼요. 글자 하나는 첫소리·가운데소리·받침으로 나눠서 생각해요(예: 문=ㅁ+ㅜ+ㄴ).\n북극곰 → 묵극곱\n문학 → 겋놈\n김밥 → 법믹\n점심 → 밋맞",
-   "ask": "같은 규칙으로 선물함을 바꾸면 무엇일까요?",
-   "input": "text",
-   "hint": "낱말을 자음과 모음 낱자로 모두 풀어 한 줄로 늘어놓은 뒤, 결과도 똑같이 풀어 놓고 비교해 보세요. 자음과 모음이 바뀌는 방식이 서로 달라요.",
-   "h": "ed4c99ba4e2868f40901d0efc79d1cbea89852c41e9ddc1aeca43e348a48b89d",
-   "x": "fjJc7unwWGCg6Mxc8Tuf2Y8VsahRoM2i1jAjLcyDseeaEVGmPGJnT1M2c+N3WPhBFvo7EgijFiGYfJQ/ACXMVlH+zdbcTKdXNNLPxCEpT9hmzt0Mp66nfwIkyzucFP+1KX7c0X/6G70Q7wnIx30hW/ZxBkS8F32x48iSPhEfJz4BDCT5VW+xR5T+6MAMn1pNvT6+MphOliInwFJq7c1+Dt+gjbTkkT+kqcneAyOdf9UQtDwguOyOCOmOjs42yFZykaFshkqtDSk3tJeDNCGotfw2/cu73bXzBAeg26glxQJdskJpKzrax45OvEk+PbIZK0eC0YkXaAfZY+qg7ctnf5kqvkJQUBGz92/LDC0frg64O7Q1CN7gzQSm1QmnP7zLDQZfBDWDMEg6ifnwFS/vVIsqo90SL/9A0RWEY9zs5t/72QIFXL8v0zPp4EXLzJyuNGSkuoinnsDpIgZqllYP/KH1JYIkEpp1U3TuIWlVMnOysBGZwEGrOlm30ThaUNiiFEqHQU4lRS2rqGcf2wNdLODt5oDtMH+E7moVa5qF9lfsPqI0ZRyNQyzLf4uIhWGYTj0lMT3BU6q74tFS0f5c84z1WuvJEbSV4s9A84lWVnDZdsQ457rLnk9lxKStGQ==",
-   "level": 5
-  },
-  {
-   "id": "b261110a2",
-   "date": "2026-11-10",
-   "slot": "am",
-   "n": 2,
-   "kind": "논리",
-   "title": "여덟 명의 토너먼트",
-   "text": "A~H 여덟 명이 탁구 토너먼트를 했어요. 첫 판은 네 쌍이 겨루고, 이긴 넷이 두 쌍으로 준결승을, 이긴 둘이 결승을 해요. 비긴 판은 없고, 지면 바로 떨어져요. 누가 누구와 짝지어졌는지는 알려 주지 않아요.\n'X가 Y를 이겼다'는 둘이 맞붙어 X가 이겼다는 뜻이고, '맞붙었다'는 어느 판에서든 서로 겨뤘다는 뜻이에요.",
-   "clues": [
-    "B·D·E·F는 한 판도 이기지 못했어요.",
-    "A는 G보다 많이 이겼고, G와 H가 이긴 판 수는 같아요.",
-    "D를 이긴 사람은 A에게 졌어요.",
-    "C와 H는 맞붙은 적이 없어요.",
-    "결승에서 진 사람은 첫 판에서 F를 이겼어요.",
-    "B를 이긴 사람은 우승한 사람에게 졌어요."
-   ],
-   "ask": "A~H가 이긴 판 수를 A부터 차례로 이어 쓰면 어떤 수일까요?",
-   "input": "number",
-   "hint": "먼저 결승에 오른 두 사람을 좁히고, 마지막 두 단서는 우승자가 누구냐에 따라 나눠 따져 보세요.",
-   "h": "a23bfa5aa3e0cb3661c497189e00a349bcee536557e7411f1524fb1a621227fc",
-   "x": "CJSz5X40PTJeBSIXIsHFPTQm2w3/QebohZHJE5Akuteksk7Fz6mbS3AxPVcpYb6lDSddrBw6V7+KCWkbyfhknGeqTEdmIAFdrCaEjUcapKCtw1Vid/X4+Y+mz5h9SHnu+WFzQrYOal7qaZxKbR5Tyt5bO4ELdL0k64bpdnUyUPslBaU+f4d2WB/4NUCm4QVQZc60dSmHdDGxXz83zF3grTRA3YhYiH7OwMneawjLXLkoEXxPv58m1wdjpOIWH+Kfnut4jzyOCMwUSVfYUeidxaN9zDo87aAeDxT0pfR5tRHreTInSMI+d1XHcigu1qnJO4b5rhagy0zPppedYZQvTTAuG9KaPZkUPwpccy0a5DREOqRlw94OSG7oG/KzGY47c83l7OiSViv0Hg1fOkdwl/yYUamNt9mmPdYw7d1mXWpM+W+hv0mkbS2TCUoHkbPnFeJEOW4vicL8setSO5xahpro+cMIqvYppqGfmz14M3TGSp0GrAzDPn/HdlrVtEmHMrHNeQWUDP4Xuy9YvrFgY/VQsPsNYcO8KoMpwxN83osmI5wDpnTpz8Pm5wudpLj9PAGGUWZDW1NxPUHeRuSrOOPyk1upl+Z6gzkADtIoF+siIxUSVLAiMRnsWhk9/9wnqugFxQIKomf00KxjSaN/vgBSKPwmEOnIgU6zJKVwRFtwQTU92kj3yfdJU67XNgF08BAT492/Hjre3S0jmtq07FjVNhzL2St0FyiQqEZAXB5XsYCVpsBxxi6pzX3KkNUc4z27YJhIduOQG/NoGi7yC1/2Au6n",
-   "level": 5
-  },
-  {
-   "id": "b261110a3",
-   "date": "2026-11-10",
-   "slot": "am",
-   "n": 3,
-   "kind": "행렬",
-   "title": "십자로 퍼지는 단추",
-   "text": "4×4 판의 칸마다 숫자 단추가 있고, 처음에는 모두 0이었어요. 어느 단추를 한 번 누르면 그 단추와 같은 가로줄, 같은 세로줄에 있는 단추 일곱 개(자기 포함)의 숫자가 모두 1씩 커져요. 단추를 여러 번 누를 수 있고 누른 차례는 상관없어요. 몇 번 누르고 나니 판이 아래처럼 됐어요.",
-   "grid": [
-    [
-     "4",
-     "6",
-     "4",
-     "8"
-    ],
-    [
-     "7",
-     "6",
-     "6",
-     "6"
-    ],
-    [
-     "5",
-     "6",
-     "5",
-     "6"
-    ],
-    [
-     "6",
-     "4",
-     "4",
-     "8"
-    ]
-   ],
-   "ask": "한 번도 누르지 않은 단추는 모두 몇 개일까요?",
-   "input": "number",
-   "unit": "개",
-   "hint": "먼저 판의 수를 모두 더해 보세요. 단추 한 번이 전체 합을 얼마나 늘리는지 생각하면 누른 횟수의 합이 나와요.",
-   "h": "5d34c3d24f9f6759e36eed7b200cbbcb0ebd621daec85d8e98f68ad4d8aee222",
-   "x": "6W1HKtF3zQ0W1QJTFUjiXql25vmjetskZWcdOsrOXcCqqJrRSU1gNmMNItaLZRlD78MfxVox5krI/Fz149My5GBNrReeNUXFIxcGr0npGZBFrZKaOLQguD9gjkR35W/1Md8i/VhybjfdqA/1eAsTX2+n9tx8E5hPe4oyKwYeKEYIvZYqkFI9oRbXIPpfcCubYlUsmAL0cm+silEjV1UAtFB7l7FaUY2oGafuUDhbePEWVSKva63do2kun0HqAjlsewdUp5dm4ytNyPPhRUHWN/fUh4SiPQnGvnSGGVNG4keO6OhmDq/x/U1js8YsypSdIoi9VwfM4CK5Et1taOcn56CANebdnm6oEeXMiRVSsbmWAoV+7g4Wuw45TaRVHbBhWVHktNqSxD4ffzB35BiiCjOKjkXFaTag3mdwdnPAKxZS1Rs0BQSfBafcPgvSeafJu/SAFi0keKvoxN0UJfLIeHNWnpsi8Of7j9LRr8VXncO3KEVW5DmJXd5vF1p7ve7dhOZwMQnZ4+Uw7tftTvriB4i8XLEW8NE6VXunL8hDDMjc46affPrYzjtKXKjU8AFh4W0mAw3Hn7EI/gUZyvpcul/rYMSm0snCDKAxba8QEGGgiu0TJzco6G8FMTqgeLtyMIKZ173GwnA++Uw/yg7LqONHDBiqRcMCssQ8USA=",
-   "level": 5
-  },
-  {
-   "id": "b261110p1",
-   "date": "2026-11-10",
-   "slot": "pm",
-   "n": 1,
-   "kind": "참거짓",
-   "title": "사과 열 개",
-   "text": "1~5번 다섯 사람이 사과 10개를 남김없이 나눠 가졌어요(한 개도 없는 사람이 있을 수 있어요). 저마다 참말쟁이(두 마디 모두 참)이거나 거짓말쟁이(두 마디 모두 거짓)예요. 0개는 짝수예요.",
-   "clues": [
-    "1번: 나와 5번의 사과를 합하면 5개예요. 나와 4번의 사과를 합하면 4개예요.",
-    "2번: 나와 4번의 사과를 합하면 3개예요. 나와 3번의 사과를 합하면 7개예요.",
-    "3번: 사과가 홀수 개인 사람은 3명이에요. 나와 4번의 사과를 합하면 6개예요.",
-    "4번: 사과가 가장 많은 사람은(여럿이면 모두) 거짓말쟁이예요. 나와 1번의 사과를 합하면 4개예요.",
-    "5번: 나와 1번의 사과를 합하면 5개예요. 나와 2번의 사과를 합하면 2개예요."
-   ],
-   "ask": "1~5번이 가진 사과 수를 1번부터 차례로 이어 쓰면 어떤 수일까요?",
-   "input": "number",
-   "hint": "같은 말을 한 두 사람은 같은 쪽이에요. 그 둘이 참일 때와 거짓일 때를 나누고, 합이 10이라는 것을 끝까지 써먹어 보세요.",
-   "h": "30ea6c7080bd938a8f6f076e7de6d6558f76f4707fe6cbfce443d894d251b9f4",
-   "x": "UXaaOclwEbyqMc6zrwZw9QtcmZvCQKSUlHShgkQfJIrhSITu+5OYNPQ7aHJ6KvUX87/S4MupImtoYEqyEg47q14wr39kBusX32xS31kHKQqcG4lJmYArGOeqUsZtzxASn1QASkhjiVcjOqyS16IKAXFamzkqYYrMQH48275Gfhv+TV/7xJgV5fzvJmwafbIwm2QvYGxmG/VKFVBgIAiYGZQ7mKov1dv3U1zlLT9REbBG1oYZ+0OUyKjfu+X7MVGd+bqD6hkyW8Tp3pI3gfIajTC9LGxcisSIwO2Q8loCdnlfG5zlNMzgZFhWyHpBwgW1/+//bjITpj6hQf4HIEWtB9pS7rFzBrQJ3rFV0RafSWWYxofGINNJgJjQV7RE0nfanLkhtuRYHA7SbgeO+mQGldAWCwYfpgIUrahzd4NvcYO3EIMpUC7NBfCCbcBR9/aZ58NQjm9I8CQE0DlPlL3I8/xgxnzxqXYTHdpyPTDxwWDoHewzL9yfx/arzUtB8kuSxKb01sy1UqfnMKKOBjm/ZRx/8ojXsJMXQWv+p6A5OAtPsI6ZRSbgDXQFvdM/5QdCpKDICyVZZQtjhaOyxvD8NrPhqmp/gMWR79ONEb5e5KAAQFRCgmRVHPd7hoI69cpoVmiD/xXgwZBBHkR7Ga0pPwafB3Hc0fJfGmaB1M9HAIf+HSRB+Z9w1ckNGwog",
-   "level": 5
-  },
-  {
-   "id": "b261110p2",
-   "date": "2026-11-10",
-   "slot": "pm",
-   "n": 2,
-   "kind": "수리",
-   "title": "세 가지 쿠키 상자",
-   "text": "쿠키 가게는 쿠키를 8개들이, 11개들이, 13개들이 상자로만 팔아요. 상자는 뜯지 않고, 세 가지 상자를 몇 개씩이든(안 사는 상자가 있어도 돼요) 사서 쿠키 수를 딱 맞춰요. 예를 들어 19개는 8개들이 1상자와 11개들이 1상자로 맞출 수 있지만, 10개는 맞출 수 없어요.",
-   "ask": "1개 이상의 쿠키 수 가운데 이렇게 맞출 수 없는 수는 모두 몇 가지일까요?",
-   "input": "number",
-   "unit": "가지",
-   "hint": "모든 수를 8로 나눈 나머지에 따라 여덟 무리로 나눠 보세요. 무리마다 처음으로 맞출 수 있는 수가 정해지면 그 뒤로는 8씩 더해 가면 돼요.",
-   "h": "eadd5c3c97acf3bb70ac633e885163b697d52a582c984dbe6d92f786c4744eb6",
-   "x": "cibkOXqlylYMDtI4ua6BYWVnK/fBKw6DKOQaB+EN5w34pEfgxRhR37F/1t5lMp/xw8Qu3/rYOWE1AHWln4J6xkSOkG0alX++4iMNB+oTN+a+6Q00YwUp9VULqJE58KCQwHZM+rU/FtP4AM1T98a8A8JFChYYuBJJRHHDLV6tsVZSGUTsYr7L30XMa6LB5I+ZQXHEvwIeytm6WihLyGEJreoc8lHw45NBYWAjewjMmYyWucb3yKF1gSB+YIvwiLVHNsmOXiU6Ny4KJshTM/X+wD43/EW+MDKoOBXTQ7plINIbC9WnO9XhEJGR1OAJYLPcYsjAoxSdRPA0SYxVoYdZ2MWSsFSBOZ4hxuFh61FeJw1e77+Xxw0mqCYFzz21p4QhXEaj9ASQUZpFU5R8EUXNVSVM4JA0GrEavUNeJ9eed3FauC13dLcAfPuJYnSsHjpEF1LGNdkYwNhQSDD7AcPfT30D5nEQV2QVIOfT1SKVMFaQRcq6IqbMr/YF8oJqr9ixiBoPP2T3jOigiDEHSHXNXfwdwmQ7CZEGcXWnThh+U6UOvHBkV9ESzY4095PBv7joszoK4vu39Xsx/lHt1dSZhGjuls9G53fGXQcb8ekwmj22ee4zTrL58y9BC8GQxdab2dcZwRSZpq+rLD2krXyL8DT0KQ==",
-   "level": 5
-  },
-  {
-   "id": "b261110p3",
-   "date": "2026-11-10",
-   "slot": "pm",
-   "n": 3,
-   "kind": "논리",
-   "title": "지뢰 아홉 개",
-   "text": "6×6 판에 지뢰 9개가 숨어 있어요. 칸 번호는 맨 윗줄 왼쪽부터 1·2·…·6, 둘째 줄 7~12, …, 맨 아랫줄 31~36이에요.\n숫자 칸에는 지뢰가 없고, 그 숫자는 그 칸을 둘러싼 칸(가로·세로·대각선으로 맞닿은 최대 8칸) 가운데 지뢰가 있는 칸의 수예요. □ 칸은 지뢰가 있을 수도, 없을 수도 있어요.",
-   "grid": [
-    [
-     "1",
-     "□",
-     "□",
-     "3",
-     "□",
-     "□"
-    ],
-    [
-     "2",
-     "5",
-     "□",
-     "□",
-     "1",
-     "1"
-    ],
-    [
-     "□",
-     "□",
-     "□",
-     "□",
-     "□",
-     "□"
-    ],
-    [
-     "2",
-     "□",
-     "1",
-     "□",
-     "□",
-     "□"
-    ],
-    [
-     "□",
-     "1",
-     "□",
-     "□",
-     "□",
-     "□"
-    ],
-    [
-     "□",
-     "□",
-     "□",
-     "□",
-     "0",
-     "□"
-    ]
-   ],
-   "ask": "지뢰가 있는 칸 9곳의 번호를 모두 더하면 얼마일까요?",
-   "input": "number",
-   "hint": "한 숫자 칸이 둘러싼 칸들이 다른 숫자 칸이 둘러싼 칸들 안에 쏙 들어가는 곳을 찾고, 마지막에는 지뢰가 모두 9개라는 사실을 써 보세요.",
-   "h": "b9ba8d912a66ca555c3422d58a6f66e9bccc24626d5849716c81b11f7e810f98",
-   "x": "NyMCbjwEPel3swt2yL7yayXxGgROqm+dOu/PWLJ5T5rLvvUebQIyzChPknQoWI2D7ljIQlFW/1evuW/uk8uStKlb/pDSG2Drxzuv/cJq0oirug7TN3B4f9h141KM499uJXEExGHrfqZmYdDgaDnqMjWRM/5f+qu5ou0IaI+8Qx+iy6l9E3oqzSdb6jhJsNY3HDE57Drt5XI1bpmSytOkp2rTrBWwVNsCdcgr3/TkW1I9VztKFlUPd2zLiOteKLjL6SF64X7GugYNBvkvVCj5XFZDQzf/DRjgOfNP+62/t7k7p2znLo01eH3AK6xLHgEmIoWrpB64pDUZPv4+Zwrcj4ea0t0JNotplBHoPOSTDxtSphtD0UbwYaywbawhRIxEHPIZn1sfO/VeQPwSxOv6r+5eqgDqdM7yffEqawN87l8/B38u1nF/ulXrGndD/xraor0wR85DFCg1chHbUXFnMaMowiO4LO/fMdgD66A8HNo1QQ+Jp1oNZXXp1Nlsg5gZc//3xk8wzh/0aWgyaB6pdL9LEUQbd0Z0t11ODLbLbV+KuE55WhdLGG860QGkLWvAk0jW8/zVSuC+qMqx57EHF3jd65lyRFqwEkJSrydkK52FzFolLY/rMPojihEztf06+0p3eqrMlB8ICOhLNOoX8CYpT0SrOTk6OfHma6OmoBaoAldNXpZdyCn62GEWDT0pFr73hF3CL9ASsbe69vaWLoGS7pjPVJTb0jNm8QigNF3M80AwZcYIn/iMqo4BHIrFBiJdQmBkLvdXpcZLr/U=",
-   "level": 5
-  },
   {
    "id": "b261111a1",
    "date": "2026-11-11",
@@ -5448,6 +5265,206 @@
    "hint": "맨 아랫줄과 맨 오른쪽 세로줄처럼 끝에 붙은 칸들이 어느 숫자의 조각에 들어갈 수 있는지부터 따져 보세요.",
    "h": "72e36544c925c705ee4afd594067b0b222db20c4d26eabd651fc275255cbf545",
    "x": "y5AT0XwdcpCddfQQsCD/rT+mfG1T/xFRjLOBDuxlMHmASnR7FQUGBO8KYBig713qiZI0OEDKnv5GZV6/FvHfAEJOjvqNxQGpjyXRNdNhNuZdm6iaDQHtnTdn6aJYBySPButxNWcsNrzNXnPl/8VdwVb7KUwFqS/avYRoKxSD3NRJjV2+7pFTOlIV9+ZyO2TaFMm3a+tgdwYt/s6gN6t6JKp5qL7nCVvmg5r13KnARxLuKgAgN8oQzfuHi1e2vEeb/cKt1aBBRHHQBZ4sA2Tg28ICqgbiutNZf+cCO6Sceayjpc1KzO/x4yIqKxHr+WuRyJnfwbFw7gUn/ElmIY3YyR3ASsXvuiXmBwEQJV6scCdkoPtIDC68afxv+SSA3oAbIJRzTxBnyvc4Ms1q6DeECT2Bz2OIbKAmtXCVEdoqUscWaUp6b5TgkxjrywsvF6Sgsca9ds6/clsbuY2/J4D7uMcw4SfLxOQqHKZHZT+EMI3/LSWO1MEDX2Tdbz7/hSn2FQAKukaxsYAqjpad6g5ipxR9aXJC/XiuYNYC4IIhlS/jqmVisTO03mDoF4z6PKeUzbP2pGY4mTCp2Px4ZVTJFMSAyp2HTFkv2jiEU20X1/J2TAZxLNv2TXEEH3kuxyOij5284Osjmltx+EOaOvZyRtFVHFlJvGP6feasZjgVpC2dRh3zGyL8FoGzy9vUAT13lUdaa9Z+w0ey",
+   "level": 5
+  },
+  {
+   "id": "b261212a1",
+   "date": "2026-12-12",
+   "slot": "am",
+   "n": 1,
+   "kind": "기호",
+   "title": "이기면 자리 바꾸기",
+   "text": "칸마다 ●▲■★ 가운데 기호 일곱 개가 한 줄로 있어요. 가로줄마다 둘째 칸은 첫째 칸을, 셋째 칸은 둘째 칸을 똑같은 방법으로 바꿔 만들어요.\n방법: 1·2번째, 2·3번째, …, 6·7번째 자리 차례로 이웃한 두 기호를 비교해, 왼쪽 기호가 오른쪽 기호를 이기면 둘의 자리를 바꿔요. 바꾼 결과에서 다음 비교를 이어 가요. 같은 기호끼리는 그대로 둬요.\n서로 다른 두 기호는 늘 한쪽이 이겨요. 누가 누구를 이기는지는 찾아야 하고, 가위바위보처럼 돌고 돌 수도 있어요.",
+   "grid": [
+    [
+     "●■●▲●★●",
+     "●●▲●★●■",
+     "●▲●●●★■"
+    ],
+    [
+     "●▲■★■■●",
+     "▲●★■■●■",
+     "▲●★■●■■"
+    ],
+    [
+     "▲●▲★▲■★",
+     "▲▲●★▲★■",
+     "?"
+    ]
+   ],
+   "ask": "?에 들어갈 것은 무엇일까요?",
+   "input": "choice",
+   "choices": [
+    "▲▲●▲★★■",
+    "▲●★▲★▲■",
+    "▲▲●★★▲■",
+    "▲▲●★★■▲",
+    "▲▲★▲★●■"
+   ],
+   "hint": "이긴 기호는 한 번 훑는 동안 계속 오른쪽으로 밀려갈 수 있어요. 위 두 줄로 정해지지 않는 관계는 셋째 줄 첫째 칸에서 둘째 칸으로 바뀐 모습에서 찾으세요.",
+   "h": "e7ec6adb7950fa143d0a138a5ea4a7693f4a42856e701ebbdb1436b0c717059d",
+   "x": "mrIiLLKEW1pp5zBW63eSAo5D02+qqhiRlD9Z0vQYLeotBaFYqlvC2Jm5X/OA4djKNQBJebfL8YZcchtUzItZX34Duxie1ybNK678vDAIKS7Tc4VQBQXlQ9PpJspcYRYHRqW2yU7ZPMeNJKS9HLBmLdhPMECHbU1tRcBXW1BEmMA7KV7BUV5FfpPeCjX48kG4x9VGYQPAGVJIYa97dKwfSh2y76P8TlIVJGt5yiZqRDXcdI3N144xDmHCBGw5zcfLOGYi2E/OUjQT4qRf7ctZqDeOwPp6f4PYNLZni1znnAL9frj8KCGfDOCWOP2AVfHMUTXK98yrA7ug2NTqtOaURRuOwb468YiurDI5Vi/0WPfVx4fWssDGjhmBp0fyuM+EemOxTLVRxEhVjX84OOnRoAUyEvrk9fVdfu3hMDvw5BCyljx5L9q4WA5Ouzn6wsNIYpQlijq1+Qupp3PeshRYyE4YNxR/lIeU5iWSvnx0nDd/9o9L7XMJOtynUFjSLgmoPG+T4MRS+wAlzmp7mc8yG9x2qiUNOyo25YA3yzzC",
+   "level": 5
+  },
+  {
+   "id": "b261212a2",
+   "date": "2026-12-12",
+   "slot": "am",
+   "n": 2,
+   "kind": "논리",
+   "title": "합으로 채운 칸",
+   "text": "·은 빈칸이에요. 빈칸마다 1~9 가운데 수를 하나씩 넣어요.\n'→수'는 그 칸 바로 오른쪽부터 이어진 빈칸들(막힌 칸이나 판 끝이 나오기 전까지)의 합이고, '↓수'는 바로 아래로 이어진 빈칸들의 합이에요. ■과 화살표가 있는 칸은 막힌 칸이에요.\n한 합에 묶인 빈칸들끼리는 같은 수를 쓰지 않아요.",
+   "grid": [
+    [
+     "■",
+     "↓10",
+     "↓19",
+     "■",
+     "↓27",
+     "↓13"
+    ],
+    [
+     "→11",
+     "·",
+     "·",
+     "↓10→10",
+     "·",
+     "·"
+    ],
+    [
+     "→16",
+     "·",
+     "·",
+     "·",
+     "·",
+     "·"
+    ],
+    [
+     "■",
+     "↓16→20",
+     "·",
+     "·",
+     "·",
+     "↓4"
+    ],
+    [
+     "→24",
+     "·",
+     "·",
+     "·",
+     "·",
+     "·"
+    ],
+    [
+     "→13",
+     "·",
+     "·",
+     "→5",
+     "·",
+     "·"
+    ]
+   ],
+   "ask": "둘째 줄의 맨 왼쪽·맨 오른쪽 빈칸, 맨 아랫줄의 맨 왼쪽·맨 오른쪽 빈칸의 수를 이 차례로 이어 쓰면 어떤 수일까요?",
+   "input": "number",
+   "hint": "두 수의 합이 한 가지 짝으로만 정해지는 두 칸짜리 합부터 찾고, 가로 합과 세로 합이 겹치는 칸에서 좁혀 가세요.",
+   "h": "8c506032eae529fe4c6bae7fcfad6aa01051628c5e8ba0a8bb810bc1b8e6b2dd",
+   "x": "qhmceZja9VkYmdS5c6fN9oWY+gjDKh2TFpHnVRg4gT71bEuZmGVOupfTkCLAuSJQHQ0sgaTodXzW0+akNi5ilaf0iRHFaWTb5A0iZcb4mfD0rENalm79Fy1y2K7683HUrS6A93INEv+YVJhsuhq8t32ojEM5rVBvOU9Q1Dn4aQkl5fX5wYAOE8FbTta6A/15aW2zt1ugkClDMR4VSB1kI68S9l0fbhoR2nkWirYW32WTRvbhV/4ofZ1VA17ZIX5jzDZdnYU7jkehWbRp8kc2B8y+4Ovmur4p5HC4GcumP+uV16GS4fQk/DthT2O4AMNWTuNXJdIueoRF/4W5ndk2Fy3izZgac0vPlXSuNT5HzR3m/PMGGXJJXpJwMFVNDFMHxxt9d2RXoCcg7fF+17/DvleFz0t3Dmp0fUj4J4KLrEeTPHmu8G+mcqgiD54WqFSrI6va8bUjk56k/9ijwUau",
+   "level": 5
+  },
+  {
+   "id": "b261212a3",
+   "date": "2026-12-12",
+   "slot": "am",
+   "n": 3,
+   "kind": "수리",
+   "title": "되짚어 더한 회문",
+   "text": "끝자리가 0이 아닌 세 자리 수 하나에, 그 수를 거꾸로 읽은 수를 더해요(예: 274 + 472 = 746).\n회문은 앞에서 읽으나 뒤에서 읽으나 같은 수예요(예: 545, 1221).",
+   "ask": "끝자리가 0이 아닌 세 자리 수 가운데, 이렇게 더한 값이 회문이 되는 수는 모두 몇 개일까요?",
+   "input": "number",
+   "unit": "개",
+   "hint": "세 자리 수의 숫자를 a, b, c로 놓고 합을 자리마다 적어 보세요. 받아올림이 어디서 생기는지에 따라 경우를 나누면 돼요.",
+   "h": "46910947a92f9fc4b9c9e0b1f31acb07af3d2ba7ffcf34563808147b844019bd",
+   "x": "nnaoZVLjKqgo4Ked7t8U0lJh70vAhRTmMiONoV4ABErk1zrMSrl8ZZg2+mB2S/mV4TAts66E5DeB9qaIiKMM3wrC2YUGkucDuC+X4p8mMeiBL7m6DKP6PvD0nBSCCJy8cYHjhkxUAU8WdejVX4MYfmNOtCvl13SEhCSAjR6GVUO47rPhnVMj7DyC1K4xpAaidU0kS9y9f98HiaXbQ4xSTpNiUrnKRTpNBE+9l0ZsJifciWvp8tWdBCof0YF9P05B/V9D5G/kjdgajdRGFL3eiSjA1z0w5OWbhzQs6MytXAiDuj9Qww16d67oRFysFfoZlmb5It93SR0xl/pztJFe8V+oAsmj5g+mUvKatj7Ezy0atnh+DgC25pU2bPEFgTZCECrUWKIFEpezAaGXObt4gpY+5lV4jomx40fZPsDTHd6/P1gvx2IVYURMxZzs/qMNYAYrdkXWrG0aeS+jSOwEamuCAawJh0xQcD3+mbmdnuxrLtH+aQLSDv2ZGlPZised/6sfoA1zFVKbOGKmkbKeZi9FYFhfY52SG8GUfzk8LTQbNLtMUXWhwwEnJUFmCsshIMfh32JWhlOsPITBgcImTGqbAlkP3l42IoGn1obWKhNcNOeiSoa97d0xrP5px5lejGcIuMxG2svvPD+2iAbjeces5F/JTFwM0Z8=",
+   "level": 5
+  },
+  {
+   "id": "b261212p1",
+   "date": "2026-12-12",
+   "slot": "pm",
+   "n": 1,
+   "kind": "수리",
+   "title": "개구리의 징검다리",
+   "text": "둥근 연못 가장자리에 연잎 20장이 시계 방향으로 0번부터 19번까지 번호 차례로 놓여 있어요(19번 다음은 다시 0번).\n개구리가 0번 연잎에서 출발해 첫 번째에는 1장, 두 번째에는 2장, 세 번째에는 3장, …, k번째에는 k장만큼 시계 방향으로 건너가 내려앉아요(예: 1번, 3번, 6번, … 연잎에 차례로 내려앉아요).",
+   "ask": "개구리가 끝없이 뛰어도 한 번도 내려앉지 않는 연잎은 몇 장일까요? (출발한 0번 연잎은 내려앉은 것으로 쳐요)",
+   "input": "number",
+   "unit": "장",
+   "hint": "k번 뛴 뒤의 자리는 1부터 k까지의 합을 20으로 나눈 나머지예요. 이 나머지가 몇 번 뛸 때마다 처음부터 똑같이 되풀이되는지 먼저 찾아보세요.",
+   "h": "4038b9f43c455fe25d9d0287462a8a473814a87fa433c44a93e3a66b71b0dbd5",
+   "x": "jJkDyljzyAhXY8MqwVPMwGcoXUzLIQLaA26Rt9YgcAj/6fEm9dZBWKddAPE1mX46G6Bu4++tp2h/kLwmQRJpT3EMkwDdvBol6xQ0wYlQWHCp9/LGJI9vVieZkszOfUGukYbdSS/iEqhCTfv5coEU6Tm8KUim9CJJesdzQNAoHYcAegqsSKCfkK7UHrFFvtoID9aOqqVn7XVmO3teUgxfCK1/XkxXDAxHxpZCqEqUZiDxldnxXn2gXiDKRqPvjww85m2b5QCdGi6sqXwU6EcnOMG/iNhVuuwfhSWyc2bvzwbXSABTGtbuV21x0cMSkyyZSTm1+3dH562mX+sbdKmDQ+yTP7ygDfko1kdRvP8pY5pVahv6lg5DG0XNgVnd0QJ2IEyx9EXjLGg/Mx2FVMw9Be/2v5P4dM81Q7/JG1ZH434Q4Pe6Aldua+KFq+1wzdnQkVqroxgcTglt5hpdisr4FhgltnOA0UBtONBZrDjGn3McxYnxLOtUdL0=",
+   "level": 5
+  },
+  {
+   "id": "b261212p2",
+   "date": "2026-12-12",
+   "slot": "pm",
+   "n": 2,
+   "kind": "참거짓",
+   "title": "만약이라는 말",
+   "text": "1~6번 여섯 사람은 저마다 참말쟁이(참말만 해요)이거나 거짓말쟁이(거짓말만 해요)예요. 저마다 '만약 A라면 B예요' 꼴로 한 마디씩 했어요.\n이런 말은 A가 참인데 B가 거짓일 때만 거짓이고, 그 밖에는 모두 참이에요(A가 거짓이면 B와 상관없이 참). '나'는 말한 사람 자신이고, '다른 쪽'은 한 명은 참말쟁이, 한 명은 거짓말쟁이라는 뜻이에요.",
+   "clues": [
+    "1번: 만약 2번이 참말쟁이라면, 참말쟁이는 모두 1명이에요.",
+    "2번: 만약 3번이 거짓말쟁이라면, 6번은 참말쟁이예요.",
+    "3번: 만약 내가 거짓말쟁이라면, 4번은 거짓말쟁이예요.",
+    "4번: 만약 참말쟁이가 모두 3명이라면, 2번과 5번은 서로 다른 쪽이에요.",
+    "5번: 만약 내가 참말쟁이라면, 4번과 6번은 서로 다른 쪽이에요.",
+    "6번: 만약 1번이 참말쟁이라면, 4번은 거짓말쟁이예요."
+   ],
+   "ask": "참말쟁이의 번호를 작은 것부터 차례로 이어 쓰면 어떤 수일까요?",
+   "input": "number",
+   "hint": "자기 자신이 앞부분에 들어간 말은, 말한 사람이 어느 쪽이라고 가정할 때 말이 참이 되는지 거짓이 되는지 따져 보세요.",
+   "h": "e927f99cb469ffdd8263bb3250922726a3d14ef85eb6cda06c72956bd1d1a54a",
+   "x": "4Y9hm44F1DiHrdEnTnODu5z1snKhfM+e0csxkUm7SeX6i89FXrJycE093G855Msgm8n7vJtIT5CmFf1pTOT/Elbgcs231aTmuRsAxgTGAx+ni7tNgVUdVMeAvTgdB9mBK+oDV+ppRukxhhSn9uTYVrcE/erLS6jKSw1yhZQMztrp8wwDaUZaxSfgn2wd7AxEkAY6R5Z9yL1Dm/y7fbPmA+gXFrE8RQQoWt0Ui5fp7lZnSDhSKC54/4baEtRfA7Ke4sZGoeA5BdzTCBjPpomLaUsbowosApeTqx8TWH0CoHYLG182mJsWPaB84dXxhQ9dPe7UjitnJxLRts57ov85F9wdUtAgRmD7sFFmAs+Qwg0XYoF0SXiJSKrR60cuU7dUaAegWh2eot6Cd2iadXdq5IgcPlFJmP9UNULhr+k5BNoj/P0uHVjM0t0+plK0ScEi8mgJHpwTgC7PRcNRPZaef0AKmQi1Xb7OfvaBTKONEKc+L1GeQhKyYkPBPmtp04spiWKU/iMnI6rb/1pFm6a4iTD4GDyZ5CFX82ei64kuMa7QCyd6swz6lrFeRL2/2VRJGqMwrUb5kz5NBpIFqZXe9lNJG91WAJI1CfGitWgbXwQxCN6lV3q4JZ+qo/PUp3pm3zAjShJEYJO1ATRDt7Og5pm9Bxm34Q83tfPgr9UuH5RogXtXSpFrkb8Vt/OvpNOaljYyGCY=",
+   "level": 5
+  },
+  {
+   "id": "b261212p3",
+   "date": "2026-12-12",
+   "slot": "pm",
+   "n": 3,
+   "kind": "행렬",
+   "title": "엇갈려 곱한 네 칸",
+   "text": "4×4 칸에 자연수가 하나씩 있어요.\n가로 2칸·세로 2칸으로 붙은 네 칸 묶음은 모두 9개예요(묶음끼리 겹쳐도 돼요). 9개 묶음 모두에 똑같은 셈을 하면 똑같은 값이 나와요.",
+   "grid": [
+    [
+     "1",
+     "4",
+     "5",
+     "1"
+    ],
+    [
+     "3",
+     "14",
+     "18",
+     "4"
+    ],
+    [
+     "5",
+     "24",
+     "?",
+     "7"
+    ],
+    [
+     "2",
+     "10",
+     "13",
+     "3"
+    ]
+   ],
+   "ask": "?에 들어갈 수는 무엇일까요?",
+   "input": "number",
+   "hint": "덧셈이나 뺄셈만으로는 9개 묶음이 같은 값을 내지 않아요. 묶음의 네 칸을 대각선끼리 짝지어 보세요.",
+   "h": "27a8472f6c843fe5b3ed4f6843c30ec21e27d564df6f4f34e8efedee86c62db0",
+   "x": "4ilZK4CRNO+Zh6Jc3IUIeSn1s5lxchNz/ArcxImK5Zlkvg2P/QNNGB5JwG4eIqRa3EJ+A3TNyXKlgArsKucmFoBiTxtjsaBS67EAVcTk1v/rE6/2t9Mu8gcDayCMdffq/ImJv4E35aGxoASM7qZ9ujsXZZI41fun14LLA+Tqj4Sdn05CNYfRYIfj4krn9QgN2giMDzCVhzvp7MDaCmaelEM19UOa+vudvXQaFlqc/uLj9rqHEJgLzK1kdL3qNyl7Z7LlLrCIgSH2F5P4srKjPNYRf2QJ7kmQTwQNCEUS4rnCUPJ7Rdssw5Mkr5Z7sOKuZ0STWeSo37q33XhxjLx3e4lTWG47gI7U5rvTCRMiGy/DQGfdasA90SnhVxcDD1MuQjuoNX2SIaNCsqU7QQ+cgTrNgPw4H0Hp1CJAfwq8OONIXDg49UY1tLrBryEaYZ97",
    "level": 5
   }
  ]
