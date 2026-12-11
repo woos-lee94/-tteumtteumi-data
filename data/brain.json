@@ -1,139 +1,7 @@
 {
- "updatedAt": "2026-12-11T02:06:00+09:00",
+ "updatedAt": "2026-12-12T02:26:00+09:00",
  "note": "최상 난이도 두뇌 게임. 정답은 글자로 넣지 않고 확인값(h)만 두고, 풀이(x)는 맞힌 사람만 열려요.",
  "items": [
-  {
-   "id": "b261111a1",
-   "date": "2026-11-11",
-   "slot": "am",
-   "n": 1,
-   "kind": "수열",
-   "title": "세 걸음 뒤의 메아리",
-   "text": "일정한 규칙으로 이어지는 수예요. 넷째 수부터 모두 앞에 나온 수들로 정해져요.\n2, 1, 3, 7, 9, 15, 29, 47, 77, 135, ?",
-   "ask": "?에 들어갈 수는 무엇일까요?",
-   "input": "number",
-   "hint": "이웃한 두 수의 차를 늘어놓고, 그 차들이 원래 수열의 어디와 닮았는지 찾아보세요.",
-   "h": "6f336fa211675aa19bde650afa3eb50f7a5f286107f767172735ee1997eba232",
-   "x": "emc+j4yHfkgzwmRcuTanaaEZTkLFPUWzpvzJY2Rt3hzabkk5xd/RGC1t7qmFtAoHNAXbvd7Uz8bnHb3qPELO0QMWOHchFLlxt3sAc7rfEyk3Vn1sItTJDQcnXWIp2S1Xl/iACewb5N6u9JHU7G5rmfTUyF19KoLysZTJtOSaF/yKiFxxmKL5bVvNfDywrHkk6qrn+nHffIHSBoXE6mMXaEFb6oPEgIFvwKZXKfFUF8Pu2AcXCFw5MuZ+mGxjHgg5+kswyuphxvJ8NUcMwsEThX0n2NNx14JWeXVc/Fr5gqtoK9ZD+1GNVYd12CwwE7XICGJf7J5H3S6oZ1j1ZVAyT22kblVG7VAcwqKggglWBNCx2qC9ptx3qUhyUbMPoDYfvR74XuAyYNv63n/WMKVJNunS6ZE=",
-   "level": 5
-  },
-  {
-   "id": "b261111a2",
-   "date": "2026-11-11",
-   "slot": "am",
-   "n": 2,
-   "kind": "논리",
-   "title": "엘리베이터의 여섯",
-   "text": "민준·서연·지호·하은·도윤·수아 여섯이 1층에서 빈 엘리베이터에 함께 탔어요. 건물은 9층까지 있고, 여섯은 2~9층 가운데 서로 다른 층에서 한 명씩 내렸어요. 엘리베이터는 올라가기만 했고, 내리는 사람이 있는 층에서만 섰어요. 다른 사람은 타지 않았어요.",
-   "clues": [
-    "민준이 내린 층의 번호는, 민준이 내리기 직전 엘리베이터 안에 있던 사람 수(민준 포함)와 같아요.",
-    "하은과 도윤은 잇달아 내렸고(둘 사이에 내린 사람 없음), 두 사람이 내린 층의 번호는 2 차이 나요.",
-    "홀수 층에서 내린 사람은 3명이에요.",
-    "2층부터 하은이 내린 층 바로 아래층까지 가운데, 엘리베이터가 서지 않은 층은 딱 한 층이에요.",
-    "내린 차례로 보면, 수아와 서연 사이에 내린 사람은 2명이에요.",
-    "서연은 민준 바로 다음 차례로 내렸어요."
-   ],
-   "ask": "민준·서연·지호·하은·도윤·수아가 내린 층의 번호를 차례로 이어 쓰면 어떤 수일까요?",
-   "input": "number",
-   "hint": "민준의 층과 차례가 맞물리는 경우는 몇 가지뿐이에요. 엘리베이터가 서지 않은 층이 모두 두 개라는 점을 하은·도윤 단서와 함께 써 보세요.",
-   "h": "e03bb8abcf517f89d253646259b1cbaffd4a91119a62195eba0887e9165e8f66",
-   "x": "m6zxqPQUFUQchoKstAnU4cZpXWzZOADKOOXbTVvF//D6o+fP8+2tyXVr/MwvpLXVqmEdgiybUG7VDLZaMs6HUB7v8j+rohbexxzsCS0UCtnrHIi348F5wM96DIRyMwEMpLHSRuwu1TUzQPQUU+C3E4OlodK8izOVOX3RN3pMCF5/95tHwQsJeNiuXcIq9U3yTcqSt9ufjJMOZfGNLo+i8RvWuDFwLTxCStDwUTjQloWia6OuJj7DxAKm1ZYHl2qe1s6josiB1EAoW5H1zVMneptLp1FiY6PuW3zCIH7y6oFJqj51SIOFUpqzUWa8LkiCGokLx/H449fXyXJAUJRAysGGm1zULzEK5JSWK0QfaBUUDvz705uHU26uF7Pp7hu3M3A4Wzh58jqtrnoGlmL7d6q58+J1J93NXYCwpiLe1KVzpMee6dzGPBfDgWRInOzT/jFkW9Spvvdp0OH9yEu9imFtSAArkRYex++8HBKEhcN7SN1wGkHFHAJHexa7pfjxcLEHj/7vaxjonRYWSk66qOxYzlD5uR/YsAkrE6A+A3aQzum2HVnBtKQUmDKINSWY5n3BFXxq4opLhrN27+a1fLdCHufkM8o/z7nvNhS8xwN+PyGYPsmI+6UUIMJy7N07WAqfu4sdK6OS0MM4i7x+EDnbYuAqIGnYM7GN4GrTnlP43g2+dV1GCGyMrvapyV3tVrLSl/lV7aql3AH14Tk0utYH9fSFhw+sM3UvDPC9X8sLMrFDsMXJFe4/7WNSxeTX1/yaUd7vn333cVxlV/c5RWfe6wQQwVIhJJVNblDfPPqtHts=",
-   "level": 5
-  },
-  {
-   "id": "b261111a3",
-   "date": "2026-11-11",
-   "slot": "am",
-   "n": 3,
-   "kind": "수리",
-   "title": "홀수 손님의 전등",
-   "text": "복도에 1번부터 50번까지 전등 50개가 있고 처음에는 모두 꺼져 있어요. 1번, 3번, 5번, …, 49번 손님(홀수 번호 25명)이 차례로 지나가요. k번 손님은 번호가 k의 배수인 전등의 스위치를 모두 한 번씩 눌러요. 스위치를 누르면 꺼진 전등은 켜지고, 켜진 전등은 꺼져요.",
-   "ask": "25명이 모두 지나간 뒤 켜져 있는 전등은 몇 개일까요?",
-   "input": "number",
-   "unit": "개",
-   "hint": "전등 하나가 눌리는 횟수는 그 번호의 약수 가운데 홀수인 것의 개수예요. 언제 그 개수가 홀수가 될까요?",
-   "h": "4f868b7388df94768c4efaf31444407c32a9ef25370d18168051d29acff76879",
-   "x": "9yH8lzRgCSYh5UTwCHKkCFt3A2lqxZTXxjiGFmUS9fBA3eAWbk/ZNgS56uloh+0Zp4m9jGH5OVUkCvCoANvriiycsySRW6yTS5byBODCZ6CkFImLecUc9CmGMExa1M5FemamAtJPlCKfQFLjfgbsMp+b2m1r05pxkeoLCh4v/EzoVkIUwC+kJr1LMsUPSbvIJX6TzYRLxWOOkYsLBelpaEIfdEb3CRAKaifVFozHFW+IH87fiwpIytAVC66DS4Vy4kr4WMxnN0pAVHIEQUqQEsIpASMSPrXgxBG7AHBn8GSUhzZ2GpqdPSLg6xNPocdS0Y1RTgKqpEuNY10ts7vN4pOwhdsOuvfxBbyhyd3WKShi7YYs2gY4E0Ho3y69OrRZi/L14CCjPJn62sFlnu/RLvR6ca5QSncYvIiik1XUnYp310ocPcvGXSdwh2GMD3FAOpzzRO8wurMFE3MQf+N24N7btujBJaKNdFN/tKHkDSTsr7hTywC8holYLuMV",
-   "level": 5
-  },
-  {
-   "id": "b261111p1",
-   "date": "2026-11-11",
-   "slot": "pm",
-   "n": 1,
-   "kind": "행렬",
-   "title": "숫자 합만 남은 구구단",
-   "text": "가로줄 넷에 2~9 가운데 수 하나씩, 세로줄 넷에 2~9 가운데 수 하나씩을 몰래 정했어요(같은 수가 여러 번 나와도 돼요). 칸마다 그 가로줄 수와 세로줄 수의 곱을 적었다가, 곱을 지우고 그 곱의 각 자리 숫자를 더한 값을 적었어요(예: 56 → 5+6=11, 한 번만 더해요).",
-   "grid": [
-    [
-     "8",
-     "6",
-     "7",
-     "3"
-    ],
-    [
-     "6",
-     "9",
-     "3",
-     "9"
-    ],
-    [
-     "4",
-     "3",
-     "8",
-     "6"
-    ],
-    [
-     "5",
-     "?",
-     "10",
-     "3"
-    ]
-   ],
-   "ask": "?칸에 처음 적혀 있던 곱은 무엇일까요?",
-   "input": "number",
-   "hint": "9가 적힌 칸은 곱에 대해 무엇을 말해 줄까요? 같은 줄의 칸들은 같은 수를 나눠 써요.",
-   "h": "27e08766caf386e33f23b1c5156b656420a377ff444a60fbf2754ed38024904f",
-   "x": "+w3DYJV9ixwdpDZ35Wg3kbsoHxtZCU2t/cvZ8X+ZDpQCuBufFci5PFTi4fxDxAXPSydpc1WCEHgkNyGrD2QQyeiWAMHy74fJU0d9rNUI4iIjiUaoUd4D8JOWQGz0GRUAu3GB9EdTFYK8rBCo7+OykP+n15Kmp6QH1VFHIu5GKV1DVemNZmsRDEidvQqbwkyAGqUcOMeVyf3CPUAO96flKkifCZ4MHEFfMAHt+kWXPzkbkTNZPZrfiWFlsXWqyVbiLK8cqFtaFQ9y5biLEvu6EuEomtlbw3o5eAjpO+XI2JJlqAxTmj/3T8uub+glMtjvPUrOA0ubZ+qgMPhI7lnY1NTS16Ev3f83s887S27A1Kf/jmAoaFQRKEcuV+YbNTgVHg+YbSOdJMJj+l5uKi8y6XuvhjrltYoIP7kwzGowVLVMVOBhR1XiktHC1yEBDMnbslIuwqYHeEH6R2ZNnTPdICqOjVl3AirYIhhavaK5PYTvQkOR/ZOIKZZCbv3ErZPlm4VYxlvH/itdNepDHA8QmUmmFG4zsLQKYTin+7FcjgiTAYi2642tamoPKjzq4d+G76erXRvzuNTqIrh6hKeIwhHawlrKGY33CMozEBQxs3MToVQRHaWq3D6XOx2D5QM/BKKeAR12WsKj4Yl9VeZ9uKzjzQk+onp9nSAvMZxqRS31zmajybSQEFvc2/MHxPGW8rhWBfPVrAOj20Urmdwvu0EwxA==",
-   "level": 5
-  },
-  {
-   "id": "b261111p2",
-   "date": "2026-11-11",
-   "slot": "pm",
-   "n": 2,
-   "kind": "참거짓",
-   "title": "하룻밤 사이에",
-   "text": "1~5번 다섯 사람은 그날그날 참말쟁이(그날 한 말이 참)이거나 거짓말쟁이(그날 한 말이 거짓)예요. 첫째 날과 둘째 날에 한 마디씩 했고, 두 날 사이의 밤에 딱 두 사람만 쪽이 바뀌었어요(참말쟁이↔거짓말쟁이). '오늘', '같은 쪽', '다른 쪽'은 말한 그날을 기준으로 해요.",
-   "clues": [
-    "1번: (첫째 날) 5번은 오늘 밤 쪽이 바뀔 거예요. (둘째 날) 3번과 나는 다른 쪽이에요.",
-    "2번: (첫째 날) 1번과 5번은 다른 쪽이에요. (둘째 날) 5번은 오늘 거짓말쟁이예요.",
-    "3번: (첫째 날) 4번은 오늘 밤 쪽이 바뀔 거예요. (둘째 날) 오늘 참말쟁이는 3명이에요.",
-    "4번: (첫째 날) 3번과 5번은 다른 쪽이에요. (둘째 날) 오늘 참말쟁이는 1명이에요.",
-    "5번: (첫째 날) 1번과 4번은 같은 쪽이에요. (둘째 날) 어제 나는 거짓말쟁이였어요."
-   ],
-   "ask": "첫째 날 참말쟁이의 번호를 작은 수부터 쓰고, 이어서 둘째 날 참말쟁이의 번호를 작은 수부터 이어 쓰면 어떤 수일까요?",
-   "input": "number",
-   "hint": "둘째 날 5번의 말은, 5번이 그날 어느 쪽이든 무엇을 뜻하게 되는지부터 따져 보세요.",
-   "h": "2a5a88a71db9adb4caad5a4de440d74f43462a09986bb012ba4a3920f4d9a472",
-   "x": "0qtcpE28kvLkR9PJ19EFxIoNEFoDQ0S6nI8mWH/Ub55bmoVpEuphWgW7p7lGxEoqKsKNZC4SyosNIwfFvqx3PW1av2KcG4WSVi9bSv03F0e8o41zsMcoZXl/0yD1sPR/nw44mFYLSlRpP6nSCLJsque49ojXTQfbuCicivkcd11zRo4vq1YkkItjYru9+mwVjDEugnjxMKlqYEaPQVlI7ecE9+5EgDAGxbqFcvWjZRYpMDuLmmqOc7wly93cppgmskW0d8TTS/Y6hOfNuTisY4607giuY7HUkJHjUMYiRPXjLrxnDwMIsiJqbCVBGz3z6StptkltVPR5FtOCIaKeAZSMeuaPIIktv948QCbuJWwK/lff8U51BU5Fr745DO4FLn8UXaz0XWK37a5nrMF922Zm+y+eA2sqsJ3Cnjw3YRxDCYJTM3hxq3YXi2rLH5TCcXpRJHp+xYE+62frnSNb0BUTDl8V8uJD2ldUGR4ukWK8K0lkcKqalQIqb3Gexq/tXkfxdbFjB/6hLAAflWmMGTJDCDaycOI92//ZVgnjmjbmyXQPQrrdREU/U9JP59xZkpkENuVKkLAd9RmhrRcT7Jnfsici0v8gLyZT6mFXxMd20SzMAvuseSoYoumzjziHn5W3YFrem3lcUA00JsRZLFqov4JI/RV7OR3UeGlUgcCIb26RavHrjOq6hcLcasn4ZbJW7YfYXRxNVZ/Bv+C1E3n79j663zy0NNqKBzVWLf+f/kZeNuAFnK+W+2WZBT/K0S9Me6DzqPbKKQwg1vktIA3EbpXc43fLC1Ap6P8gDisa31GMW6ay8avHoiysLGT9IATtWwl9TzpYxheM0FBIQdmU2HLugPWKAMwNoQ==",
-   "level": 5
-  },
-  {
-   "id": "b261111p3",
-   "date": "2026-11-11",
-   "slot": "pm",
-   "n": 3,
-   "kind": "암호",
-   "title": "곁에서 거든 숫자",
-   "text": "일곱 자리 수를 한 가지 규칙으로 일곱 자리 숫자로 바꿨어요. 규칙은 모든 수에 똑같이 쓰였어요.\n2805136 → 0805692\n4071925 → 4874173\n9310648 → 3216624",
-   "ask": "같은 규칙으로 5827394를 바꾸면 어떤 수가 될까요?",
-   "input": "text",
-   "hint": "0 바로 옆에 있던 숫자들이 어떻게 됐는지부터 보세요.",
-   "h": "1d92bff59e11f4709664de4273a2cc6b0b751186aec52fe7ed7d6a0c8374d6f6",
-   "x": "D3RbsKreZhqIe86JJjr5zJ0UNaLdbY/77tPkRqLcHB+ky/rhyGbUyvf45Z/AGWM6m8x7nvp6DafoYCqwBTPa7DlUdSAc/6T/zOGfP3i4V8F6DOGu7FkCVG+Enfhxj9oprMjQVuZ4Af38I/5PK+OvJEthzLMBDq0v+XHilBgnZmTD55yrnLjk/EihBAXKnMvpyqlwl/FOG6NIbbstsmUVNBAHPNgGsA4mOw7bAQVcVapoAwfYxkv0xZRXX1lIolpnFBqGuP/i8xKw+UB4ZCv2NjsokwKWm0oLp8l8Pd9Z9TykHAdoKTSlgogZnhMq/HMgt7ViQcI3cMId1W7uA+I3lJ6QnJ2pZuHxyYez7Z0kxERCXejazN2ud3jvf85SBsOtko4Sk3OLqopqXCzz+vCUuPVVXLyusYn9wyHC5q+a3llN4wFP1rO/OX/F21n2XOqLBAIWPvf5+9LmOMUbTp2/h9jwTOg7ifW+wYLwLu6/ycFmIuy1CkROpkITInsJG5laCTPqZ3QHuUoZjvpnqMhHA/EDyjo0TuWXFhdB/U/Y74MWuCBM3O4nUvuiMBAd9h2ByUE/RLnbatzR5X9jr6YCy0E9DwUHIeBqFMsMDa4uTYA=",
-   "level": 5
-  },
   {
    "id": "b261112a1",
    "date": "2026-11-12",
@@ -5465,6 +5333,83 @@
    "hint": "덧셈이나 뺄셈만으로는 9개 묶음이 같은 값을 내지 않아요. 묶음의 네 칸을 대각선끼리 짝지어 보세요.",
    "h": "27a8472f6c843fe5b3ed4f6843c30ec21e27d564df6f4f34e8efedee86c62db0",
    "x": "4ilZK4CRNO+Zh6Jc3IUIeSn1s5lxchNz/ArcxImK5Zlkvg2P/QNNGB5JwG4eIqRa3EJ+A3TNyXKlgArsKucmFoBiTxtjsaBS67EAVcTk1v/rE6/2t9Mu8gcDayCMdffq/ImJv4E35aGxoASM7qZ9ujsXZZI41fun14LLA+Tqj4Sdn05CNYfRYIfj4krn9QgN2giMDzCVhzvp7MDaCmaelEM19UOa+vudvXQaFlqc/uLj9rqHEJgLzK1kdL3qNyl7Z7LlLrCIgSH2F5P4srKjPNYRf2QJ7kmQTwQNCEUS4rnCUPJ7Rdssw5Mkr5Z7sOKuZ0STWeSo37q33XhxjLx3e4lTWG47gI7U5rvTCRMiGy/DQGfdasA90SnhVxcDD1MuQjuoNX2SIaNCsqU7QQ+cgTrNgPw4H0Hp1CJAfwq8OONIXDg49UY1tLrBryEaYZ97",
+   "level": 5
+  },
+  {
+   "id": "b261213a1",
+   "date": "2026-12-13",
+   "slot": "am",
+   "n": 1,
+   "kind": "논리",
+   "title": "이틀씩 서는 당번",
+   "text": "민준·서연·지호·하은·도윤이 이번 주 월~금요일에 당번을 섰어요. 날마다 딱 두 명이 당번이고, 다섯 모두 딱 이틀씩 섰어요. 같은 두 사람이 두 번 함께 당번을 선 적은 없어요.",
+   "clues": [
+    "민준은 첫 당번을 서고 정확히 사흘 뒤에 두 번째 당번을 섰어요.",
+    "서연은 첫 당번을 서고 정확히 나흘 뒤에 두 번째 당번을 섰어요.",
+    "서연과 하은은 함께 당번을 선 적이 없어요.",
+    "하은과 도윤은 함께 당번을 선 적이 없어요.",
+    "수요일 당번과 목요일 당번에 겹치는 사람이 없어요."
+   ],
+   "ask": "민준·서연·지호·하은·도윤이 저마다 처음 당번을 선 요일 번호(월=1, 화=2, …, 금=5)를 차례로 이어 쓰면 어떤 다섯 자리 수일까요?",
+   "input": "number",
+   "hint": "다섯이 이틀씩, 같은 짝 없이 서면 '함께 선 사이'를 이은 모양이 어떻게 되는지부터 생각해 보세요. 하은의 짝이 될 수 있는 사람은 몇 명뿐이에요.",
+   "h": "a59e66d58828bd7cd7141e550ac9f98c003b7400252457ed2bde544b45a1449b",
+   "x": "n/7jkyp15GrO2wVsnpjDu6X71ps0LRUOB00VzNSb23bkXfitJEbF9BMb4FJApDOGqoZcTorY7z9r05Td+EjHIFh8yIHlBJ5iirdw2Lo85o9fMiacOcBi1TCFsAruj+Y6PVFrouCglO1T/wNTD/G1T4Ies+Jo8LPQJpMWGue1tcOOzZyafxu84jcZKyLheOppuhOLGs4pSfehxTgsr678gn98451C/dlAnEY+zxM5Rcd+4zCM2w+NQEUfx9QeeVgiNt/+61npY4SRGXK4dp9SSn0DrgygxIcxQBY9RqtMMeGbU3ePIh3gncvlbBuJBRIsDf06ioPKB3OeOLsJhMYwz5qqS8SkK52DkZdGFZuaw0f0jdK/64U9Xc3AoiWe7qM+Jgvp0ZRUOimvwsVhRfKddMTbrfPKwvCgGzvVbl9LLS4D/A1hqIJirDDUWX+zFO2dDL8ZZHUzmXbQFSOlWWjCsEjLAmJU0lxl+0JcLT8YosxA/+0yMGLMsB2GbK95GyBcxApQDOGjF3LYfzi7Nr9cfa6iSiI/nGcmnsPwB/7R1/ML8YB3s4QgLtsWdvctetwOzdB0KUGTAXUyZDabP6EgMPhAA+IQFMPXImIhMHRn0epbjaqLHsyqosblrar6uDcPVX0A9G4WrAvEPwUEmOBYFYbkUeimhTYReO04H9oU9DIOeHPZJIkKyir5R07bZtqbLLhIfUciS7yIRbUhOOUiPNHxqE43gAjJYFUTIgtS8xoEICfGuGwLfmH6pZLVgw6EhHs0wA6tRzXuoYwoEa6O4KKXcuNKzSVZICtgf8vdM73MkmdFDAuqQlKffCt+6RPf+QaQfzmg4+NGd/fsOAGanlPsSMrUdyM/zNxwpSdpskQPM0gK7F5Z/msjAd6tp7IWYpkuKUttA6UysflToOegmcKbDFqpNEsbd6pVuxj9LKqeHIj9n2wrOi+aSDRkEs/Ff9Rm6MekXxejI+G/s3GnBNhqnknxoVTb9JHXGFbyFaOOFg7LQ0M/S6MZuOMpF2p7GPCrwReVzjuOaBl0FS0ObWNf++A6a1SaVRvUPmd3Qg==",
+   "level": 5
+  },
+  {
+   "id": "b261213a2",
+   "date": "2026-12-13",
+   "slot": "am",
+   "n": 2,
+   "kind": "기호",
+   "title": "앞을 떼고 꼬리 붙이기",
+   "text": "가로줄마다 왼쪽 칸에 '한 번 바꾸기'를 두 번 하면 오른쪽 칸이 돼요(첫째 칸→둘째 칸, 둘째 칸→셋째 칸).\n한 번 바꾸기: 맨 앞 기호 몇 개를 떼어 내고, 떼어 낸 기호 가운데 정해진 자리(예: 그중 첫째)에 있던 기호에 따라 정해진 묶음(기호 1~3개)을 맨 뒤에 붙여요.\n떼는 개수, 자리, 기호마다의 묶음은 늘 같고, 찾아야 해요.",
+   "grid": [
+    [
+     "●■●▲●●",
+     "●●■●▲▲●●",
+     "▲▲●●■■■■"
+    ],
+    [
+     "●■●■▲■",
+     "▲■■●▲■●▲",
+     "▲■●▲■●▲■■"
+    ],
+    [
+     "▲●■■●■",
+     "●■■■■●▲",
+     "?"
+    ]
+   ],
+   "ask": "?에 들어갈 것은 무엇일까요?",
+   "input": "choice",
+   "choices": [
+    "■●▲■■■●▲",
+    "■●▲■●▲■●▲",
+    "■■●▲■●▲■■",
+    "■●▲■●▲▲●●",
+    "●▲■●▲■●▲"
+   ],
+   "hint": "한 칸 건너갈 때 두 번 바꾸니, 뒤에 붙은 부분은 묶음 두 개가 이어진 거예요. 길이가 어떻게 바뀌는지와 앞에서 사라진 기호를 세어 보세요.",
+   "h": "708e90d137516a3ac47059e590f2e106ce114584d6d1f603cca2b804277c9ac5",
+   "x": "f5CSPqT5cjqL+ZetMT4npFW4/GOVHBsHdlIpZF1wu++hCwpt5Ou7569Fm9hgHKd9F5qOYxIGe1hrlOLPa4dHil2R3rowrUMK/FnuTF0qY0afOBPTTGia4GzbTDCRVU/oDxgcq7WJdjjSupKzTW8xBSDrwrdcw3KOxltWoBWmKZzFWf4zeMa21Cj3wVmDpwHUqUeLSO4gGeOXtI2HRM8Ivk2mok+Hu97PzJT1NJ6DHp/c15b5czNfiLe3NQm9ydBC0HXlsYjDaHdq2l4GXYyQBuw9aMs3A/ZGnRcceNJTcjy2s5r9CsbAdfwRsjEC5Gtpm8eKK1dwXTgtx5UKkd4nD/kvRTwYO4yNT8Y+j0gPCcENWumfiZgwA0+gmBOBxYVH9QAu9GCIt+EnHMEAzss/E9+eKUHStDj7Biwqn0VSjOJZrJe9cLSxkg85DtcpgbeQ+ZVNrN3GUiN4AzYuHgBxeui6RLV1SGscXJxjm9h1aqnALpTOUAFiMljk55lC91SbSK1+x8bZvMQ7zZC3taWT/H63vKIRdqD6x9zsNTexT5ClwYI91x2IvterfDVNPaSwqtnr24JiKqIzJZhHVXn0t6cBGlPRQLRQOdrV+mMZk6aCDccr1ur8Yr18FDuA9nl1qqI4j7P7iPFM8ZW8VKIXN4hIxYPfoe+IiDLGVnkkLfydlKZv8jaRI+EWxgIW",
+   "level": 5
+  },
+  {
+   "id": "b261213a3",
+   "date": "2026-12-13",
+   "slot": "am",
+   "n": 3,
+   "kind": "수리",
+   "title": "세 가지 우표",
+   "text": "8원, 11원, 13원짜리 우표가 저마다 넉넉히 있어요. 우표를 몇 장이든 골라(같은 우표를 여러 장 써도 돼요) 붙여서, 요금을 남거나 모자람 없이 딱 맞춰 내려고 해요.\n요금은 1원, 2원, 3원, …처럼 원 단위 자연수예요.",
+   "ask": "딱 맞춰 낼 수 없는 요금은 모두 몇 가지일까요?",
+   "input": "number",
+   "unit": "가지",
+   "hint": "어느 요금부터는 빠짐없이 낼 수 있어요. 그 경계가 어디인지 먼저 찾아보세요.",
+   "h": "027803502649eb426ff7e2f92aae6b8a639058e6104ba870b6d183c94cdc1c46",
+   "x": "nfsYA8ZSfl3ovNxp8cUlQ6zNkgcy1n+u6e26qAeJ43xHjtJ21Kld07Uf0ACxmOJbrsmMNGSpXdL6DXUdDF7e1Dxrie4FZ1KzCVTgLZIXM7BhxX+1C3eLQ+34tt+1QZrhDS96ZRgml15DXUJMs2Vyla7eqxfu+4Ut4iGKJY7JXIeN6ES6Wm7BLz/Jo/0HBwcv7ScWVGLxxN9Z2+Axft02/Plk+I5OXlHQEfZXikG+SqH7Fgh6qRPJcKLWZ9ixRs71FaRPR8uMTsSh9tq0xyUMutIA7YnCWmc0NbuKJScFzFlh+bJEeVYHzS9jmtlZZXKsK/16xQHRkGG5m1zqaTu3viJoN+ssWjLvhdYhSDXfsRNaeRNboGZ9KNwaDBaLIGj2+VCUdAXzS+A05QMd6LXWPmesXwICck207Ek3n2lXOxhzvzsnXwngYIWfdad/m3NhKJcH0Twu2wK6HHSPEC2B7pbtXWsUphHPaVuTo12ol7cLlclIos4WdZ/TKd7hONb8hc7MHADMZ7qTuSQ0z8w9k34aFAtqjb8wVLOMSoRUNoljPotKZ/slEh7cGL5BeDnA4FxCZ7GJgDOgHgnSGLtz6TT3DjSCKODZSb/HRzhdawKrJlPOOpBR",
    "level": 5
   }
  ]
