@@ -1,7 +1,7 @@
 {
  "category": "origin",
  "label": "알고 보면 유래",
- "updatedAt": "2026-12-11T04:40:00+09:00",
+ "updatedAt": "2026-12-13T04:40:00+09:00",
  "items": [
   {
    "id": "or01",
@@ -3679,6 +3679,90 @@
    "source": {
     "name": "Wikipedia 'Pajamas'(옥스퍼드 영어사전 인용)",
     "url": "https://en.wikipedia.org/wiki/Pajamas"
+   }
+  },
+  {
+   "id": "or218",
+   "title": "'카푸치노'는 수도사 옷에서 왔다?",
+   "answer": "네, 카푸친 수도회 수도복 색에서 따온 이름이에요",
+   "body": "1528년 이탈리아에서 생긴 카푸친 수도회 수도사들은 고깔 달린 갈색 옷을 입었어요. 1700년대 후반 빈의 커피집에는 커피에 크림을 조금 넣은 '카푸치너'가 있었는데, 그 빛깔이 수도복과 닮아 붙은 이름이라고 봐요. 수도회 이름 자체는 고깔을 뜻하는 이탈리아어에서 왔어요.",
+   "kind": "물건·음식",
+   "reliability": "유력한 설",
+   "tags": [
+    "외래어",
+    "음식"
+   ],
+   "level": 1,
+   "source": {
+    "name": "Wikipedia 'Cappuccino'",
+    "url": "https://en.wikipedia.org/wiki/Cappuccino"
+   }
+  },
+  {
+   "id": "or219",
+   "title": "도넛의 '넛'은 견과일까?",
+   "answer": "견과가 아니라 작고 동그란 과자를 가리켰어요",
+   "body": "영어 doughnut은 반죽(dough)에 넛(nut)을 붙인 말로, 1808~1809년 미국 글에 처음 보여요. 처음엔 구멍 없이 동그랗게 튀긴 반죽 덩어리였고, '넛'은 '진저 넛' 과자처럼 작고 동그란 것을 뜻했다고 봐요. 짧은 철자 'donut'은 1900년 무렵부터 쓰였어요.",
+   "kind": "물건·음식",
+   "reliability": "유력한 설",
+   "tags": [
+    "외래어",
+    "음식"
+   ],
+   "level": 1,
+   "source": {
+    "name": "Wikipedia 'Doughnut'",
+    "url": "https://en.wikipedia.org/wiki/Doughnut"
+   }
+  },
+  {
+   "id": "or220",
+   "title": "'온돌'은 순우리말일까?",
+   "answer": "아니에요, 한자어이고 같은 뜻 우리말은 '구들'이에요",
+   "body": "온돌은 '따뜻할 온(溫)'에 돌(堗·突) 자를 써서 溫堗 또는 溫突로 적어요. 방바닥 밑 고래로 불길이 지나며 구들장을 데우는 난방이지요. 이 구조를 부르던 우리말 '구들'을 한자로 옮겨 적으면서 '온돌'이라는 말이 생겼다고 보는 견해가 많아요. 『고려사』에서는 구들 놓은 방을 '욱실'이라 불렀어요.",
+   "kind": "말",
+   "reliability": "유력한 설",
+   "tags": [
+    "말",
+    "역사"
+   ],
+   "level": 1,
+   "source": {
+    "name": "조선왕조실록사전 '온돌(溫堗)'",
+    "url": "https://dh.aks.ac.kr/sillokwiki/index.php/%EC%98%A8%EB%8F%8C(%E6%BA%AB%E5%A0%97)"
+   }
+  },
+  {
+   "id": "or221",
+   "title": "'짐승'은 원래 불교 말이었다?",
+   "answer": "네, 살아 있는 모든 것을 뜻한 '중생'에서 왔어요",
+   "body": "불교에서 '중생(衆生)'은 사람을 포함해 살아 있는 모든 무리를 가리켜요. 이 말이 우리말 속에서 소리가 바뀌어 '짐승'이 됐어요. 뜻도 점점 좁아져 사람이 아닌 동물을, 나중에는 주로 네 발 달린 동물을 가리키게 됐어요.",
+   "kind": "말",
+   "reliability": "정설",
+   "tags": [
+    "말",
+    "역사"
+   ],
+   "level": 2,
+   "source": {
+    "name": "한국민족문화대백과사전 '중생'",
+    "url": "https://encykorea.aks.ac.kr/Article/E0078357"
+   }
+  },
+  {
+   "id": "or222",
+   "title": "설탕은 왜 '설당'이 아닐까?",
+   "answer": "糖을 '탕'으로 읽던 소리가 굳어져서예요",
+   "body": "혈당·포도당처럼 糖은 흔히 '당'으로 읽어요. 그런데 설탕(雪糖)과 사탕(砂糖)에서는 오래전부터 '탕'으로 읽어 왔고, 표준국어대사전도 이 소리를 그대로 표준어로 올렸어요.",
+   "kind": "말",
+   "reliability": "정설",
+   "tags": [
+    "말"
+   ],
+   "level": 3,
+   "source": {
+    "name": "표준국어대사전 '설탕'",
+    "url": "https://kdict.korean.go.kr/standard/search/searchResult.do?searchKeyword=%EC%84%A4%ED%83%95"
    }
   }
  ]

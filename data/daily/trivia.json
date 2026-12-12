@@ -1,7 +1,7 @@
 {
  "category": "trivia",
  "label": "오늘의 상식",
- "updatedAt": "2026-12-11T04:40:00+09:00",
+ "updatedAt": "2026-12-13T04:40:00+09:00",
  "items": [
   {
    "id": "tv01",
@@ -3288,6 +3288,80 @@
    "source": {
     "name": "Agrarforschung Schweiz 'Capillary effect confirmed: why hay particles are key for eye formation in Emmentaler cheese'(2026.3)",
     "url": "https://www.agrarforschungschweiz.ch/en/2026/03/capillary-effect-confirmed-why-hay-particles-are-key-for-eye-formation-in-emmentaler-cheese/"
+   }
+  },
+  {
+   "id": "tv219",
+   "title": "우리 몸의 피는 얼마나 될까?",
+   "answer": "남자는 몸무게의 약 8%, 여자는 약 7%예요",
+   "body": "몸무게 60kg인 남자라면 피가 4.8L쯤 돼요. 1.5L 생수병 세 개를 넘는 양이에요. 헌혈 때 한 번에 뽑는 320~400mL는 그중 일부이고, 간·비장 등에 모아 둔 피(약 10%)가 곧바로 혈관으로 나와 채워 주기 때문에 건강한 사람은 헌혈 뒤에도 큰 무리가 없어요.",
+   "tags": [
+    "몸"
+   ],
+   "level": 1,
+   "source": {
+    "name": "원주세브란스기독병원 진단검사의학과 '혈액은행'",
+    "url": "https://www.ywmc.or.kr/web/www/laboratory_medicine/bank"
+   }
+  },
+  {
+   "id": "tv220",
+   "title": "심장은 하루에 몇 번 뛸까?",
+   "answer": "어른은 하루 약 10만 번 뛰어요",
+   "body": "미국심장협회는 쉬고 있는 어른의 정상 맥박을 1분에 60~100번으로 봐요. 1분에 70번씩이라 치면 하루 1,440분 동안 약 10만 번이에요. 아기는 훨씬 빨라 1분에 160번까지도 뛰고, 잘 단련된 운동선수는 40~60번으로 느린 편이에요.",
+   "tags": [
+    "몸",
+    "과학"
+   ],
+   "level": 1,
+   "source": {
+    "name": "Wikipedia 'Heart rate'(미국심장협회 기준 인용)",
+    "url": "https://en.wikipedia.org/wiki/Heart_rate"
+   }
+  },
+  {
+   "id": "tv221",
+   "title": "고드름은 어떻게 길게 자랄까?",
+   "answer": "끝에 맺힌 물방울이 얼면서 조금씩 늘어나요",
+   "body": "햇볕에 녹은 눈이 처마를 타고 흐르다 찬 공기를 만나 다시 얼면 고드름이 생겨요. 물이 겉을 타고 내려가 끝에 방울로 맺히고, 그 방울 속으로 얼음이 관처럼 자라요. 그래서 자라는 고드름 끝부분 속에는 아직 물이 남아 있기도 하고, 날씨가 맞으면 하룻밤 새 눈에 띄게 길어져요.",
+   "tags": [
+    "날씨",
+    "과학"
+   ],
+   "level": 1,
+   "source": {
+    "name": "Wikipedia 'Icicle'",
+    "url": "https://en.wikipedia.org/wiki/Icicle"
+   }
+  },
+  {
+   "id": "tv222",
+   "title": "참치는 헤엄을 멈추면 숨이 막힐까?",
+   "answer": "네, 헤엄쳐야 아가미로 물이 들어와요",
+   "body": "대부분의 물고기는 입과 아가미뚜껑을 움직여 물을 아가미로 퍼 넣어요. 참다랑어 같은 참치는 이 힘이 약해서, 입을 벌린 채 앞으로 헤엄쳐 물을 밀어 넣는 '램 환기'로 숨을 쉬어요. 그래서 헤엄을 멈추면 아가미에 물이 흐르지 않아 숨이 막혀요. 평생 쉬지 않고 헤엄치는 까닭이에요.",
+   "tags": [
+    "동물",
+    "바다"
+   ],
+   "level": 2,
+   "source": {
+    "name": "Wikipedia 'Southern bluefin tuna'",
+    "url": "https://en.wikipedia.org/wiki/Southern_bluefin_tuna"
+   }
+  },
+  {
+   "id": "tv223",
+   "title": "한국 나무가 크리스마스트리로?",
+   "answer": "네, 한라산 등에 사는 '구상나무'가 인기예요",
+   "body": "구상나무는 제주 한라산을 비롯한 우리나라 높은 산에만 자연히 자라는 나무예요. 학명도 '아비에스 코레아나(Abies koreana)', 곧 '한국 전나무'예요. 모양이 고르고 아담해 서양에서 정원수와 크리스마스트리로 사랑받지만, 정작 고향에서는 줄어들어 세계자연보전연맹(IUCN)이 멸종위기종으로 분류해요.",
+   "tags": [
+    "식물",
+    "한국"
+   ],
+   "level": 2,
+   "source": {
+    "name": "Wikipedia 'Abies koreana'",
+    "url": "https://en.wikipedia.org/wiki/Abies_koreana"
    }
   }
  ]
