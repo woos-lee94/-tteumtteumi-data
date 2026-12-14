@@ -1,7 +1,7 @@
 {
  "category": "trivia",
  "label": "오늘의 상식",
- "updatedAt": "2026-12-13T04:40:00+09:00",
+ "updatedAt": "2026-12-15T04:49:00+09:00",
  "items": [
   {
    "id": "tv01",
@@ -3362,6 +3362,80 @@
    "source": {
     "name": "Wikipedia 'Abies koreana'",
     "url": "https://en.wikipedia.org/wiki/Abies_koreana"
+   }
+  },
+  {
+   "id": "tv224",
+   "title": "독감은 '독한 감기'일까?",
+   "answer": "아니에요, 원인 바이러스부터 다른 병이에요",
+   "body": "감기는 리노바이러스 등 여러 종류의 바이러스가 일으키고, 콧물·재채기·목 아픔이 주로 나타나요. 독감은 인플루엔자 바이러스가 일으키는 병으로, 갑자기 높은 열과 심한 근육통이 오는 일이 많아요. 노인·어린이에게는 폐렴 같은 합병증이 생길 수 있어서, 감기와 달리 해마다 예방접종으로 대비해요.",
+   "tags": [
+    "몸"
+   ],
+   "level": 1,
+   "source": {
+    "name": "국민건강보험공단 건강 소식지 '감기와 독감'",
+    "url": "https://www.nhis.or.kr/magazin/175/html/sub5.html"
+   }
+  },
+  {
+   "id": "tv225",
+   "title": "쿠킹포일, 반짝이는 면은 따로 쓸까?",
+   "answer": "아니에요, 어느 면을 써도 거의 차이가 없어요",
+   "body": "포일은 아주 얇아서 마지막에 두 장을 겹쳐 롤러 사이로 눌러 펴요. 매끈한 롤러에 닿은 면은 반짝이고, 포일끼리 맞닿은 면은 흐릿해져요. 미국 요리 연구 매체가 감자를 양쪽 면으로 각각 싸서 1시간 구워 보니 속 온도가 똑같았어요. 다만 한쪽만 코팅한 '들러붙지 않는 포일'은 표시된 면을 음식 쪽에 둬요.",
+   "tags": [
+    "물건",
+    "생활"
+   ],
+   "level": 1,
+   "source": {
+    "name": "America's Test Kitchen",
+    "url": "https://www.americastestkitchen.com/articles/5168-the-great-aluminum-foil-debate-shiny-side-up-or-down"
+   }
+  },
+  {
+   "id": "tv226",
+   "title": "눈 10cm를 녹이면 물이 얼마나 될까?",
+   "answer": "대개 5mm~1cm쯤이고, 눈의 종류에 따라 달라요",
+   "body": "같은 양의 물이라도 어떤 눈으로 내리느냐에 따라 쌓이는 높이가 달라요. 기상청 예보 교육 자료를 보면 물기 많은 눈은 물 높이의 10배 이하로 쌓이지만, 춥고 마른 눈은 15~20배까지 부풀어요. 그래서 춥고 마른 눈은 물로 3mm쯤만 내려도 5cm 넘게 쌓일 수 있어요.",
+   "tags": [
+    "날씨",
+    "과학"
+   ],
+   "level": 1,
+   "source": {
+    "name": "기상청 예보관 교육 자료 '대설 예보'",
+    "url": "https://www.kma.go.kr/down/e-learning/hands/hands_08.pdf"
+   }
+  },
+  {
+   "id": "tv227",
+   "title": "정상 체온은 꼭 36.5도일까?",
+   "answer": "아니에요, 사람·시간·잰 곳에 따라 조금씩 달라요",
+   "body": "정상 체온 37도라는 기준은 1868년 독일 의사 분더리히가 겨드랑이에서 잰 기록으로 내놓은 값이에요. 2020년 미국 스탠퍼드대 연구에서는 미국인 평균 체온이 10년마다 약 0.03도씩 내려온 것으로 나왔어요. 체온은 하루 중 오후에 더 높고 나이·성별·재는 곳에 따라서도 달라서, 36.5도도 대략의 기준일 뿐이에요.",
+   "tags": [
+    "몸",
+    "과학"
+   ],
+   "level": 2,
+   "source": {
+    "name": "Stanford Medicine 뉴스(2020)",
+    "url": "https://med.stanford.edu/news/all-news/2020/01/human-body-temperature-has-decreased-in-united-states.html"
+   }
+  },
+  {
+   "id": "tv228",
+   "title": "한파주의보는 언제 내려질까?",
+   "answer": "아침 기온이 급히 떨어지거나 -12도 아래가 이어질 때예요",
+   "body": "기상청은 10월부터 4월 사이, 아침 최저기온이 전날보다 10도 이상 떨어져 3도 이하이면서 평년보다 3도 이상 낮을 것으로 보이면 한파주의보를 내려요. 영하 12도 이하가 이틀 이상 이어질 것 같을 때도 마찬가지예요. 떨어지는 폭이 15도 이상이거나 영하 15도 이하가 이틀 이상 이어지면 한파경보가 돼요.",
+   "tags": [
+    "날씨",
+    "한국"
+   ],
+   "level": 2,
+   "source": {
+    "name": "기상청 날씨누리 '한파 특보 기준'",
+    "url": "https://www.weather.go.kr/w/hazard/coldwave/safety-guide.do"
    }
   }
  ]
