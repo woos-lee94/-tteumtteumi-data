@@ -1,249 +1,7 @@
 {
- "updatedAt": "2026-12-14T02:10:00+09:00",
+ "updatedAt": "2026-12-15T02:17:00+09:00",
  "note": "최상 난이도 두뇌 게임. 정답은 글자로 넣지 않고 확인값(h)만 두고, 풀이(x)는 맞힌 사람만 열려요.",
  "items": [
-  {
-   "id": "b261114a1",
-   "date": "2026-11-14",
-   "slot": "am",
-   "n": 1,
-   "kind": "논리",
-   "title": "경계선 지운 도미노",
-   "text": "0~4 가운데 두 수를 적은 도미노가 0-0, 0-1, …, 3-4, 4-4까지 모두 15장 있어요. 같은 짝은 한 장뿐이에요(1-3과 3-1은 같은 도미노).\n15장을 아래 5×6 판에 빈틈없이, 겹치지 않게 깔았어요. 한 장은 가로나 세로로 맞닿은 두 칸을 덮어요. 그런 다음 도미노 경계선을 지우고 칸의 수만 남겼어요.",
-   "grid": [
-    [
-     "1",
-     "0",
-     "0",
-     "4",
-     "4",
-     "3"
-    ],
-    [
-     "1",
-     "4",
-     "3",
-     "0",
-     "0",
-     "3"
-    ],
-    [
-     "1",
-     "4",
-     "0",
-     "3",
-     "2",
-     "4"
-    ],
-    [
-     "2",
-     "4",
-     "1",
-     "3",
-     "2",
-     "2"
-    ],
-    [
-     "3",
-     "1",
-     "2",
-     "2",
-     "0",
-     "1"
-    ]
-   ],
-   "ask": "세로로 놓인 도미노들이 덮은 칸의 수를 모두 더하면 얼마일까요?",
-   "input": "number",
-   "hint": "판 가장자리에서 한 칸이 짝지을 수 있는 이웃이 둘뿐인 곳과, 판 전체에서 놓일 자리가 몇 곳 안 되는 도미노부터 따져 보세요.",
-   "h": "b21f53c0768a4ae654a3ca9efb07d70cb85fb2c3d3587bfa576b1d45852c6858",
-   "x": "59T8UWe2QdiKNnPWiXmlWZ3VtRtTOQZOtALls4oDUV4FkBbIpxM9gnZnsse1c5CJJrizqAgz9lHcj9otW11IQxGucsIdah6A64uJH/l+3kggUa/WkeSNPU0fXx87wWnD8aCLbATlMPwt62Fs2sHYvXMiJuTbS+IbwkLDNhMU85rqKszs4sjlhoCxZc4BJh8PC2fDMvlLB7sNFn66oCr5Q/fJ/3qoaSsKzZ3VZluE3oS7uzxLfDNzV2ol/T0i2P0rxiExqu9seLYneuDE2b9UQODVnWsBZ+N7ea6I9tLgXDUOxHrfaXUkNKdFXzg3kV0IyyTBc1AwClqmQGjt1c7CxZWujYUIiUIEVKU9HpDKpau/+yLb8/E/w9oFu+FQ0lR+2QxilfkJAQI1hVH/fAiVjS43TEORrtiFDjLGbBJM0LybtXg0JHE+s0O1y2LS+CmjD0Edb0ReVOYxSuZn8KsRwS1MRbVP+XEgN24i0kdK4MWav52pVSUIzaLIcHQYluUcmFJn3uYKHzl8uZ9+LjTue2+6aWbzvU4gAK/vUFdX/wvc/RwTYIFKKB0Jv9RslZ1pK6JuhHctMvlbH0IwXJrrIlPB4Ivjlph8oYM+WfKO+D3yD2o4Gz57FC9s+6OLBf+1fWf1QGtyd1HAIhYMMnU7pSZ59KAfyJ3Aq3EqkWm7XcTttl+r4CNsA2znkEdP+9C5OeRcOYKHIZ/Udz8YV0yeTs/4BxiaZhcOPUBCF1WOz0MyIs+fm/nnErsWwqS+sDWkTEcPBlIdROi3jqiM3C1DDFOZjpeeBK/xCfST4DGz",
-   "level": 5
-  },
-  {
-   "id": "b261114a2",
-   "date": "2026-11-14",
-   "slot": "am",
-   "n": 2,
-   "kind": "암호",
-   "title": "자리 곱 한 자리",
-   "text": "영어 낱말을 한 가지 규칙으로 숫자로 바꿨어요. 규칙은 모든 낱말에 똑같이 쓰였고, 글자 하나가 숫자 한 자리가 돼요. 알파벳 순서는 A=1, B=2, …, Z=26이에요.\nBOOK → 2398\nAPPLE → 15337\nLETTER → 316879\nSUMMER → 163779",
-   "ask": "같은 규칙으로 RABBIT을 바꾸면 어떤 수일까요?",
-   "input": "number",
-   "hint": "같은 글자도 자리마다 숫자가 달라요. 글자 값과 그 글자가 몇 번째인지를 함께 셈한 뒤, 결과를 한 자리로 줄이는 방법을 떠올려 보세요.",
-   "h": "f59f16cacb1aa930b695d60a123c027a581a4b7461d768d2010de7fbdd8ce07d",
-   "x": "e168v46N82TcJAnoZkqP3dTf5AzC30/vQm3iFHbQ6eSZlWPZoNKcKekbwi0JBtOcNEJNja/gIHRkY9KMe25q36DfqZNbFM9oTrmUKqVBcJvfol0VmaznGM4v1x94YVJVqBZgf969zm1fCxXF0tY4QedjUMo27fp4qii/VmdECSeLvrVQlSwSDlhq4z3w8gCGzma8Y6CqLt8fzt57969Ox+OS3FgPxW4ij1cATrdTIZAg7dSvBxYk8AUzYhzFjroyPTeP5LM/V66lIfnYmHi2F2Inw4Z6QyENsBR9ej3rH+bFZxocmTQ/e9X0iXlF/PNX06QJJzCW2igNRsBQL9poOm/lrGdim83QiDw+UuTPU4Pcp5KzMN7SIzhpshi1rg==",
-   "level": 5
-  },
-  {
-   "id": "b261114a3",
-   "date": "2026-11-14",
-   "slot": "am",
-   "n": 3,
-   "kind": "참거짓",
-   "title": "세 쌍의 부부",
-   "text": "민준·지호·도윤(남자)과 서연·하은·수아(여자)는 세 쌍의 부부예요. 여섯은 저마다 참말쟁이(참말만 해요)이거나 거짓말쟁이(거짓말만 해요)이고, 어느 부부든 적어도 한 사람은 참말쟁이예요. '짝'은 그 사람의 남편이나 아내예요. 여섯이 한 마디씩 했어요.",
-   "clues": [
-    "민준: 서연의 짝은 참말쟁이예요.",
-    "지호: 하은은 거짓말쟁이예요.",
-    "도윤: 민준의 짝은 거짓말쟁이예요.",
-    "서연: 지호의 짝은 참말쟁이예요.",
-    "하은: 수아의 짝은 참말쟁이예요.",
-    "수아: 우리 부부는 둘 다 참말쟁이예요."
-   ],
-   "ask": "서연·하은·수아의 남편을 이 차례로 적은 것은 어느 것일까요?",
-   "input": "choice",
-   "choices": [
-    "민준·지호·도윤",
-    "지호·도윤·민준",
-    "도윤·민준·지호",
-    "도윤·지호·민준",
-    "민준·도윤·지호"
-   ],
-   "hint": "수아가 거짓말쟁이라면 수아의 짝은 어떤 사람이어야 하는지부터 따져 보세요.",
-   "h": "9189ab74803426d620af680519d5ba71fec61ef11532c3de9a1d3493cd197aad",
-   "x": "v13c/AztHgv1sp9sxm0HAuGzCWmDU5JIqX3iwjKlsIZk09Jq9HEBqAcSZTh8++WKfd8Vl1PTivzt2NdShSipNEXe0ehBGAFm8QaMR5GCo+REh5lYwCtAAzwGsMtq9K9OXBsK9l2sHk8US1KioECdlzdDAnI+6xKmLX985m7kuHtlwsrsHZm9O//+S/Ejpdi5bjgY08fqLNvvb3vFyTyfnyPkd9TQAGyo+RaY0t8Kwqf3ovg+DMuzOgaouzAWUJfbm+qW1ZELtLbbcUWs74T+Y37cP7nBciEG6dWb7BCHgHUaG+rk/HUJdaseQFsk0whwXKQGSryXC48AFQoWvGwPW1as9hSfraO0OHhkAi3UZfyA8uVzfQQqk0/VllKc76PpMhBsZwaE+roasV8dp++NQ4BxroNVOukvt6cBLVBVZ+T0ZzJGs85BHTSkdsAU15gjOb9aAR5Ulz2gOkbDmTTZYcdeTUFDiSzUioYmmJIlQ4ZZoJiJay8u7/6siVSWBqOwyck8TywvaVI4b28R8KqLPvGs5EWfCgfJUGYBGa6wrvHyFsWoQnkFqdfojqpzDr2ylzZFt9jOtcro4Jsro/v+kJvP9ZRJ/k/lu/Zfs8ex1p9xfBZS6fTl/SNz45tGXBxojpEJNTQ+B3n30Ygx+m+F369LxyRQJD4PyjzJ5qwNHEnAm2y8eF0m5twt7zgO/scceF80hieQ1e5lm8TEr8Wznz5yuMsXQDhrpzCPdzoTkxVZWzjvsg9mUvG7p7XYjvO2bijnu3fr/IuYqJZ++WCzqAtbHrOzndk956/BAw34a9YjPURJnW6fZXWEb0B0tR1BRqM5NqPFlTmJbhP1yu3cszvNQCsx7pFXLLOzHleQh9Bq0QOsLUfjxdvddg4ShTLjcrXtZGa6Xu+Ymq0STUNSksmDdiFj0KyJtK5jVMt30QagPQdLLttosyIE027vS93iHy9jFVembC+Po+6cM34Qjt1/1fITeXKmRhNZ6JVWgz2R3fZWifeLuo/Mz1WL9kXWB2V/bvLbQuM0+s/DsLhLpSdr7oyyW0cFws0GCl/WyxqjbrQ2DGIqi4ILRmfAJG5q/kUNYvvniA3UC+HVzMqJwLRfsWpUPNsZSfmJnS4RTeBTqB/K8qkwmndvdoP78sN1mPfT2UtG0bcqNxff2QTL",
-   "level": 5
-  },
-  {
-   "id": "b261114p1",
-   "date": "2026-11-14",
-   "slot": "pm",
-   "n": 1,
-   "kind": "행렬",
-   "title": "머리 수가 만난 칸",
-   "text": "표의 칸마다 수가 하나씩 있어요. 칸의 수는 그 칸이 속한 가로줄 맨 왼쪽의 머리 수와, 세로줄 맨 위의 머리 수 두 개만으로 정해져요. 모든 칸에 똑같은 규칙이 쓰였어요.",
-   "grid": [
-    [
-     "",
-     "6",
-     "9",
-     "16",
-     "30"
-    ],
-    [
-     "14",
-     "21",
-     "126",
-     "56",
-     "105"
-    ],
-    [
-     "36",
-     "6",
-     "4",
-     "36",
-     "30"
-    ],
-    [
-     "40",
-     "60",
-     "360",
-     "?",
-     "12"
-    ]
-   ],
-   "ask": "?에 들어갈 수는 무엇일까요?",
-   "input": "number",
-   "hint": "두 머리 수가 서로 아무것도 나누어 갖지 않는 칸부터 보고, 나머지 칸이 그보다 얼마나 작아졌는지 견줘 보세요.",
-   "h": "e87a34b7411d5b06cbebf8c46f793281cd515c4fb2e219f1f99833491f44ffe4",
-   "x": "au4+KknHTYmE1tuNcUloZDOzbyDxcS6+5nsF6GOF31kRAKeyyPHMUXpNzGavDlz6Pfe1dDX2/sKKbQhwIA/5JtLJH3LiEq0gsvYKUeq7Lk7uyDpwiX/Cw0RF/uLQi+z/i9pc3zM8GKShjJceSueCcqpHADrTBtkaYoyYfR0rQPrBiI2a5OjYTZ8Qd0FKXSVhTZUQQ9RD8oRpzX9DsAfc89GtPge54mqs/eXeEqEmXXMnNBgt/MXg7MpabNz4TycJik5gHhgp6HqPRHdYyYaaq1p8h/4k1o1VddJ5zZTfcpUnaITQEAII+VLfBlZnNC4iJALXxwLsl3kQuP3gm2Fpb/mLh/1/brcbAaZ36GFJyFp1FoI4MIfTdh7b0B648fbBGR9nWXyE6OhvSM4ajAR5B5WZjHxwvnXCxBByH64TOgB1sxGVjQsaSLi6JLgtLGPSUVoEcIK7MleHg98RZ2mZt9l4HqsszkIDcWe4bRF2H8vJA1wY1NNmWlZnJLkRht+xLY8wXdCB4geUh2Jraug7YBxhVmPK3nXUlVcezqe8dLlnpGHemBZajtXHZY67YhymKkJsgXLiqsbySpQJpW3BkgEG",
-   "level": 5
-  },
-  {
-   "id": "b261114p2",
-   "date": "2026-11-14",
-   "slot": "pm",
-   "n": 2,
-   "kind": "참거짓",
-   "title": "OX 시험지의 증언",
-   "text": "다섯 사람이 O·X로 답하는 다섯 문제 시험을 봤어요. 아래 표는 저마다 1~5번 문제에 적은 답이에요. 저마다 참말쟁이(두 마디 모두 참)이거나 거짓말쟁이(두 마디 모두 거짓)예요. '맞힌 문제 수'는 정답과 같게 적은 문제의 개수예요.",
-   "clues": [
-    "민준: 나는 4문제를 맞혔어요. 나는 서연보다 많이 맞혔어요.",
-    "서연: 도윤은 거짓말쟁이예요. 나는 3문제를 맞혔어요.",
-    "지호: 도윤은 거짓말쟁이예요. 나는 2문제를 맞혔어요.",
-    "하은: 다섯이 맞힌 문제 수를 모두 더하면 짝수예요. 나는 2문제를 맞혔어요.",
-    "도윤: 나는 민준보다 많이 맞혔어요. 나는 4문제를 맞혔어요."
-   ],
-   "grid": [
-    [
-     "",
-     "1",
-     "2",
-     "3",
-     "4",
-     "5"
-    ],
-    [
-     "민준",
-     "O",
-     "X",
-     "X",
-     "O",
-     "X"
-    ],
-    [
-     "서연",
-     "X",
-     "X",
-     "X",
-     "O",
-     "O"
-    ],
-    [
-     "지호",
-     "O",
-     "O",
-     "X",
-     "O",
-     "O"
-    ],
-    [
-     "하은",
-     "O",
-     "O",
-     "O",
-     "X",
-     "O"
-    ],
-    [
-     "도윤",
-     "X",
-     "X",
-     "O",
-     "X",
-     "O"
-    ]
-   ],
-   "ask": "정답이 X인 문제의 번호를 작은 것부터 차례로 이어 쓰면 어떤 수일까요?",
-   "input": "number",
-   "hint": "서연과 지호는 똑같은 말을 한 마디씩 했어요. 도윤이 참말쟁이일 때와 거짓말쟁이일 때로 나눠 보세요.",
-   "h": "01dcc0968d8e06bb46b3895f3eea528dd5154b01bf19e7e078f5fc1a2b48e666",
-   "x": "dugHKpbkfrEg9lhw2siVerKo/vEFyBeXM44j9wo/t62M9kJ33nj25PrNob5ypYU758yDAkPYAdtCnI1bi9wN1J6/GM2UvQOFntWAbLQDnO25sD+XEmkK58/sdCgjuUR3T8xaPb8r/v+lIQBeG8K1UQD5/7H0sBSkOHaq8jaKVNw8Tp+2nXOLAc3uJwIK5d82qTrdqe5ydxv/0HCqo1P9gip0tV08dkH9mZIK6jPEYgM/5chsEtYbE6PJ9OIT7No/uOaftumybwGYu7Qogj+LuorafXBanexD3MC0bPRJ+8Y+UcyQaBPtMA3dBcXvkzkCHHx5MyA6k36zqrg0Hz+yfsBQZnpkU4xpKvTNaKWfx0HD3xMUiSjZBgITr3+LRfuWUyfKvVl7qI6JbrXQ4rHkNPXcT+fFJ9SANo8mTV25NscpCkhkRAOk6gQuX+j+E6eA+WUL58CWaxJPNFbJY1PIkzZstoCyJHda6uK1VwA6gFWpYF1k5BrB+qyV9ejJZtcl7k8e5KfmRwGToYBgp/bD8VnOLHQj5sy1tOkpC71oZUuLZY88KJqkHVQdBInyBbABCf6TvPFNj/4RKqPkMNjhMvFUwT2VvVaEbjy8nxybToJ8ECGwiuXN6pBglCirv+J3t6lFbhOYEgSCxeLinUB4xWhjXWmApdtCGRiLuqi4Zpc7NIcktAuyctdSyrcPaWgy0IBD0ulRzeYEXn3xQ+lfrKVNnA5lkmAkHYFioPmRMWIdERnbu0+nNiRAQzcYC92mnaqdfxrGGOR9x1QojxAiVeM41xDMkyAfySuOpN7FLrsWKynBdehE9UBAacpIWSmM+JTsyzQQBLRRJfo2Gqj/7xJQN2AVjKeowSpUaOf608hGdu1htrVvIF7WOPvx5Vp3WvQc1cqODe2bvzEUt4N4VJzyeoOgOCoh6w/hHHsVlnP3d/xNl0kgiXTfZW+aHw3HZOxS8C0bJwkcCixX9XYT5xStgPfC20DcSkXNXFlpofm+w7Pfjn/lu37GmSWm9bhIwA==",
-   "level": 5
-  },
-  {
-   "id": "b261114p3",
-   "date": "2026-11-14",
-   "slot": "pm",
-   "n": 3,
-   "kind": "논리",
-   "title": "반려동물 아파트",
-   "text": "5층짜리 아파트의 1~5층에 민준·서연·지호·하은·도윤이 한 층에 한 사람씩 살아요. 다섯은 강아지·고양이·앵무새·거북·토끼를 한 마리씩 서로 다르게 키워요. 단서에 나오는 사람 이름과 '○○ 주인'이 같은 사람일 수도 있어요. '층 차이'는 큰 층수에서 작은 층수를 뺀 값이에요.",
-   "clues": [
-    "하은은 고양이 주인보다 높은 층에 살아요.",
-    "하은과 토끼 주인의 층 차이는 2보다 커요.",
-    "고양이 주인과 토끼 주인의 층 차이는 2보다 커요.",
-    "민준과 서연의 층수를 더하면 도윤의 층수예요.",
-    "지호와 거북 주인의 층수를 더하면 강아지 주인의 층수예요.",
-    "서연은 앵무새 주인보다 높은 층에 살아요."
-   ],
-   "ask": "민준·서연·지호·하은·도윤이 사는 층수를 이 차례로 이어 쓰면 어떤 다섯 자리 수일까요?",
-   "input": "number",
-   "hint": "차이가 3 이상인 두 층의 쌍은 몇 개 안 돼요. 토끼 주인이 몇 층일 수 있는지부터 두 갈래로 나눠 보세요.",
-   "h": "26f1ed891036faa045c10dd68a57bb24ff003b6551bd4432e2fcbef76a697e20",
-   "x": "o8n062Drj4tbYHim89wNZfB1P+8DWYXY5ItzaxOQMsRGvDqTlfA3pTFRBMwQeblI/u1ol/kf3ZDwKTve7KcA3BKDd/Rn2CgwGKB4xBw5HPtd0OXssKpD0U5Q5yceEG8FcWinqeQrz/yhGz/GPuo1HAHzgLl3PtTOyqa6p4xANNt29d8JR4PVepd5hnSAiLx/B/3J+VIxKQAyZlCcbpOBfXtET0ADwIa5bdzvDvlEH9WSVp9Ii3pANq4+rHypUbGWKTe17r9+4alpfCDOppc9X+QTFdcl7njNsFQvYXVeQc9WCfAMdL2NKOMF7GsbyYQF8ycO42KWwgS6OjTey12ZSBmxxELCWeYdjMUHAD3oTHcSIK6By9s5KhDDVZXYFlw7SaFQIpiZqBH0YIxlLM5/n+22ovTFCQPP6Irj+tZtabDea5IbiKvvaBpQ6z+4wfhsvz+//U4xAvxTXV0SXGU+MSSE7qi588+6O2U9UcAGcGRmdlkypNbRJu+88xVcLxDjmJUjXUNLxB0jSkme89TNv/ErmgP67Vb8GHj7WaroCN21uZi0FP5Sh8XcwhYWVwtdS2E6hmvOw2Q/YAohnr+BhfCtPpb6WOGsVfBerVOZ63iGKn6a2hHkreT6kuYMURziEOC0GwA5whT0l/3euqoCw/jrALA7MOrBgWAqTuKebpZ+obg4iwPgYrlUFohDKc9clAcOtnUrfQBuHmG7R4in1We0KNXLLe6PzRHVV3snHMwMD5InW8Sau4cDt88DrzcX3Hyl1/mRvU+WKcoEOUxlsY/yX8GZbHFheSBpDqkrV3PKj+WyTJYezjvKYhEHwGO7sOr9An//X8l8T17aCT2phxRJK/29Q4kD7v5uLgBxIWbKKt82rJOH/T8unzMgXTdO0xOme5UDHF9y50QfM/sAfXZ3mv0fkltgjOWxZ2EAj3/KTtF0rqBC/X0x+LKJKQ==",
-   "level": 5
-  },
   {
    "id": "b261115a1",
    "date": "2026-11-15",
@@ -5527,6 +5285,135 @@
    "hint": "이웃한 두 수의 차를 뒤 수의 순서와 견줘 보고, 차가 순서보다 작아진 곳에서는 바로 앞의 수를 살펴보세요.",
    "h": "e38cf2bd0a188c717815fa64962f3422c56b342b51959fe40d2c6ace04a0f5a3",
    "x": "LMxy7bRCwR1aMdTvfrjOODFy6yY70KAiwHCv0Lmh1fkRtgPsrMY68pfbr4l28kQJuZ45mMIVeCn3DL2TmVN17T6x659J8jg2BW82KNovi2FvGm5Tj64Lt7CWMrqCNpu7I1Zy7f/2n5EDoC2Bu92zBXfh2WRMTfht+GWWeAQU1Q/E25csq680zfr0jBWHYTwH5Ho3fE91wjcyta1zdei90KVP6NI1mAvlgpm3KQbyvbm07VrA8cj9+VItWegBqrr3IXndvXf2/rLKQAoGn5RBKJWWp0ohkZAjhzSAcXAvDro8RmrmYWN4LRq6Trdoh6RvN/NcwWaFlq5xjCknD0y8kaxlcsl++ecst0aLoldi3pEycFAkU29KMbBEcPeyAnuLh/xE7j9/HKvmkMdgLdYV79O+uirmIBUIRXvQNvkt/bymyjKZfcKhLWR6SZU+gXeWRbLLNR7Tvb1G4qusPhd6sb8qolJiTWDKWNEEjfn8H/q5tUuy5TJ2QP4A6Q90DolfsHFrKigYrRVo+C8v4Z+JQzipm1GK1ZZV4Ul+uVRqx8hFIpFRXyznAbH8xcnWJSAq2IYVvJp7+6ngsYmNRgZ6iK5yQAcTKe13",
+   "level": 5
+  },
+  {
+   "id": "b261216a1",
+   "date": "2026-12-16",
+   "slot": "am",
+   "n": 1,
+   "kind": "암호",
+   "title": "손잡은 글자의 곱",
+   "text": "영어 낱말을 한 가지 규칙으로 수로 바꿨어요. 규칙은 모든 낱말에 똑같이 쓰였어요.\n알파벳 순서는 A=1, B=2, …, Z=26이에요.\nBEAR → 33\nFISH → 377\nLION → 453",
+   "ask": "같은 규칙으로 HORSE를 바꾸면 어떤 수일까요?",
+   "input": "number",
+   "hint": "글자 값을 모두 더하거나 모두 곱하는 것이 아니라, 붙어 있는 글자끼리 짝을 지어 보세요.",
+   "h": "e067de95f0f2731accca2d2b04f39b0f6426fbb0a27ada7a8c13607d33c97d0c",
+   "x": "G1QjbqH5Ol8Yjt4T+QM+sczbTXL+0wItxek3D47EYHwDS3l2/MI5To72EQQszVmUQBD0xiqmLk8OQylAQ0sNGTxaZrE+uFR3MA92DuTBlziKlYP8XUKbHWZevjazFo/lxnPjLGtZ6dHDCuzdZgj2cgpFE+cry6BxZd0BXsvWU/m7hCSadbhq63llcgPHKaAt9oExzojs31kQPS1d+/MDfWBaeCV9KP0MqqYoqm0xUWyecXsPq5UrKXnqVjgcl+Khue/Nc2QgxE90HyQxTGPIk43po/yjM18d22c2As+XCEEdC4j1tMepAP0zxBcmc232kmNucRQrGYLZ/wB0T0JGL+aSr4aIp6a+orqGQFgxF07dihVN00IwUT5yVbXInw50cQ2UFoKpX8wZOyR1Gw==",
+   "level": 5
+  },
+  {
+   "id": "b261216a2",
+   "date": "2026-12-16",
+   "slot": "am",
+   "n": 2,
+   "kind": "논리",
+   "title": "가려진 대진표",
+   "text": "민준·서연·지호·하은·도윤·수아·예준·지우 여덟 명이 토너먼트로 씨름을 했어요. 1회전은 둘씩 4경기, 이긴 4명이 둘씩 준결승 2경기, 이긴 2명이 결승 1경기를 했어요. 비긴 경기는 없고, 지면 바로 떨어져요.\n누가 누구와 맞붙었는지는 알려 주지 않아요.",
+   "clues": [
+    "예준은 도윤보다 많은 경기를 이겼어요.",
+    "수아를 이긴 사람은 나중에 지호에게 졌어요.",
+    "민준과 하은은 맞붙은 적이 있어요.",
+    "지우를 이긴 사람은 준결승에서 졌어요.",
+    "하은을 이긴 사람은 나중에 서연에게 졌어요."
+   ],
+   "ask": "민준·서연·지호·하은·도윤·수아·예준·지우가 이긴 경기 수를 이 차례로 이어 쓴 여덟 자리 수는 무엇일까요?",
+   "input": "number",
+   "hint": "우승자는 3번, 준우승자는 2번, 준결승에서 진 두 사람은 1번 이겨요. \"나중에 졌다\"는 단서는 이긴 사람이 적어도 한 경기를 더 했다는 뜻이에요.",
+   "h": "4d1d1efcc2c8246202b86d3dc9d88beb15f2845b117944cfdc8db92a4aefcc27",
+   "x": "2x3Z4f8MYJnlTqnWsOvwDBxDBKpeZG0yb9y4QYpE6EqvXnD0s/EhW2rPDFzuvjkJoia/TMbTDssywnbpetMcQyfqh07r/WYrGVbQpFOgTDOge/p1hJ2m19MJxS0KT0Q76rc2qfvk3nIk4EKhav18zCJvo1pYLdTInwAuzySrj0BRRUaCfxHnemUR6qydAlr0pRlRjSagEyBdK9LMN9y2CElv6ma0hxYkRq8RseJG5EZdjtU4GQOq9jZHkwCxsoD7As2826jFn+wlFGUfmIuUB/OxNS6DJWTHAwE4WGUJSko6hAJdAgc7jPzBgrXBdyyuKC5Cr+QN3zlk7cDlNj6e3kUPRLPfMQR+jWNda3QvXmxkefG28sUM/fiNs7QWU1RkZFbYNY0eqSNsWwxEhDzhnzDpERA9oCGcAa4TCUoS4lv8m2OEwh2mN47arOABIqJRHj4x9QhrsvFZAKvWsBi/Lev8+EB09YoqYs/82BL9H202L5AZaFqVnAjEeGGDsQQdhWkskgNWxQQIBg3x7pDJHL6iif9+6TJ+y2q47L19Ewx+P0lMzahBjO1fwnQuyvCPIq5VJIUEs24hYSNCYrbyJAS79CVliQ3lsaXbwlqPQuG4slM5z5jf6Dr+nUzT54BE0Ywop1GudQxOoj5NjXUROzZkmeUfD1SLYEMX8icXvLuFVwituy3FKm4qxcCjtBIj7HmeMt8R/yCVftw3VyfG4TtGto+PkQMJ2H8pspHffps98+fj8qeHjAjDmIx0Je3E2qwVulRVLMAXPECuzlXQ71rLd+iRwy4LjcOjW3qnOArfF503jzgxSRMvEZlbWpd1ddto7ZX3o8ThDtKxaiQ+3sNxjSsGJusWCMUYk+kB+XeR+/YUuKy8ZF9dDyLfgLKKpQoEbK2s8E8T8v6JqNr15DQxSzvEpCQ/p01RYTmT2R0/SQ==",
+   "level": 5
+  },
+  {
+   "id": "b261216a3",
+   "date": "2026-12-16",
+   "slot": "am",
+   "n": 3,
+   "kind": "기호",
+   "title": "돌려서 포개기",
+   "text": "칸마다 3×3 작은 판이 있어요. '/'로 나눈 세 묶음이 작은 판의 윗줄·가운데 줄·아랫줄이에요.\n가로줄마다 셋째 칸은 첫째 칸과 둘째 칸으로 만들어요. 만드는 방법은 세 가로줄이 모두 같고, 작은 판을 돌리거나 뒤집는 일과 두 판을 포개어 자리마다 ●·○를 정하는 일이 섞여 있어요.",
+   "grid": [
+    [
+     "○○●/○●●/●●○",
+     "○●○/●●○/●●○",
+     "●●○/○○○/●○●"
+    ],
+    [
+     "○●○/○○○/●○●",
+     "○○●/●○●/○○●",
+     "●○●/●○○/●○●"
+    ],
+    [
+     "●○●/○○●/○●●",
+     "○●●/●●○/●○●",
+     "?"
+    ]
+   ],
+   "ask": "?에 들어갈 것은 무엇일까요?",
+   "input": "choice",
+   "choices": [
+    "○○○/●●●/○○○",
+    "○●○/○●○/○●○",
+    "●○●/●○●/●○●",
+    "●●○/○●○/○●●",
+    "○●●/○●○/●●○"
+   ],
+   "hint": "그대로 포개서는 맞지 않아요. 두 판 가운데 하나만 먼저 움직인 뒤 포개 보세요.",
+   "h": "abe4a5ba313cd89022d34b10df31fb9d37a74eae0a980908f7fac31f88479f4b",
+   "x": "bQ9LC/57WR/+tqaK+T0DYhMbJZTf5LPv1v3hLvfaHMTE/6JLp0OOYiwnXhurIqUmd7i69rxYQd31Zoczw12S5vBDzXru5aXMOj2cQMMq6Ye/A/0FfYJKuKsF1ZoW0jt46pYEFk0KCGql5BaLrred5Q9aS26oDIia3H2uybXwclIdkbvKzTLJ6aooyesikvwreqqsi2MLWXD+4Xc9oTHKTwDisMRFjr1S7aptO3TPn6wZllLy66R2TBVVVCDUcZW8Ja00NFZKAtFclUMvx3pzRf8ECovt8hXwPcJysY4NWr6mNcZoIMtEJgBYy/4SlJ6ha5YovILvdtP8fKMmDmxr52gE1Jt4XzyZz+2M/9nDcWA4M6eFGeDphANsD6135hOPo/K8kIm79NwBhStyUu70hUYArYVf82+Cd0zlWVq/8JSOYxCh55Ng281455Ncg/kRkzVrhxfq7R2/sIjmmjKBJBjkjFfSZdlxtToqLhUdOoFQTs9k6rzTHY/VdsHK+XlOsDHZrKThg+Fapik4A7HC6U5msxTdyJMa4SqZFjdm5AJkAfEtVhLMPIxm/UCG",
+   "level": 5
+  },
+  {
+   "id": "b261216p1",
+   "date": "2026-12-16",
+   "slot": "pm",
+   "n": 1,
+   "kind": "참거짓",
+   "title": "뒤섞인 이름표",
+   "text": "민준·서연·지호·하은·도윤 다섯이 A~E 이름표를 한 장씩 달았어요. 이름표는 아무렇게나 섞여서 글자만 보고는 누가 누구인지 몰라요.\n다섯은 저마다 참말쟁이(두 마디 모두 참)이거나 거짓말쟁이(두 마디 모두 거짓)예요. 말 속의 A~E는 그 이름표를 단 사람이고, 이름은 진짜 그 이름인 사람이에요.",
+   "clues": [
+    "A: \"도윤은 거짓말쟁이예요. 서연은 참말쟁이예요.\"",
+    "B: \"A는 거짓말쟁이예요. 참말쟁이는 모두 2명이에요.\"",
+    "C: \"D는 하은이에요. A는 지호예요.\"",
+    "D: \"E는 도윤이에요. B는 도윤이 아니에요.\"",
+    "E: \"B는 거짓말쟁이예요. C는 민준이에요.\""
+   ],
+   "ask": "A~E를 단 사람의 번호(민준 1, 서연 2, 지호 3, 하은 4, 도윤 5)를 A부터 차례로 이어 쓴 다섯 자리 수는 무엇일까요?",
+   "input": "number",
+   "hint": "먼저 이름표 글자로만 서로를 가리키는 말들로 A·B·E가 어떤 사이인지 묶고, 참말쟁이 수에 대한 말로 경우를 나눠 보세요.",
+   "h": "fd4561ef83582bc8a108278cd1504a4acceb13af752da71e5174463e9471bfa4",
+   "x": "hI8nhm5QFIeMk1CLpzfNTE+E2scy3Q+twVuJDcQPcsroRSJvIEEfKk8C/UcKjJLyVYk8JwRxRB7Uve84jhfwNwJSOTLityGHIYTX87lstlCLTq/VZueClE+vrAYZ1fnityjU0TkIfwb0UDqBgZY00MoqpWkgIryd07Mah5xJKLUsyWiRedSY+WeJUwYqUAqor8oh0qmE/Gv5xtaNv/Ty6371qEoIU3ZJ9eLMqQkgpyc9kKMSc2n1m8AyoA7K5bgUdaaTl6HTg8rlzUB8Wa/VT3iEha3SkBxAc5h/646hT8bHi6r4O49AfMI5Q6goTksLQmWhtKO93QNQhSGMjNGVGwf/x0CNKrmgsCFBRjyakLWZrdOtz4ZGggp+gSD40jYAkXbEneL9Br6zslcpeERwZJnNWaGRVdJwut1xtYJ4GScH6uUbGBRx/n4zVfQTr5IGcdu5T1sQgqCPQT23sYqF7Q+woHJGyqpWhgOSiFQkyfofjFj1xtph7pyv9AuAe8Jp+qmncml2cyu871demR9ELP9b+Qb1+Ro2f5tHYzl0hx+nil96mjutWuV4eT3yNHh26j3i0sLS6Wlw15lQZMrmTs6AlPBSBKpNOK1kAweXEe8r6XvXwZ4QgJ9EaFpYnjx10AN7iu4iVpvvTT/edHfkE3oZoWPPe2QwQzjVvhEDK+Usdo5t5orZ+g==",
+   "level": 5
+  },
+  {
+   "id": "b261216p2",
+   "date": "2026-12-16",
+   "slot": "pm",
+   "n": 2,
+   "kind": "수리",
+   "title": "한 개 세 개 네 개",
+   "text": "돌 N개를 쌓아 두고 민준과 서연이 번갈아 가져가요. 민준이 먼저 해요.\n자기 차례에는 돌을 꼭 1개나 3개나 4개 가져가야 하고(남은 돌보다 많이는 못 가져가요), 마지막 돌을 가져가는 사람이 이겨요.\n두 사람 모두 이기려고 가장 잘하는 수만 둬요.",
+   "ask": "N이 1부터 100까지일 때, 서연이 반드시 이기는 N은 모두 몇 가지일까요?",
+   "input": "number",
+   "unit": "가지",
+   "hint": "돌이 적을 때부터 '이 수가 남으면 차례인 사람이 지는가'를 차례로 따져 반복을 찾아보세요.",
+   "h": "c4b6862976e2045a4c07da3c2e25dcf6f4de12228c597793695f5c0bb2e7ed3d",
+   "x": "c9Ng6dGJiczuaBbfhqG9ZsFlUeSmdY9pFHC2GSBbWstzyYa9n76yCpScXpbTxC7c+slA24zXhAXqcTP1t4O7yftd9KezJjqmiEwE7cvzx2ij8hbMro+6RX2bKjmCsLuujoJ4rgGh2EbTp4N+S424ArodE3cfWNIFUfnShqzZzWovZmcvQxIGwaIYTnf6EVMZpPgMoiesU7o9rtXX95Y9MM2JbQguz1z9A4azj2+gl7RlaS2K9RTWb2RT6w107UiTT97gemOakLGucp0K7NMpRztd/+0/hk8JRHtx1Pl5WRVd6fmndI81jbyecfIizhjCecBnwYlSI2EYOSfpwOXzFkW+cZduXJnLDIzd4Xs8+vCIXzRaVqI5FW1GL++hB23NUPdDTOhvnaE2cbLqOx6cSVrjKTCYwd7JYvZBfepFP3qtR9+6ZAY6T211IvA4o0oJv3QPVFMBa9KJEXYWRYQAP4PQ8ettDZdDq7wNQ79RK+Wz3NUQe1w7vkna16LFVTCVM2Rl+ucUDypfu2Yee1QoBvYRJ0jYfXCqurHUvDcY8YL1cpPh3+ryb/q0b/ljk+jUG+kbFAkPqh5x7XeHyPlgwKcnJUd9QNfxtfLJv373TcyL80XMQvtH+RL+R6jxkqC9pqnX5Ad59qdmyAuLXWu4G/mckxNYFq4hlXPl7GupMw==",
+   "level": 5
+  },
+  {
+   "id": "b261216p3",
+   "date": "2026-12-16",
+   "slot": "pm",
+   "n": 3,
+   "kind": "암호",
+   "title": "앞뒤로 번갈아 뽑기",
+   "text": "영어 낱말을 한 가지 규칙으로 바꿨어요. 규칙은 모든 낱말에 똑같이 쓰였고, 바꾼 결과도 글자 수가 같아요.\n알파벳은 A, B, …, Z 차례이고, Z 다음은 다시 A로, A 앞은 Z로 이어져요.\nTIGER → UQJDH\nMONKEY → NXPDOJ\nPENGUIN → QMFHOTH",
+   "ask": "같은 규칙으로 KANGAROO를 바꾸면 무엇일까요?",
+   "input": "text",
+   "hint": "바꾼 결과의 첫 글자와 둘째 글자가 원래 낱말의 어디에서 왔는지 찾아보세요.",
+   "h": "e15eaa6ae509efec9d710af9ad45cc4a342c34f1062c529dd6149363a6cac06f",
+   "x": "rJ1H44LLcV9JSp59ldBVzmsAlGA2crPdReXBP629cBZOla2Os0797gyQqT2o3PTlJa/0OC1ucrOcFF/ohcQXtVeLuff+Al2jx92/ooD0rwb5HjjURmtKHBoGJL1b4xMJcRn5ZOC/Y2+oa2NGj+JWu4YuwyT5n5K1sKBRcNmVS775gSabzE7C9znLzeXQRb7rdmUqAAEEs1q9u7R1aqDl3SB2SPSlBpO+NYTkiEV1nAZ5DPk1PphB2YmvnIF4B0VC0uGZ3/GDbCYNKSHxkYfDc6yeeQJlpoHcgTDTizNn9oJyhKQ98tHRntqaUb2fR5R+cW2oSD5wxYc35oNqgEViYe/ejluEpo75SCGqxGsm0agpt053XE3DBrKGdKfcdVHSokhlaCJ0jYrAsINeKrlI5yL3YDUdz8Eg7vxFBhh5IhuMhsV8q73Pv5XptDj56JlL+63diiC+RRBCUgdztGc02Li4+roEbu4RpqwDCsT+/tiCuMsYba/sdayb/nYKd/z6qUF1eGEkzM8dbfQaHrzBUV+NcA==",
    "level": 5
   }
  ]
