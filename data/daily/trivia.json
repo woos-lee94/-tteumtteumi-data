@@ -1,7 +1,7 @@
 {
  "category": "trivia",
  "label": "오늘의 상식",
- "updatedAt": "2026-12-15T04:49:00+09:00",
+ "updatedAt": "2026-12-17T04:38:00+09:00",
  "items": [
   {
    "id": "tv01",
@@ -3436,6 +3436,66 @@
    "source": {
     "name": "기상청 날씨누리 '한파 특보 기준'",
     "url": "https://www.weather.go.kr/w/hazard/coldwave/safety-guide.do"
+   }
+  },
+  {
+   "id": "tv229",
+   "title": "휴대폰, 다 쓰고 충전해야 오래갈까?",
+   "answer": "아니에요, 요즘 리튬 이온 배터리는 수시로 충전해도 돼요",
+   "body": "옛 니켈 카드뮴 전지는 덜 쓴 채 충전하면 용량이 줄어드는 '메모리 효과'가 있어서 다 쓰고 충전하라는 말이 생겼어요. 요즘 휴대폰의 리튬 이온 배터리는 그런 현상이 없어서, 애플도 100% 방전될 때까지 기다릴 필요가 없다고 안내해요. 오히려 0%까지 바닥내는 일이 잦으면 배터리가 더 빨리 늙어요.",
+   "tags": [
+    "IT",
+    "물건"
+   ],
+   "level": 1,
+   "source": {
+    "name": "Apple '리튬 이온 배터리' 안내",
+    "url": "https://www.apple.com/kr/batteries/why-lithium-ion/"
+   }
+  },
+  {
+   "id": "tv230",
+   "title": "운동 다음 날 근육통은 젖산 탓일까?",
+   "answer": "아니에요, 근육에 생긴 아주 작은 상처 때문으로 봐요",
+   "body": "젖산은 운동이 끝나고 한 시간쯤이면 원래 수준으로 돌아와서, 하루 이틀 뒤에 오는 통증을 설명하기 어려워요. 지금은 근육이 늘어나면서 힘을 쓸 때, 예를 들어 산이나 계단을 내려올 때 근섬유에 생긴 미세한 손상과 그 회복 과정을 원인으로 꼽아요. 통증은 보통 24~72시간 뒤 가장 심하고 일주일 안에 사라져요.",
+   "tags": [
+    "몸",
+    "과학"
+   ],
+   "level": 2,
+   "source": {
+    "name": "Wikipedia 'Delayed onset muscle soreness'",
+    "url": "https://en.wikipedia.org/wiki/Delayed_onset_muscle_soreness"
+   }
+  },
+  {
+   "id": "tv231",
+   "title": "촛불은 왜 위로 길쭉하게 탈까?",
+   "answer": "데워진 공기가 위로 오르며 불꽃을 끌어 올려서예요",
+   "body": "불꽃 둘레 공기는 뜨거워져 가벼워지면 위로 올라가고, 아래에서는 찬 공기가 들어와요. 이 흐름이 불꽃을 물방울 모양으로 늘이고 그을음을 끝으로 날라 노랗게 빛나게 해요. 무게를 거의 느끼지 못하는 우주 정거장에서는 이런 흐름이 없어서 촛불이 둥글고 파랗게 타요.",
+   "tags": [
+    "과학",
+    "우주"
+   ],
+   "level": 2,
+   "source": {
+    "name": "NASA 'Candle Flame – 1g vs Microgravity'",
+    "url": "https://www.nasa.gov/image-article/candle-flame-1g-vs-microgravity/"
+   }
+  },
+  {
+   "id": "tv232",
+   "title": "고라니 수컷은 뿔이 있을까?",
+   "answer": "아니에요, 뿔 대신 입 밖으로 나온 긴 송곳니가 있어요",
+   "body": "고라니는 사슴 무리인데도 노루나 사슴과 달리 뿔이 없어요. 대신 수컷은 윗송곳니가 6cm 안팎까지 자라 주둥이 밖으로 삐져나오고, 다른 수컷과 싸울 때 이 송곳니를 써요. 우리나라에선 흔하지만 원래 한반도와 중국에만 살고, 세계자연보전연맹은 취약종으로 분류해요.",
+   "tags": [
+    "동물",
+    "한국"
+   ],
+   "level": 1,
+   "source": {
+    "name": "한국민족문화대백과사전 '고라니'",
+    "url": "https://encykorea.aks.ac.kr/Article/E0003412"
    }
   }
  ]

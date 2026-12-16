@@ -1,7 +1,7 @@
 {
  "category": "origin",
  "label": "알고 보면 유래",
- "updatedAt": "2026-12-15T04:49:00+09:00",
+ "updatedAt": "2026-12-17T04:38:00+09:00",
  "items": [
   {
    "id": "or01",
@@ -3845,6 +3845,90 @@
    "source": {
     "name": "표준국어대사전 '야단법석'",
     "url": "https://kdict.korean.go.kr/standard/search/searchResult.do?searchKeyword=%EC%95%BC%EB%8B%A8%EB%B2%95%EC%84%9D"
+   }
+  },
+  {
+   "id": "or228",
+   "title": "'보너스'는 원래 무슨 뜻일까?",
+   "answer": "라틴어로 '좋은'이라는 뜻이에요",
+   "body": "보너스(bonus)는 '좋은'을 뜻하는 라틴어 bonus에서 왔어요. 영어에서는 1750년대부터 받기로 한 몫 말고 덤으로 더 주는 것이라는 뜻으로 쓰였어요. 우리는 정해진 월급 밖에 더 주는 상여금을 흔히 보너스라 부르고, 게임의 추가 점수처럼 '덤'이라는 뜻으로도 써요.",
+   "kind": "말",
+   "reliability": "정설",
+   "tags": [
+    "외래어",
+    "말"
+   ],
+   "level": 1,
+   "source": {
+    "name": "Merriam-Webster 'bonus'",
+    "url": "https://www.merriam-webster.com/dictionary/bonus"
+   }
+  },
+  {
+   "id": "or229",
+   "title": "'설빔'의 '빔'은 무슨 뜻일까?",
+   "answer": "명절이나 잔치 때 새 옷을 차려입는 일이에요",
+   "body": "표준국어대사전은 '빔'을 명절이나 잔치 때 새 옷을 차려입음, 또는 그 옷이라고 풀어요. 그래서 설에 장만해 입는 옷과 신발은 '설빔', 추석에 입으면 '추석빔'이에요. '빔'은 꾸민다는 뜻의 옛말 '빗다'에서 나온 '비음'이 줄어든 말로 보는 풀이가 널리 알려져 있어요.",
+   "kind": "말",
+   "reliability": "유력한 설",
+   "tags": [
+    "말",
+    "명절"
+   ],
+   "level": 1,
+   "source": {
+    "name": "표준국어대사전 '빔'",
+    "url": "https://kdict.korean.go.kr/standard/search/searchResult.do?searchKeyword=%EB%B9%94"
+   }
+  },
+  {
+   "id": "or230",
+   "title": "'주먹구구'는 무슨 구구일까?",
+   "answer": "손가락을 꼽아 가며 하는 셈을 말해요",
+   "body": "주먹구구는 '주먹'에 곱셈 외우기인 '구구(九九)'가 붙은 말로, 표준국어대사전은 손가락으로 꼽아서 하는 셈이라고 풀어요. 손가락으로 대충 헤아리면 틀리기 쉽잖아요. 그래서 지금은 꼼꼼한 계획 없이 어림짐작으로 일을 처리하는 것을 '주먹구구식'이라고 해요.",
+   "kind": "말",
+   "reliability": "정설",
+   "tags": [
+    "말"
+   ],
+   "level": 1,
+   "source": {
+    "name": "표준국어대사전 '주먹구구'",
+    "url": "https://kdict.korean.go.kr/standard/search/searchResult.do?searchKeyword=%EC%A3%BC%EB%A8%B9%EA%B5%AC%EA%B5%AC"
+   }
+  },
+  {
+   "id": "or231",
+   "title": "'징크스'는 새 이름에서 왔다?",
+   "answer": "네, 마법에 쓰던 새 '개미잡이'에서 왔다고 봐요",
+   "body": "고대 그리스에서는 목을 뱀처럼 비트는 새 개미잡이를 iynx라 부르며 주문을 걸 때 썼어요. 이 말이 '주문'이라는 뜻으로 영어에 들어왔고, 20세기 초 미국 야구판에서 불운을 부르는 것이라는 뜻의 jinx로 널리 퍼졌어요. 다만 메리엄웹스터 사전도 '아마도'라고 덧붙일 만큼 아주 확실하진 않아요.",
+   "kind": "말",
+   "reliability": "유력한 설",
+   "tags": [
+    "외래어",
+    "말"
+   ],
+   "level": 2,
+   "source": {
+    "name": "Merriam-Webster 'jinx'",
+    "url": "https://www.merriam-webster.com/dictionary/jinx"
+   }
+  },
+  {
+   "id": "or232",
+   "title": "'마스코트'는 원래 마녀였다?",
+   "answer": "네, 프랑스 남부 말로 '마녀'를 뜻한 masco에서 왔어요",
+   "body": "프랑스 남부 오크어에서 masco는 '마녀'를 뜻했고, 여기서 행운을 불러오는 부적이나 사람을 뜻하는 mascotte가 나왔어요. 이 말은 1880년 12월 파리에서 막을 올린 오드랑의 오페레타 〈라 마스코트〉가 크게 성공하면서 널리 퍼졌어요. 그래서 지금도 팀이나 행사의 행운을 비는 상징을 마스코트라 불러요.",
+   "kind": "말",
+   "reliability": "정설",
+   "tags": [
+    "외래어",
+    "말"
+   ],
+   "level": 2,
+   "source": {
+    "name": "Merriam-Webster 'mascot'",
+    "url": "https://www.merriam-webster.com/dictionary/mascot"
    }
   }
  ]
