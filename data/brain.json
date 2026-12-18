@@ -1,154 +1,7 @@
 {
- "updatedAt": "2026-12-18T02:42:00+09:00",
+ "updatedAt": "2026-12-19T02:12:00+09:00",
  "note": "최상 난이도 두뇌 게임. 정답은 글자로 넣지 않고 확인값(h)만 두고, 풀이(x)는 맞힌 사람만 열려요.",
  "items": [
-  {
-   "id": "b261118a1",
-   "date": "2026-11-18",
-   "slot": "am",
-   "n": 1,
-   "kind": "기호",
-   "title": "로봇의 산책",
-   "text": "칸마다 로봇에게 주는 명령이 왼쪽부터 차례로 적혀 있어요. ●는 보고 있는 쪽으로 한 칸 가기, ◁는 제자리에서 왼쪽으로 90도 돌기, ▷는 제자리에서 오른쪽으로 90도 돌기예요.\n가로줄은 왼쪽 칸부터, 세로줄은 위 칸부터 세 칸의 명령을 이어서 해요(줄마다 새로 출발해요). 가로줄 셋은 같은 규칙을, 세로줄 셋도 같은 규칙을 따르는데, 가로줄의 규칙과 세로줄의 규칙은 서로 달라요.",
-   "grid": [
-    [
-     "◁●●",
-     "◁◁●▷●◁",
-     "●◁●▷"
-    ],
-    [
-     "●●◁◁●",
-     "◁●●◁●◁",
-     "●●◁●●"
-    ],
-    [
-     "●▷▷●▷",
-     "●◁●◁◁",
-     "?"
-    ]
-   ],
-   "ask": "?에 들어갈 것은 무엇일까요?",
-   "input": "choice",
-   "choices": [
-    "▷●◁●▷▷",
-    "▷●▷●◁",
-    "●◁●▷▷",
-    "▷●◁●",
-    "▷●◁●▷"
-   ],
-   "hint": "모눈종이에 로봇이 지나간 길을 그려 보세요.",
-   "h": "c32eb9ba09eef0f461371829978df40ba7de7eca13e96f7ce3bc6dea01f913c7",
-   "x": "lLdjwkxnumHvp1oTLslb87gtEA+98GddZbTTO4jFHYsxJSJ3N8yCbm9SvM7jX6LGBfH6RHuAz8hQuvf0uoF79+1sYYGrvs4wd6UKZktzdZ42N61MtvngfPDXRCz61ynpvZo0ufKHIbYowRSrJkqgLErBlSfGD2X/TRwhSJTSxQ+VTXLjm4N98ZXIZhxC4s/x4vCvCOJmulQQTSNPQDtBvKjfw7cCYhi1oUjVjsHn813G2dUZto1je7DtfLp/N62dLdokea5HzfOGGc3S5x80f3A+n6vEJHhdtPrDT/N2H00Owp+mnYperXllDdKCmn4UXGh2d1klL5xhzdFLYjIa5pZIo94VBlEgsjBI2RcNCBik0cCpiDIm/d6MlbIW9/5P4+LwAKMhGsMMBDCwxx/9Zsy3E20QKJFhYNA9ujogfq4ABMAwxTl462hmqOnvHU58hay1ABKwSUSipoQVj4SxhXMLw49QnuKC+4S6NkU/fLbuVgB/hOuXoAWPUSkMZkSkpxHH+ip7X2v0ifg+27cJ/mW0zqf6XEMsytrb42NjCqr7ZomJ5Jd5YWoa5X+8UvMjOR1Yzv4QLwz0/e5s5kRV3KCOiPvwB/ypME5djrw=",
-   "level": 5
-  },
-  {
-   "id": "b261118a2",
-   "date": "2026-11-18",
-   "slot": "am",
-   "n": 2,
-   "kind": "논리",
-   "title": "같은 등수 없는 세 경주",
-   "text": "민준·서연·지호·하은·도윤 다섯이 달리기를 세 번 했어요. 경주마다 1등부터 5등까지 같은 등수는 없어요. 그런데 세 경주를 통틀어 같은 등수를 두 번 이상 한 사람은 아무도 없었어요.",
-   "clues": [
-    "서연은 세 경주 모두 도윤보다 먼저 들어왔어요.",
-    "서연은 세 경주 가운데 딱 두 번 지호보다 먼저 들어왔어요.",
-    "지호의 등수는 경주마다 앞 경주보다 좋아졌어요.",
-    "민준의 등수도 경주마다 앞 경주보다 좋아졌어요.",
-    "민준의 세 등수를 더하면 8이에요.",
-    "둘째 경주에서 민준은 하은 바로 다음 등수로 들어왔어요."
-   ],
-   "ask": "하은의 첫째·둘째·셋째 경주 등수를 차례로 이어 쓰면 어떤 세 자리 수일까요?",
-   "input": "number",
-   "hint": "민준의 등수가 될 수 있는 경우는 둘뿐이에요. 같은 등수를 두 번 할 수 없다는 조건을 지호에게도 함께 써 보세요.",
-   "h": "f0cdd4d371cc9c2201e3e78a7c7ebc0da0f59bf9b586a21e2821a142d7330ba9",
-   "x": "CyXLoRFxot70CAE+XB6JZsKNz2U/jfNXFNR8+r7puSOy9CLbBCWPMhIh0sn8385y72HdxmS/di/js++BbcU4Yi8hVvviLxPOUy0SMn+3Cp/nDSe4XKYHiIRkHE45xkozkPNwcsFrGUD4Vp4KX8L/ESAmJwSiHjhvg+u00/tazPZ50vJQU1o5Q6AX8+w4Vw5hqdhY6/W/Oc5pVXXACc9/8DNqCDz6ZG6+acYpE+xFZSEWbWXiNxLDh+j4bwrb0SLth3TyGerNfinN8vRJ5jMTrqqGfzTNkm5r/phU7xcpgmaz1IxfLUTHyI3BMbUl+W0zr3BT7blvSr8aAbdCfDYa2JbMtdTY23sRZazccOM0bxXG+gXeLaSYQcmbxSFl5at0zeRn39H/dMSklmB2zRqojZtcd5Shhk9Z2t04Irnf4EJ3tKrPqGtxkjdrDb85nIATYA8ujyv2sw15R07a3kbNMH+beIEV3YV6SmX2z0TeOd1h1jPMuuYKd38EYOTDvnInxv+rY0Qm+DO2kb3nXYpu9NiVWAINS7KY509d5R9qeec8UR7Ut9nFNxVHZLsk8g0wBFAvnIbqi8CE8Fpq3he6PL8AjV6QK5vYshFPMihLLX9Of3gGw4SmhAqs1WIJjId6bXErWyP9U3WwF+mrUAfjEGnlALNjoC9AGvgLmqcDZDhKqvdlK6ovvK4vIXho7eXaGXt0vE6/ZVBcFmVtgk8b+S+7bVLbfhLv6XxkFPWIXpAeONzsNzd5xf2enk9GZJC8A+rf9Gof5BdSQ+jgmG/+zOG/ysYHicTQq+byHEWlNwMOcF3s7BKbVNdLM71tISP4mcC380XwDnBlp99uKxCFqrYDpisZutgSaliH8IsTC3P+CGcu+ni43T92CGf5TaXfCQnJu31VxAxF4vCMgZ3P52RjHyC4vY5c",
-   "level": 5
-  },
-  {
-   "id": "b261118a3",
-   "date": "2026-11-18",
-   "slot": "am",
-   "n": 3,
-   "kind": "수리",
-   "title": "대각선이 지난 칸",
-   "text": "가로와 세로가 모두 자연수 cm인 직사각형 모눈종이가 있어요. 모눈 한 칸은 1cm×1cm 정사각형이에요.\n한 꼭짓점에서 맞은편 꼭짓점까지 곧은 대각선을 그었더니, 선이 칸 안쪽을 지나간 칸이 24개, 지나가지 않은 칸이 192개였어요.\n(선이 칸의 꼭짓점에만 닿고 지나간 칸은 '지나가지 않은 칸'으로 쳐요.)",
-   "ask": "직사각형의 긴 변은 몇 cm일까요?",
-   "input": "number",
-   "unit": "cm",
-   "hint": "가로 a, 세로 b일 때 대각선이 새 칸으로 들어가는 때는 세로선이나 가로선을 넘을 때예요. 두 선을 한꺼번에 넘는 곳(모눈 꼭짓점)이 몇 번인지도 따져 보세요.",
-   "h": "19e74af54b97a3b8fbd83d8a3645dc53a962f0032929437b2d336aaaeec7f5ae",
-   "x": "0iMZA2lr4xTmqGaayQnAGawsmF3Z06S5hpuL+4KaHdklQwehvuAMvQ6MOHuph1Wb63P/p9LQYs/aF1VpUG6O8TnDu1z+q7nKTGSj9GvnE+PHAA414+igmX0XLARjLHVzGN9Z1iAFS0FrXqASooeeYItwWwlb/qSWs9yfbMPM6sQrlQFLMGZIdekNg4KcdvpAY+6nfg3sXBU9o1kitDmshxZ1AmL+iEGRR+LBvBn87+zGjkLtcnd/o7USJjhZ5P39DGta6+LmYVhzdxIFZDzTZjKibkV39RFl8rGY7BgCzUmjFYSL/CG7OY/qJtZ+C56BHR9sw+6xVAYUOKGl7Gt4sFrHw8MyMa52NnD3c0HiusEUmI+0q+t6FdcF2diusnbQnfVG3lhok/BC0w86rsaPJa+3/++GEgEB/7LCjiE00LBLwkxs7LW/YShNmnDaBc6zffRc1POYuwIjNftSK3mQSLNlamQm28sM4NSsocuGphQGA75kXLCdoDTp4tEeH6SO0QpwNzmFZKovKJnODDRTlV6/3icURiZ0wFH0b9CdAVJEeBPvcx6eYK+/nxeyQL1DXl7x+L6E9WHmoBElxRPUiQxZdTu1Nza3Aki6C5UpqzwibDw/C2E=",
-   "level": 5
-  },
-  {
-   "id": "b261118p1",
-   "date": "2026-11-18",
-   "slot": "pm",
-   "n": 1,
-   "kind": "참거짓",
-   "title": "카드 다섯 장의 말",
-   "text": "민준·서연·지호·하은·도윤이 1~5가 적힌 카드를 한 장씩 나눠 가졌고, 서로의 카드를 모두 알아요. 저마다 참말쟁이(두 마디 모두 참)이거나 거짓말쟁이(두 마디 모두 거짓)예요.",
-   "clues": [
-    "민준: 하은은 거짓말쟁이예요. 하은과 도윤의 카드를 더하면 6이에요.",
-    "서연: 지호보다 큰 카드를 가진 사람 가운데 거짓말쟁이는 세 명이에요. 내 카드는 지호 카드보다 커요.",
-    "지호: 서연의 카드는 홀수예요. 내 카드는 서연 카드보다 커요.",
-    "하은: 민준보다 큰 카드를 가진 사람 가운데 거짓말쟁이는 두 명이에요. 지호와 내 카드를 더하면 9예요.",
-    "도윤: 지호와 내 카드는 1 차이예요. 서연의 카드는 짝수예요."
-   ],
-   "ask": "민준·서연·지호·하은·도윤의 카드 수를 차례로 이어 쓰면 어떤 다섯 자리 수일까요?",
-   "input": "number",
-   "hint": "서로 정반대를 말한 두 사람을 먼저 찾으면, 둘 가운데 누가 참말쟁이인지에 따라 경우가 둘로 나뉘어요.",
-   "h": "12e96f2ed6a1df08798267e4ba6709c66d78842bfca09ce88780a04f5f5dcf02",
-   "x": "QhKQfMzmyUAe2aryIfruC7gLqCdc7QgpJn/NbOTmLW2SEsZQSVT8D544EgyWr8mgkc7OF4kbLXdv3zY6bw5bQee8Rmr2xgasAv3Jak2F1GS30Pyu/9n06YWnCBBMz2dg5e6+VZ+k+1s3hk3eBw8JGQhPfdvS2TEcrE9uZW4AEJ6+Qqgja9A4kgftHyuC2Z2CAwqxNBvQt49ugY9/YmwVAgceWX4+0P2BvSa4KWdT3szYeNpEVYSF6+QNU+IxPQ5OXA+xJD0JAL1QfmqkCcRc6rK/hMsOHectJ9XgXzi0iw0oDAnaDUk5KPbVG0yOy4Ct5yB+LKNuhu3XMKWlGqp+V7Sl1O0me5ORF8NM8qPvQjK6ghuByBeB8SJ2yso083RPXFpywRzSnh/hcXGd7o+/AU2gC8ItZRqdef8sEgKNatRPBsuj/OKEk0KSbT32aKKVVxEfCiKGAu8Xt7Ia9H/vnIcVqIaDSiNdKAHGF/Z9wKw4Dt4u/HE6TZucPKDVsBUw3mKHeaFfZTszOTEoowcRmwxGygX5+TJMO0mmkhnUvv9KPKQXwx90oDEgVCB0UHVTzqNL6mSIfaEXzp4I+FrC76IuSZo3A3dRF4HBDRe2jIJO73gEH1mwGjFDbSw20FM6PcK0daxcN4LzcJk0te8HSIeQ7E3ifvnIw7kZbwxx+8Ogd+eCYX2cDNPqwbFYBRk4pfbGwqOF5HLtAWgsd75aIuy+WaSJrb1dn0r9T8UI9kBsEVJEdrMNfYoLQx4UIlXxe80HJjcbI/BUSYTLL3VwABcLXsxk1l54GRwHMkzKUnRhgFBkWSLDpd6mKPl/WtgJ1unyeYS+W9noTgdskBVtTIg/lQ7Ue/nNcYVvMoqR2v5uA31eGdPcHRa+4AfWA5BkZv4kzIQhkgw7BurnwAReq+hKfhpitS/SNjDysBrn",
-   "level": 5
-  },
-  {
-   "id": "b261118p2",
-   "date": "2026-11-18",
-   "slot": "pm",
-   "n": 2,
-   "kind": "행렬",
-   "title": "아홉 숫자의 교차로",
-   "text": "3×3 칸에 1부터 9까지 숫자를 한 번씩 넣었어요.\n· 가로줄을 왼쪽부터 읽은 세 자리 수: 윗줄 + 가운데 줄 = 아랫줄\n· 세로줄을 위부터 읽은 세 자리 수: 왼쪽 줄 + 가운데 줄 = 오른쪽 줄\n4 말고는 모두 가렸어요(□).",
-   "grid": [
-    [
-     "□",
-     "4",
-     "□"
-    ],
-    [
-     "□",
-     "□",
-     "□"
-    ],
-    [
-     "?",
-     "?",
-     "?"
-    ]
-   ],
-   "ask": "맨 아랫줄(?)을 왼쪽부터 읽은 세 자리 수는 무엇일까요?",
-   "input": "number",
-   "hint": "두 덧셈에서 받아올림이 몇 번 생길 수 있는지부터 따져 보세요.",
-   "h": "7d4d17fb7235aa62bf95fcd5a4afa5c3f6c641189628d8564fea8ddd55eebc62",
-   "x": "Zan3iqKCKdWKzkH82OGDGSoNVy/J081Fk03J/rZJpv5QYCgVuaeZU5lmSNWBWKX2De/xuOSjXnKCNQxEpNFRXBFk45NXwPEN0OohNUt10L61ln6dNobU2XBxWma/lM7UsWyiJqF71/aYnkIYKviTrEZ37yu2aHN5wINKuIe4HvexrOJyaRVL7Dal4Q2v2ArIhJWPsBjyYkusvZwDQsvwDPy/ZpzRxZ4mj8fJplxAiBRvmUII05PW17+BVeA74g9QeS+qpEf+jkdnOABd8Cj75SEBbay9rn+RxE21wDuCGUCqgljDNnJTPHFQECCGa08tCW1Vf1wR2scFs03MRs0XOt02S66nviTyNV9rbOaLoC13dDttsV8L2GfH/x/UxTglmkn4UEaUbYtpCqL1bkpxpTtXfY2JJdCr4uVK8YYEGRDmtG5UmW3GieXhENnAPHdn2AHZ0LoOL9lOBfwVMEYmlpHxdE4ECW9AKC2Icn6A7EdaatpLV8B0Ug8jOkhec4vCBqoc78FrHOqfJfQlb8wKogtSJtWXsQ/i+W4hj/o2oAbhVDRMqbp76cVq97pMBfA6O4lVwX+cDo2iTfBqomicsXI/qbXBCirvYpWsTBKx4obFFwR91inQs4h699tTrSJV4slegSj3XOhMtSFvvdaC8yTsBg6CPFzXDOtM6N+7Y9M+uw==",
-   "level": 5
-  },
-  {
-   "id": "b261118p3",
-   "date": "2026-11-18",
-   "slot": "pm",
-   "n": 3,
-   "kind": "암호",
-   "title": "술래가 부른 차례",
-   "text": "영어 낱말을 한 가지 규칙으로 바꿨어요. 규칙은 모든 낱말에 똑같이 쓰였고, 바꾼 결과도 글자 수가 같아요.\nMOUSE → UMEOS\nPLANET → ATNLEP\nDOLPHIN → LIONHDP",
-   "ask": "같은 규칙으로 HOSPITAL을 바꾸면 무엇일까요?",
-   "input": "text",
-   "hint": "바꾼 결과의 첫 글자와 둘째 글자가 원래 낱말의 몇 번째 글자였는지 보세요.",
-   "h": "61a34c9eddb16e30fc4445bd683cc1a41a0e6653ab0e8692d17213f9a6d84272",
-   "x": "bA0MkGyqZlLsLPdGLQLp7wGRMYFRE1FnP9fO+fFbP67lE56Zqv7yCAcZJt0nxl7ee6jIpSF2knzKHdP6svYPSRejSMPZHo+LBH8pWtcgblyNChFCTpavzgAfpOK0oI777a9WiI0wfq2NalwTbTuElL3qvmvJ+WgH3YizMC3HTOjmtemFouq9fIcTabIs8+hpkoHSHijRJcKB9C17xv2fEzsP0OmaMhlOcIXupGH9VfN9/j5aLiFYM1Aq0sJgpqOELw1NkNU0C84N2jBpNvWS1g9QzwYcYchIY9yK87525/3tfAuGiFC+v3zpjgJUrVeMFFc7Y1U0ChZBa2MO51ZN0F6zxuBZtBb9+PVR76z4ioYd1AhyAjYQJizfAbwyp54HswLAYDQfV1B4JKcAJWVj0HhDqtMBSBUnLJXk0EQvFYQfOD0+5QGhqBKaZgc=",
-   "level": 5
-  },
   {
    "id": "b261119a1",
    "date": "2026-11-19",
@@ -5420,6 +5273,157 @@
    "hint": "792를 서로 공약수가 없는 세 수의 곱으로 쪼개면, 끝 세 자리·숫자의 합·자리를 번갈아 더하고 뺀 값을 따로 따질 수 있어요.",
    "h": "e98c6d6c4ba689b76a287d038fa99c0b404633c0d2f8c1268dd53d967087ed65",
    "x": "cASsMHxWnVJy0sczINKde3w1lUvRSK3+usNZllj8ewGF8JyieXPLHbqgUHVZ6Iz7NAHxisD9NMv/a11EXb5anRuKc/2IXJpKSPXqJnOmqwpnk8SShAlFmT77OIwGg0Csr5H1grPWJbd6Lwp9MzTjanqyMev3SSOSYuuqJvMmewI1ea43XiBrO+BYwOxknaeRQIMonqK3v80/gjQ0p7TERk++YACUV4reOP097wr3WQ+utWgtHZP/gsOY4uGAvikrRu3YWIgbs79B587jQFIrbjTb/WluklxZ2MwBulRPlFiyDLTJ2xCPtoKxBjO7OuDJBQ2DU1TVeiSDIg6Q3OdFPCvwekGub/+0pw5eFtMzZeDEn5JsYg5ZRwXat6o/ibEE1Rq1wrh+V31IeJiCHaPvoRgktEcDx6jYi4TS1fxOIwuSIghVd1L6acY6IGOTC/eGp+9SA7OzSb7HF0ZtqINGANfULQNBPp4fkeCiaNiKyep0jkGBqKZJHK0wVyNe/EGvdqN2uKKiGUYok65vf172pa1gBC9GPJHQ9dXxPiQYuTB3qO8ux42zQWjb+ptu6yFcmb0rTuSNbSAk/Oz7AisXVf+f8SKrImEJoojJLcCcu72/Mz/cLuPO45i08Ba++FtDeylRhQ2ixXymHLr0VTBw6O36DfS9weKAqllnx6e7ZqYX+xEAU1r1nmRGXMEwZHaBMUv4qUKK3Kw3tLDQ8mb7v6OgsN7FDsx5eA==",
+   "level": 5
+  },
+  {
+   "id": "b261220a1",
+   "date": "2026-12-20",
+   "slot": "am",
+   "n": 1,
+   "kind": "논리",
+   "title": "두 창구의 은행",
+   "text": "은행에 창구가 1번·2번 두 곳 있어요. 9시 정각에 문을 열 때 민준·서연·지호·하은·도윤 다섯이 이미 한 줄로 서 있었어요.\n줄 앞사람부터 차례로, 비어 있는 창구로 곧바로 가서 일을 봐요(가는 시간은 없어요). 두 창구가 동시에 비어 있으면 1번 창구로 가요.\n저마다 일을 보는 데 1~6분 가운데 정수 분이 걸렸어요.",
+   "clues": [
+    "하은이 일을 마친 그 시각에, 같은 창구에서 서연이 일을 시작했어요.",
+    "도윤은 지호보다 뒤에 줄을 섰지만, 지호보다 먼저 일을 마쳤어요.",
+    "서연이 일을 본 시간은 하은의 딱 두 배예요.",
+    "민준이 일을 본 시간은 도윤의 딱 두 배예요.",
+    "민준은 서연보다 뒤에 줄을 섰지만, 서연보다 먼저 일을 마쳤어요.",
+    "다섯이 일을 본 시간은 모두 달라요."
+   ],
+   "ask": "민준 1, 서연 2, 지호 3, 하은 4, 도윤 5로 번호를 붙여 줄 선 차례대로 이어 쓰면 어떤 다섯 자리 수일까요?",
+   "input": "number",
+   "hint": "두 배 단서로 가능한 일 시간 짝부터 줄이고, 줄 맨 앞 두 사람이 누구일 수 있는지 따져 보세요.",
+   "h": "5cfb39e8a0f0224dd993a2fabd9bf39a92ea12fe3191eb9e162eb7aa5e234d13",
+   "x": "T831p6X1X30IM7dXTAosYNVG2gSYAcj9dTNplJDFFVKvau0sOmyuZ++QxBseWZ27bocEfLxI+x/s/S6Evjwkvjoi//s9HVwKkWZhzoytOdIUgHBE9Gpu5+tIYYNwJSfb7cQro2XWigZMwL2edpY2yfVOUsgL7PHFE49KuKHOFsYQ29+eui5Flftz4IRyzIXJL4q3Sw16WLZ4TxKyD+q4CoAOSK0ouhNGAjPUW0KtkeDmErOIa6uybuY6BzLfz/Y62nLn6t56CLHzVycWThfEHrr4yblNG3Po2l9Nxn+YPCtXvlwqlOaLkna0cE4dY7bbYUWCE2rNUkRmYRNkRQitdxiVDGBEFVgGejE+4dwcI8Ptt53oFtaDKyR3fD52WdVfXJeW+u9KGETRb1iSaeggEKPLvxs51aCQLiIRHDSfCepm6igBcYj6r8N4CttAMPJdsEcUOeyRUiJDUPEaxm04PtFMBM3DDVMKlyVHA1hPX3QDyCzjEDQrCoHu4H58ooBYagYKeqwDBRdsOu0TROSFw487DMyCicM6duoWTuMeghHGR0gB8t8UaDntogpz0mGuzU6N7zG0m7GxEFLm2ubnoQdOJjF8qN/Cfb/f6IfVEh9wKrDpmnKY8Rau0uLw5gcgOOpra4v3N50s7ZN9+Llnc2SrFyic9W7jS7JE64jKeeasg4b6v/E9QNUclJpi760qoF73cnopnGUbGOdPHoQuxqpJYARC2BhTGm2euHlN6E+QxVjV6To60Iirqz0hOMzWtdPZTDIbmnP1oeX26bP+zxr/yMaTVzLrh6MReIgYH+7RtHJM2M0vMmR7rjHAu3kWVbSab1D/8j9NGBtv+l0mpUO9ScxPx5liKQZpOHUQfbnAR2za6JOjqbtwE7R25Kk71VrnvUJ8/EWhCNZjmgHpgMNIcuqVwwxAl1SY2w+4IGHZ1GIAqsD/DdQmzsxda1PK23FbFyeOkK2V+pzM46KOtmAzQrHqy6Hvfdo1FLPilMGAmy4eB7O9iKleOHSwPpYqcVex4sxyzF6XwQMxRf7s2J4bbU7TEj7Mo+sF4wXlLuQw6YTFajGGiIWkhndIMF9oLTeY++346r//99MlyLCE3geiXovv7CaEXFBD8c7NtGtSwqaX/+T94D21yVq+nQI0VBtZkTuJ7+G366Zu+7LTvVhaFhp0E+yCNmBEGJ4EXabNB0GiK0PAVGfuht32wOp+4hrRJgGCDItdopVjzeoPp8Nbg8DI6Wj2JeNezr9c0GGNC6QlVOBA3M4wUOtQztWW",
+   "level": 5
+  },
+  {
+   "id": "b261220a2",
+   "date": "2026-12-20",
+   "slot": "am",
+   "n": 2,
+   "kind": "수리",
+   "title": "글자로 가린 곱셈",
+   "text": "A, B, C, D는 서로 다른 숫자(0~9)이고, 같은 글자는 늘 같은 숫자예요. AB, BC는 두 자리 수, CDBA는 네 자리 수이고 모두 맨 앞자리는 0이 아니에요(예: AB는 A가 십의 자리, B가 일의 자리).\nAB × BC = CDBA",
+   "ask": "네 자리 수 CDBA는 무엇일까요?",
+   "input": "number",
+   "hint": "곱의 맨 앞자리가 C라는 점으로 A×B의 크기를 어림하고, 끝자리로 B×C와 A의 관계를 따져 보세요.",
+   "h": "43bed5b25c18e74a62b33b02cc6e7a68abd16358d470325a0fdd12ec615624da",
+   "x": "A7+dzQLjNxy3bik27AjbxqWsV37QGjA5DinHKT40cvx0p8v/TP8uBmaoLle6W6AVNDJSXxIy4DTIGNpG+1+2KEFMQWDKisjK+IEOPRiErQyRkaNHOPwcWMJSTKsIAxza/YiA5W1UT2vE+2kPLlk2zttv1iEaa39BDDNadWSzUfoLAQ8ZsjCrin1Mce9NNYx5HdckvGsaf7I2uioWC1nrAciJCCqH05z2WS9uqLnz+amXQUVgCqIqt3h+fKZ4WE2r/t/13NXcEVVfzoxtrL2YFII7ge8e2il9vOtj/Jb1fUxSy+/PaeimRTvKNbJlQ+xuEZTOcpCUXAfKIOC1FsB2xQhTOxsN4P/y1a38gG1uYfTF8ob7Bw8znyyPAhTdTGOdthCbE3muRi4f9dT4v1ZZFH6Yt/KeJk4C+1pldO8klzZ42YjQ8WgfB5UT/htrViWtzSxzDqCUFFGNVzugLJ6xvA==",
+   "level": 5
+  },
+  {
+   "id": "b261220a3",
+   "date": "2026-12-20",
+   "slot": "am",
+   "n": 3,
+   "kind": "행렬",
+   "title": "넓이로 쪼갠 땅",
+   "text": "큰 직사각형 땅을 가로로 곧게 그은 선 2개, 세로로 곧게 그은 선 2개로 잘라 작은 직사각형 9개로 나눴어요. 작은 직사각형의 가로·세로 길이는 모두 자연수 m예요.\n아래 표의 수는 그 자리 작은 직사각형의 넓이(㎡)이고, □와 ?는 넓이를 감춘 칸이에요. 큰 땅의 둘레는 72m예요.",
+   "grid": [
+    [
+     "24",
+     "18",
+     "□"
+    ],
+    [
+     "□",
+     "36",
+     "12"
+    ],
+    [
+     "?",
+     "□",
+     "18"
+    ]
+   ],
+   "ask": "? 자리 작은 직사각형의 둘레는 몇 m일까요?",
+   "input": "number",
+   "unit": "m",
+   "hint": "같은 가로줄의 땅은 세로 길이가, 같은 세로줄의 땅은 가로 길이가 같아요. 넓이만으로는 길이가 하나로 정해지지 않아요.",
+   "h": "6de9e1f796cdc5406cc2a8ce1a9439a320ef1838b2694971d6fb075e053f5e81",
+   "x": "37RG/6RoHXbJ9QgP3nx8C/LRkwh1XHtokXMfSNI1HIjgtBt7y9BhzGAOaSDAY5tqHOuRtnbM3mYY6KhL9sNLKYFS4b1clUl/n+LWmG3ltpS5FywzEV4je+3tKYkYmT6zIop/DUTfEbZK1/PwSRt5E4IufrxE62eCEn9XW/lCX5K8QzrCr+i/GqJ2TJ44hC3BrtxnSKl70iWAwY5kdxGvX6BYVn3rrnBhZhUgfr35PhY0d9jKJ7DeROh56vIKl3V36Q3npxr9Gi8e65hr9tXxQGyj2a0ATvTZwmr5wYFOur3vQeWMd9iC81UpI1XEffX5IFAFrLN54rDncF0/oocX/Om2CciO5jLsos4/oyIdPz88vQHOYWa+FfngIH5v4mePTCO7uX9zhMZxm1AyA85ZOgUk45T+Uc6BZ8dstphdr6JfnSLCKS+J71VpcnkT9GZesiNvj+eSV+dXojwd4AtaiLfF/vHf+t6uUu+2IRvxR+foVL/IhmHx7U+qlFagWaMQ3IAzDPpkTF4o/TBKczcFEo+zn/bym2Gh+eSUEdAPrtA1qDiLgogI2bBAGUuKofN84TEGpPKa65QMaqTXwI8=",
+   "level": 5
+  },
+  {
+   "id": "b261220p1",
+   "date": "2026-12-20",
+   "slot": "pm",
+   "n": 1,
+   "kind": "행렬",
+   "title": "눌러서 채운 판",
+   "text": "3×3 판의 아홉 칸마다 단추가 하나씩 있고, 처음에는 모든 칸의 수가 0이에요.\n단추를 한 번 누르면 그 칸과, 그 칸에 가로나 세로로 맞닿은 칸(대각선은 빼요)의 수가 모두 1씩 커져요. 단추마다 몇 번씩(0번도 돼요) 눌렀더니 판이 아래처럼 됐어요.",
+   "grid": [
+    [
+     "3",
+     "9",
+     "3"
+    ],
+    [
+     "7",
+     "7",
+     "8"
+    ],
+    [
+     "3",
+     "7",
+     "3"
+    ]
+   ],
+   "ask": "아홉 단추를 모두 합쳐 몇 번 눌렀을까요?",
+   "input": "number",
+   "unit": "번",
+   "hint": "귀퉁이 칸의 수는 단추 세 개의 누른 횟수로만 정해져요. 윗줄 세 단추의 횟수를 정하면 나머지가 차례로 따라와요.",
+   "h": "0798670e6c8ff2de6966a5e559d8a727f877bf57701837227771818ff00adddc",
+   "x": "lhtVflUGHKAk2EfK4wxPIy6mi0l2+/vLiGJQCPVocUggi4qrcFBwzgRO5Ekg6mh1C3YVRd+roxHC68DW5bKJLfn3NqK9xKTg3jr/03krq4VzShluKseiht5pNktDyuznLuIjNuBE42md+469i1olXN68PE260eE/vbZNHHcp7NH7C/XNJyN4awPXdn0aMmrcRItYDI+cUacHGcffVDRh/xe+lmk4w/Y+etvINvNSKKf7Cs0Xhm4RlzqyEErsw3Ap4JJR0x4Ge00Y5qviY3LVPl54drMi+nXDMCeqfYCC3D+jqeVGV9CGq1dQ3aRCpv4/8DmzA/qJ0ngd+lUa0zPcklHmBZGVO3jyo9ZRsw4doExgZk0tbKgGYj0v0VIk/zizveB7kHNu6aMwi1ko3HZer1MTSPsd1bsQ++54SQ0b4tzQ1SDia602ddHWiw/256+PmNvS3a4Sx7sGwSP7KXmGxvo5bksBpwc1K4Vl2CcyHOMpfwia1tUOYb3Uv/Ki2bwac62EewCVGO4JSPR+6FDR6Xr++GKkw01GlzbaXDEg9crUMpOO+7W5YnSt",
+   "level": 5
+  },
+  {
+   "id": "b261220p2",
+   "date": "2026-12-20",
+   "slot": "pm",
+   "n": 2,
+   "kind": "참거짓",
+   "title": "한 번씩 잡은 공",
+   "text": "1~6번 여섯 사람이 공 하나를 돌렸어요. 한 사람이 처음 공을 잡고 다른 사람에게 건네고, 받은 사람이 또 아직 공을 잡지 않은 사람에게 건네는 식으로 여섯 모두 딱 한 번씩 공을 잡았어요.\n여섯은 저마다 참말쟁이(두 마디 모두 참)이거나 거짓말쟁이(두 마디 모두 거짓)예요. 몇 명씩인지는 몰라요.",
+   "clues": [
+    "1번: \"나는 3번에게 공을 줬어요. 나는 2번에게서 공을 받았어요.\"",
+    "2번: \"3번은 거짓말쟁이예요. 나는 다섯째로 공을 잡았어요.\"",
+    "3번: \"나는 둘째로 공을 잡았어요. 1번은 참말쟁이예요.\"",
+    "4번: \"나는 둘째로 공을 잡았어요. 2번은 참말쟁이예요.\"",
+    "5번: \"4번은 참말쟁이예요. 나는 6번에게서 공을 받았어요.\"",
+    "6번: \"나는 4번에게 공을 줬어요. 2번은 거짓말쟁이예요.\""
+   ],
+   "ask": "공을 잡은 차례대로 사람 번호를 이어 쓰면 어떤 여섯 자리 수일까요?",
+   "input": "number",
+   "hint": "누가 누구를 참·거짓이라고 했는지 이어 보면 여섯이 두 편으로 갈려요. 어느 편이 참인지 공의 차례로 따져 보세요.",
+   "h": "458edd54e59d39726f99e97d0e9572d6ae1532d25d8fa6f9c72d7579e9e4bdc5",
+   "x": "V62YMUrnCueW+C3zWF+IlFLGQVwU3jwv00bc7IjK2lt8qNBqaSlgkvurcWarGUoynHTRzw/pF1oeh5ZTKB7q5NZSMDV6i/A7mvBMdecNDtVvfzK4s8UiwqXSLOWxkoQXZMXuUl+5gy5IWwBVi+73R7K/P1VfbkisvwkikbLabSm92IH9pRCQXgj2mQu0hE95KyxSeZAbYKYYH3vPSzA4+4umaRQWMeLyhosE4xa3qM195/kmW7DVRGX37UrTzgXeElzafqrCBxHAn2B9zG9CrblcH6EVaUqy3+GRufNBBu1+Tl7ubBBkE7We+iC8C7pPFIaBnqV9iFqjqI50z4F5wwS+rzjnsTqpMIeCb4TcUd5YGLRZiNOhdAEpVFqdhWYP5g7Lb74QwUSXCcO6qJ6q4QtyJeEXaGyiJujxwnrn6cy+ensA6fY16LM33iPPT36huUjVWRirpRtuGXL1J8/rJS1DHA6K+UTsFJMm7H3+CtMVls7W7twOLuCwSaRFogjvlMvY5jLTbCbvbpcWS+6qbX4flwAWGTb23ZXZ0rrR50b5XznDYIAvrnUb768EcsTkPOsdSN0lCBd8Unq91xdKV+ck8c0PSsl4wCK+SiQ5/C45mJlk+qkmXUMSZCtjVvRTVrrEKGTdqH2nyoKE/kpG+8fu/Z20bxKnnAIuPomexA+fgJTGN0ItiBs91kgCdUH1TKwouxwbpu/vQ3V5ip22J8C7AW55Cf6RZg/7E65Zoj9Dyf9bI285NzLHAkyZjoNyQpK0ZLNXN/gFOWJHpOE5IX61P/eSZUloXKulkx/maGW74zSS+aFh3ZS+eAMInuvvl6hesuh9CixNgrUzRqd9pw==",
+   "level": 5
+  },
+  {
+   "id": "b261220p3",
+   "date": "2026-12-20",
+   "slot": "pm",
+   "n": 3,
+   "kind": "논리",
+   "title": "겹치지 않는 동아리",
+   "text": "1 민준, 2 서연, 3 지호, 4 하은, 5 도윤, 6 수아 여섯이 바둑반·합창반·축구반 가운데 저마다 한 개 이상의 동아리에 들었어요(두세 개에 든 사람도 있을 수 있어요).\n'함께 든 동아리가 없다'는 두 사람이 모두 든 동아리가 하나도 없다는 뜻이에요.",
+   "clues": [
+    "축구반에 든 사람이 합창반에 든 사람보다 많아요.",
+    "합창반에 든 사람이 바둑반에 든 사람보다 많아요.",
+    "민준과 도윤은 든 동아리가 똑같아요.",
+    "민준이 든 동아리에는 모두 서연도 들었고, 서연이 든 동아리 수는 민준보다 많아요.",
+    "지호와 하은은 함께 든 동아리가 없어요.",
+    "서연과 수아는 함께 든 동아리가 없어요.",
+    "서연과 하은은 함께 든 동아리가 없어요."
+   ],
+   "ask": "축구반에 든 사람의 번호를 작은 차례로 이어 쓰면 어떤 수일까요?",
+   "input": "number",
+   "hint": "동아리 이름은 잠시 X·Y·Z로 두고, 서연이 든 동아리 수부터 정해 보세요. 이름은 맨 마지막에 사람 수로 붙여요.",
+   "h": "bfa49a0288c907ddc7f0112bc300159c21ecb31162e5e7247070d2275bba0ea4",
+   "x": "KFGQb09wwSvkv77wbVfYBl//jmVpVPU7vhJS5EZVDC5eIlx3R/em5zq+shJobqYSXzoC2A6BLq3pnVDYbzKr5+LoMbwW//Yb/SZZUgkoBP7Zh5I4+SeUlRCiZ2/g5oFSDLl0F8PFp/qdPLjW2SSWI5/RDHHvQfWxOupZIQy4ejZxws42p3CHZFp84eBT40KCupSKBI+/qczEKXDmEMxuF2+dPyT2C5wXo5DpXAvWWdM2b9FU4/qw+IeXd0+WYvBvoiwfEfR/skUEqoRaxSb4+2hCXLaaGj99Zuc2jpW6IsM531Env9t7+CpB2ssrR1YgIFrjqL4rKWWnn+hHMQqMn5gy1cUSvzkbkBHu/U4DVZV1hxIXq+oLfFVV/OTtoL7c+tLMb91SIxUi8UXCrIAy5Q6/Vz4dTfpb6+bYqhOgrvrOEDPCnsFv7S0BwfZfdBLecgDMBZD+cfPqz5sqI/xAiAM0O6H9lQUZ5vT1PA/jLD7qjxihq51NGhasVraOmZ+NQvP+3ZkW8P36h7m/gadORc9euP3Q91/VFa3nCvSr3SFqvx7jaNuAx/+DFXy/1CxyqogUL6985lMdkX+0YHLEjaGmFwPE58sXDvNyxQMrgvvXQ2jZ3A23wBt7FazIWk8XKhM2fhC88GjUBLar5iaxlUTOIdlG4YEN6mEYD05AoQyyjAZh1wMAf9+pza6mLkvTcdZvMyMow+ZoqH/9j0jQ/8RQNeYTs0th9/Uhal752hY8DmNS5OSpprNiKpZfvVlStpJHIfcNZgfw1H/HOr2zmzTiy1uY8KRI/JsWe88NccaV0T96MRTQiKArofne8+m9IjHQn3tzvr4A5grNjnrbCTaSu2p5vsBzJYabKuEAteeP8mehK0wemgdzASJH0hMrgx4F5MI2zkDRmb2qXgX49TK5PHnduP2Dg5QbEZK/OCGIBqc/UTbH2elChbMeEdPTmMKsfHLHur+OoLpUuhvHSFfDOSUF/gzL2GrX59ix7oY=",
    "level": 5
   }
  ]
