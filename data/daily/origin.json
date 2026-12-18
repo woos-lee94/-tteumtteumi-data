@@ -1,7 +1,7 @@
 {
  "category": "origin",
  "label": "알고 보면 유래",
- "updatedAt": "2026-12-17T04:38:00+09:00",
+ "updatedAt": "2026-12-19T04:35:00+09:00",
  "items": [
   {
    "id": "or01",
@@ -3929,6 +3929,88 @@
    "source": {
     "name": "Merriam-Webster 'mascot'",
     "url": "https://www.merriam-webster.com/dictionary/mascot"
+   }
+  },
+  {
+   "id": "or233",
+   "title": "'종지부를 찍다'의 종지부는 뭘까?",
+   "answer": "문장을 끝맺는 마침표 같은 문장부호예요",
+   "body": "종지부(終止符)는 '끝내고 멈추는 부호'라는 뜻의 한자어로, 문장을 끝맺을 때 쓰는 마침표를 가리켜요. 넓게는 물음표와 느낌표도 들어가요. 글 끝에 점을 찍으면 문장이 끝나듯, 오래 끌던 일이나 다툼을 끝낼 때 '종지부를 찍다'라고 해요.",
+   "kind": "말",
+   "reliability": "정설",
+   "tags": [
+    "말"
+   ],
+   "level": 1,
+   "source": {
+    "name": "한글한자(국립국어원 사전 자료)",
+    "url": "https://hangulhanja.com/en/words/종지부"
+   }
+  },
+  {
+   "id": "or234",
+   "title": "'호두'는 무슨 뜻의 이름일까?",
+   "answer": "서역에서 온 복숭아 닮은 열매, '호도(胡桃)'예요",
+   "body": "'호두'는 한자 '호도(胡桃)'에서 온 말이에요. '호(胡)'는 서쪽 이민족의 땅을, '도(桃)'는 복숭아를 뜻해요. 중국 한나라 때 장건이 서역에서 이 열매를 들여왔다고 전해요. 우리나라에는 고려 말 유청신이 원나라에서 가져와 고향 천안 광덕에 심은 것이 시초라는 이야기가 전해 와요.",
+   "kind": "물건·음식",
+   "reliability": "정설",
+   "tags": [
+    "음식",
+    "역사"
+   ],
+   "level": 1,
+   "source": {
+    "name": "한국민족문화대백과사전",
+    "url": "https://encykorea.aks.ac.kr/Article/E0063723"
+   }
+  },
+  {
+   "id": "or235",
+   "title": "컴퓨터 '마우스'는 왜 쥐일까?",
+   "answer": "선이 꼬리처럼 달린 모양이 쥐를 닮아서예요",
+   "body": "마우스는 1960년대 미국 스탠퍼드 연구소(SRI)의 더글러스 엥겔바트 팀이 만들었어요. 작은 상자 뒤로 선이 꼬리처럼 늘어진 모습이 쥐 같아서 다들 그렇게 불렀대요. 엥겔바트는 누가 처음 붙인 이름인지는 아무도 기억하지 못한다고 했어요.",
+   "kind": "물건·음식",
+   "reliability": "정설",
+   "tags": [
+    "IT"
+   ],
+   "level": 1,
+   "source": {
+    "name": "Computer History Museum",
+    "url": "https://www.computerhistory.org/revolution/input-output/14/350"
+   }
+  },
+  {
+   "id": "or236",
+   "title": "@는 원래 어디에 쓰던 기호일까?",
+   "answer": "물건 값이나 양을 적던 상업용 기호였어요",
+   "body": "@는 이메일보다 훨씬 오래된 기호예요. 1536년 이탈리아 피렌체 상인의 편지에 포도주 단위를 적는 데 쓰인 기록이 있고, 그 뒤 '개당 얼마'를 뜻하는 상업 기호로 쓰였어요. 1971년 레이 톰린슨이 이메일 주소에서 사람과 컴퓨터 이름을 가르려고 골랐어요. 모양의 기원은 라틴어 ad를 줄였다는 설 등이 있지만 확실하지 않아요.",
+   "kind": "말",
+   "reliability": "유력한 설",
+   "tags": [
+    "IT",
+    "말"
+   ],
+   "level": 2,
+   "source": {
+    "name": "Smithsonian Magazine",
+    "url": "https://www.smithsonianmag.com/arts-culture/the-accidental-history-of-the-symbol-18054936/"
+   }
+  },
+  {
+   "id": "or237",
+   "title": "왜 '설겆이'가 아니라 '설거지'일까?",
+   "answer": "'설겆다'라는 말이 사라져 고어로 처리돼서예요",
+   "body": "예전에는 '설겆다'라는 동사가 있어 '설겆이'로 적기도 했어요. 그런데 '설겆어라, 설겆으니'처럼 이 동사를 쓰는 사람이 없어지자, 1988년 표준어 규정은 '설겆다'를 고어로 돌렸어요. 그래서 '설거지'를 원래부터 있던 명사로 보고, 그 일을 할 때는 '설거지하다'라고 써요.",
+   "kind": "말",
+   "reliability": "정설",
+   "tags": [
+    "말"
+   ],
+   "level": 2,
+   "source": {
+    "name": "국립국어원 표준어 규정 제20항",
+    "url": "https://korean.go.kr/kornorms/regltn/regltnView.do?regltn_code=0002&regltn_no=210"
    }
   }
  ]
