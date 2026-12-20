@@ -1,7 +1,7 @@
 {
  "category": "origin",
  "label": "알고 보면 유래",
- "updatedAt": "2026-12-19T04:35:00+09:00",
+ "updatedAt": "2026-12-21T04:53:00+09:00",
  "items": [
   {
    "id": "or01",
@@ -4011,6 +4011,92 @@
    "source": {
     "name": "국립국어원 표준어 규정 제20항",
     "url": "https://korean.go.kr/kornorms/regltn/regltnView.do?regltn_code=0002&regltn_no=210"
+   }
+  },
+  {
+   "id": "or238",
+   "title": "'과메기'라는 이름은 어디서 왔을까?",
+   "answer": "청어 눈을 꿰어 말린 '관목(貫目)'에서 왔어요",
+   "body": "옛날 동해안에서는 청어 눈을 꼬챙이로 꿰어 겨울바람에 얼렸다 녹였다 하며 말렸어요. 이를 '관목'이라 했고, 포항 구룡포 사투리로 '목'을 '메기'라 해 '관메기', 다시 ㄴ이 빠져 '과메기'가 됐어요. 1960년대 이후 청어가 줄자 지금은 주로 꽁치로 만들어요.",
+   "kind": "물건·음식",
+   "reliability": "유력한 설",
+   "tags": [
+    "음식",
+    "지역",
+    "말"
+   ],
+   "level": 1,
+   "source": {
+    "name": "한국민족문화대백과사전",
+    "url": "https://encykorea.aks.ac.kr/Article/E0076612"
+   }
+  },
+  {
+   "id": "or239",
+   "title": "'갈등'은 어떤 두 식물일까?",
+   "answer": "칡(葛)과 등나무(藤)예요",
+   "body": "칡과 등나무는 둘 다 다른 것을 감고 오르는 덩굴식물이에요. 두 덩굴이 한데 엉키면 풀어내기가 무척 어렵죠. 그래서 표준국어대사전도 갈등을 '칡과 등나무가 서로 얽히는 것과 같이' 사람이나 집단이 부딪치는 일이라고 풀이해요.",
+   "kind": "말",
+   "reliability": "정설",
+   "tags": [
+    "말"
+   ],
+   "level": 1,
+   "source": {
+    "name": "국립국어원 표준국어대사전",
+    "url": "https://stdict.korean.go.kr/search/searchResult.do?searchKeyword=갈등"
+   }
+  },
+  {
+   "id": "or240",
+   "title": "'포인세티아'는 누구의 이름일까?",
+   "answer": "미국 첫 멕시코 공사 조엘 포인세트예요",
+   "body": "포인세트는 1825년 미국의 첫 멕시코 주재 공사가 됐어요. 그곳에서 붉은 잎이 화려한 이 식물을 보고 1828년 무렵 미국 사우스캐롤라이나 집으로 보내 퍼뜨렸고, 그의 이름이 붙었어요. 멕시코에선 '노체부에나(크리스마스이브의 꽃)', 아즈텍 말로는 '쿠에틀라쇼치틀'이라 불렀어요.",
+   "kind": "물건·음식",
+   "reliability": "정설",
+   "tags": [
+    "외래어",
+    "역사"
+   ],
+   "level": 1,
+   "source": {
+    "name": "매사추세츠 대학교(UMass) 원예 자료",
+    "url": "https://www.umass.edu/agriculture-food-environment/greenhouse-floriculture/fact-sheets/aztecs-ambassador-poinsett-poinsettia"
+   }
+  },
+  {
+   "id": "or241",
+   "title": "'트로피'는 원래 무엇이었을까?",
+   "answer": "적이 등을 돌린 곳에 세운 승리 기념물이에요",
+   "body": "고대 그리스에서는 싸움터에서 적군이 무너져 돌아선 자리에 나무 기둥을 세우고 빼앗은 투구·방패를 걸어 신에게 바쳤어요. 이를 '돌아섬'을 뜻하는 tropē에서 따와 '트로파이온'이라 했어요. 로마를 거쳐 영어 trophy가 됐고, 지금은 우승 상패를 뜻해요.",
+   "kind": "물건·음식",
+   "reliability": "정설",
+   "tags": [
+    "외래어",
+    "역사"
+   ],
+   "level": 2,
+   "source": {
+    "name": "Wikipedia 'Tropaion'",
+    "url": "https://en.wikipedia.org/wiki/Tropaion"
+   }
+  },
+  {
+   "id": "or242",
+   "title": "'박싱데이'는 권투하는 날일까?",
+   "answer": "아니에요, 선물 '상자(box)'를 건네던 날이에요",
+   "body": "영국 등에서 12월 26일을 박싱데이라 해요. 성탄절 다음 날 하인이나 상인에게 돈·선물을 담은 '크리스마스 박스'를 주던 풍습에서 왔다는 설명이 널리 알려졌어요. 교회 헌금함(box)을 열어 가난한 이웃에게 나눠 준 데서 왔다는 설도 있어, 어느 쪽인지 딱 정해지진 않았어요.",
+   "kind": "관습",
+   "reliability": "여러 설",
+   "tags": [
+    "외래어",
+    "관습",
+    "명절"
+   ],
+   "level": 2,
+   "source": {
+    "name": "Wikipedia 'Boxing Day'",
+    "url": "https://en.wikipedia.org/wiki/Boxing_Day"
    }
   }
  ]
