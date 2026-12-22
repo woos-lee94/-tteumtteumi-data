@@ -1,7 +1,7 @@
 {
  "category": "origin",
  "label": "알고 보면 유래",
- "updatedAt": "2026-12-21T04:53:00+09:00",
+ "updatedAt": "2026-12-23T04:33:00+09:00",
  "items": [
   {
    "id": "or01",
@@ -4097,6 +4097,90 @@
    "source": {
     "name": "Wikipedia 'Boxing Day'",
     "url": "https://en.wikipedia.org/wiki/Boxing_Day"
+   }
+  },
+  {
+   "id": "or243",
+   "title": "크리스마스 '이브'는 무슨 뜻일까?",
+   "answer": "'저녁'을 뜻하던 옛 영어 even이 줄어든 말이에요",
+   "body": "고대 영어에서 저녁은 æfen이라 했고, 1200년 무렵 끝의 n이 떨어져 eve가 됐어요. 축일 전날 저녁을 가리키던 이 말이 13세기 말부터 '축일 전날'이라는 뜻으로 굳었어요. 성경 속 여인 하와(Eve)와는 상관없는 말이에요.",
+   "kind": "말",
+   "reliability": "정설",
+   "tags": [
+    "외래어",
+    "명절"
+   ],
+   "level": 1,
+   "source": {
+    "name": "Online Etymology Dictionary 'eve'",
+    "url": "https://www.etymonline.com/word/Eve"
+   }
+  },
+  {
+   "id": "or244",
+   "title": "'포장마차'는 원래 무엇이었을까?",
+   "answer": "비바람을 막으려 천막(포장)을 둘러친 마차예요",
+   "body": "한자로 布帳馬車, 곧 '베로 만든 휘장을 친 말 수레'라는 뜻이에요. 표준국어대사전도 먼저 비바람·먼지·햇볕을 막으려 포장을 두른 마차라고 풀이해요. 말은 사라졌지만 천막을 두른 수레 모양이 닮아, 길가의 작은 천막 가게를 이 이름으로 부르게 됐어요.",
+   "kind": "물건·음식",
+   "reliability": "정설",
+   "tags": [
+    "말",
+    "음식"
+   ],
+   "level": 1,
+   "source": {
+    "name": "국립국어원 표준국어대사전 '포장마차'",
+    "url": "https://kdict.korean.go.kr/standard/search/searchResult.do?searchKeyword=%ED%8F%AC%EC%9E%A5%EB%A7%88%EC%B0%A8"
+   }
+  },
+  {
+   "id": "or245",
+   "title": "'바쁜 와중에'의 와중은 무엇일까?",
+   "answer": "물이 소용돌이치는 한가운데예요",
+   "body": "와중은 한자로 渦中, 소용돌이 와(渦)에 가운데 중(中)을 써요. 원래 흐르는 물이 빙빙 휘도는 가운데를 가리켰고, 여기서 일이 시끄럽고 복잡하게 돌아가는 한복판이라는 뜻이 생겼어요. '바쁜 와중에'라고 하면 소용돌이에 휩쓸린 듯 정신없는 때라는 그림이 담긴 셈이에요.",
+   "kind": "말",
+   "reliability": "정설",
+   "tags": [
+    "말"
+   ],
+   "level": 1,
+   "source": {
+    "name": "국립국어원 표준국어대사전 '와중'",
+    "url": "https://kdict.korean.go.kr/standard/search/searchResult.do?searchKeyword=%EC%99%80%EC%A4%91"
+   }
+  },
+  {
+   "id": "or246",
+   "title": "'하마평'은 어디서 나온 말일까?",
+   "answer": "말에서 내리는 곳, 하마비 앞에서 오가던 평이에요",
+   "body": "조선 시대 궁궐·종묘 앞에는 '누구든 여기서 말에서 내리라'는 하마비(下馬碑)가 서 있었어요. 주인이 들어간 사이 그 앞에서 기다리던 마부·가마꾼들이 누가 승진하고 누가 물러날지 수군댔다는 데서 하마평(下馬評)이 나왔다고 널리 설명해요. 지금은 인사를 앞두고 떠도는 후보 소문을 뜻해요.",
+   "kind": "말",
+   "reliability": "유력한 설",
+   "tags": [
+    "말",
+    "역사"
+   ],
+   "level": 2,
+   "source": {
+    "name": "국립국어원 표준국어대사전 '하마평'",
+    "url": "https://kdict.korean.go.kr/standard/search/searchResult.do?searchKeyword=%ED%95%98%EB%A7%88%ED%8F%89"
+   }
+  },
+  {
+   "id": "or247",
+   "title": "'와플'은 무슨 모양에서 온 말일까?",
+   "answer": "'벌집'을 뜻하는 옛 게르만 말에서 왔어요",
+   "body": "영어 waffle은 18세기에 네덜란드어 wafel에서 들어왔어요. 이 말은 벌집을 뜻한 옛 고지 독일어 waba와 뿌리가 같아, 격자무늬 틀에 구운 과자 모양을 벌집에 빗댄 이름으로 봐요. 영어 weave(짜다)와도 친척이라 '그물처럼 짠 무늬'라는 느낌이 담겨 있어요.",
+   "kind": "물건·음식",
+   "reliability": "유력한 설",
+   "tags": [
+    "외래어",
+    "음식"
+   ],
+   "level": 2,
+   "source": {
+    "name": "Merriam-Webster 'waffle'",
+    "url": "https://www.merriam-webster.com/dictionary/waffle"
    }
   }
  ]

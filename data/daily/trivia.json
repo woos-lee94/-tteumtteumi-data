@@ -1,7 +1,7 @@
 {
  "category": "trivia",
  "label": "오늘의 상식",
- "updatedAt": "2026-12-21T04:53:00+09:00",
+ "updatedAt": "2026-12-23T04:33:00+09:00",
  "items": [
   {
    "id": "tv01",
@@ -3647,6 +3647,81 @@
    "source": {
     "name": "VCA 동물병원",
     "url": "https://vcahospitals.com/know-your-pet/why-do-cats-have-whiskers"
+   }
+  },
+  {
+   "id": "tv243",
+   "title": "호랑이는 피부에도 줄무늬가 있을까?",
+   "answer": "네, 털을 밀어도 피부에 줄무늬가 그대로 보여요",
+   "body": "치료하려고 호랑이 털을 깎아 보면 맨살에도 털과 같은 무늬가 드러나요. 검은 털을 만드는 털뿌리(모낭)가 피부 속에 박혀 있어서, 면도한 턱에 수염 자국이 거뭇하게 비치는 것처럼 줄이 보이는 거예요. 그래서 털을 깎아도 줄무늬 모양은 바뀌지 않아요.",
+   "tags": [
+    "동물",
+    "몸"
+   ],
+   "level": 1,
+   "source": {
+    "name": "National Geographic",
+    "url": "https://www.nationalgeographic.com/news/2017/03/animals-skin-colors-zebras-big-cats/"
+   }
+  },
+  {
+   "id": "tv244",
+   "title": "별똥별은 정말 떨어지는 별일까?",
+   "answer": "아니에요, 우주 먼지가 공기와 부딪혀 타는 빛이에요",
+   "body": "혜성이나 소행성에서 떨어져 나온 모래알·완두콩만 한 티끌이 지구 중력에 끌려 들어오며 생겨요. 초속 11~72km로 대기에 뛰어들어 약 100km 높이에서 빛나기 시작하고, 대부분은 땅에 닿기 전에 다 타 버려요. 진짜 별은 해처럼 지구보다 훨씬 큰 천체라(해의 지름은 지구의 약 109배) 이렇게 떨어지지 않아요.",
+   "tags": [
+    "우주",
+    "과학"
+   ],
+   "level": 1,
+   "source": {
+    "name": "한국천문연구원 천문우주지식정보",
+    "url": "https://astro.kasi.re.kr/kor/post/meteors/71426"
+   }
+  },
+  {
+   "id": "tv245",
+   "title": "해는 정말 노란색일까?",
+   "answer": "아니에요, 우주에서 보면 하얀빛에 가까워요",
+   "body": "햇빛에는 빨강부터 보라까지 모든 색이 고루 섞여 있어 합치면 하얗게 보여요. 땅에서 노랗게 보이는 건 공기가 파란빛을 이리저리 흩어 버려 남은 빛이 누르스름해지기 때문이에요. 햇빛 아래 흰 종이가 노랗지 않고 하얗게 보이는 것도 그 증거예요.",
+   "tags": [
+    "우주",
+    "과학"
+   ],
+   "level": 1,
+   "source": {
+    "name": "Stanford Solar Center",
+    "url": "https://solar-center.stanford.edu/SID/activities/GreenSun"
+   }
+  },
+  {
+   "id": "tv246",
+   "title": "금성에서는 해가 어디서 뜰까?",
+   "answer": "서쪽에서 떠서 동쪽으로 져요",
+   "body": "금성은 지구와 반대 방향으로 스스로 돌아서 해가 서쪽에서 떠올라요. 게다가 한 바퀴 도는 데 지구 날짜로 약 243일이 걸려, 금성의 1년(약 225일)보다 자전 한 바퀴가 더 긴 특이한 행성이에요. 왜 거꾸로 돌게 됐는지는 아직 과학자들도 답을 찾는 중이에요.",
+   "tags": [
+    "우주",
+    "과학"
+   ],
+   "level": 2,
+   "source": {
+    "name": "NASA Space Place 'All About Venus'",
+    "url": "https://spaceplace.nasa.gov/all-about-venus/"
+   }
+  },
+  {
+   "id": "tv247",
+   "title": "강수확률 30%는 무슨 뜻일까?",
+   "answer": "같은 날씨가 10번이면 3번쯤 비나 눈이 왔다는 뜻이에요",
+   "body": "지금과 비슷한 대기 상태에서 그 지역·시간에 비나 눈이 내릴 가능성을 숫자로 나타낸 거예요. 하루의 30% 동안 비가 온다거나 비가 적게 온다는 뜻은 아니어서, 양은 강수량 예보로 따로 봐야 해요. 기상청 중기예보는 20% 이상 40% 미만을 '조금' 단계로 묶어 알려요.",
+   "tags": [
+    "날씨",
+    "생활"
+   ],
+   "level": 2,
+   "source": {
+    "name": "기상청 날씨누리 중기예보 안내",
+    "url": "https://www.weather.go.kr/w/forecast/overall/mid-term/guide.do?no=3"
    }
   }
  ]
