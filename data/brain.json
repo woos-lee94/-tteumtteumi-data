@@ -1,134 +1,7 @@
 {
- "updatedAt": "2026-12-22T02:19:00+09:00",
+ "updatedAt": "2026-12-23T02:28:00+09:00",
  "note": "최상 난이도 두뇌 게임. 정답은 글자로 넣지 않고 확인값(h)만 두고, 풀이(x)는 맞힌 사람만 열려요.",
  "items": [
-  {
-   "id": "b261122a1",
-   "date": "2026-11-22",
-   "slot": "am",
-   "n": 1,
-   "kind": "암호",
-   "title": "세어 보고 미는 글자",
-   "text": "영어 낱말을 한 가지 규칙으로 바꿨어요. 규칙은 모든 낱말에 똑같이 쓰였고, 바꾼 결과도 글자 수가 같아요.\n알파벳은 Z 다음에 다시 A로, A 앞은 Z로 이어져요. 여기서 모음은 A·E·I·O·U이고 나머지는 자음이에요.\nTRAIN → RPDLL\nSTRONG → RSQTMF\nCAMERA → ZDJHOD",
-   "ask": "같은 규칙으로 PICTURE를 바꾸면 무엇일까요?",
-   "input": "text",
-   "hint": "글자마다 알파벳에서 몇 칸 움직였는지 적어 보세요. 모음과 자음이 움직인 칸 수가 낱말마다 달라요. 그 수가 낱말 안의 무엇과 같은지 세어 보세요.",
-   "h": "3b80ce44d4568ea9f5ef5c64eefd0eba9ff1c6d41da1d611dc0003862fda6699",
-   "x": "bR4N+NW6+kIzwHt6onDGCtK3ioRhGq+OONfanlR31bHSx+sYV6msZ/7Adts+j5CDCqHPS3+XU2jIGTPNpmVPcfj5CafZ3QsP8ThXTGeMH7Hxp0Gw3KGiTxNDApxxGYtFlMxoMYvmflHG/8LqfWtDCfUv46Qj8RJU5qXdt9RujmdGPHAWhn2snahJxGu/1rk65TgO6QGfW1rlELh8MI9VpYF/F9hZffR0Z2Zmu/DZJyBAFBL0e7QiwLts5rEy+r/gKrbg7xGtvj8GjS+UAuSq9RV1GDAZF16dJe6CxhsDtL3ZhmLLqDvbnw7MUuYaLj2DsCp31v/1Jww7zlTY334qwfyoa7dvjLABxgfjuG7mwW2n9Wu9z+DRvMUehZiVByHaEhgrTvhDVmuu6G+orl7ZS302MDjGp4q1JVUyqCraTsgpsR9bZzIdyCct0fk/BWHOeSmcSXvba6gRzLZzjmyg9tvquKjlUrv/FSd+8Jiz3BqrnZqzWiCL1IGTqLZgJk+RBg6FaEno+/FUZ5p6h1nAAWdckx0RzcmmOuYXkZSJDp14LCezaG5ovtYk3qeCJlvWs+QrhHTE2o/hPHZLdHuC",
-   "level": 5
-  },
-  {
-   "id": "b261122a2",
-   "date": "2026-11-22",
-   "slot": "am",
-   "n": 2,
-   "kind": "논리",
-   "title": "스위치와 세 전구",
-   "text": "스위치 1~5번과 빨강·파랑·노랑 전구가 있어요. 스위치마다 전구 하나 이상에 선이 이어져 있어요. 전구는 자기와 이어진 스위치 가운데 켜진 것이 홀수 개일 때만 불이 들어와요.\n· 이어진 전구의 조합은 스위치마다 모두 달라요.\n· 전구마다 이어진 스위치의 개수는 모두 달라요.\n아래처럼 몇 개만 켜고 나머지는 끈 채 세 번 해 봤어요.",
-   "clues": [
-    "4·5번만 켰더니 노랑만 켜졌어요.",
-    "2·3·4번만 켰더니 노랑만 켜졌어요.",
-    "1·3번만 켰더니 파랑과 노랑이 켜졌어요."
-   ],
-   "ask": "파랑 전구와 이어진 스위치 번호를 작은 것부터 차례로 이어 쓰면 어떤 수일까요?",
-   "input": "number",
-   "hint": "전구 하나씩 따로 보면 세 번의 결과를 맞추는 스위치 묶음은 몇 가지뿐이에요. 그다음 두 가지 '모두 달라요' 조건으로 걸러 보세요.",
-   "h": "baa3ccb8c81a76a60d3a0584c9a7e82d377d65dfa5ae4eed43d19f25d9fc16ad",
-   "x": "wVD7tjA3kA/sIKbCV0c7pICBR3utbuBvhguvW8BqfqP8cLwiu9QO8sApUN60ypUfyYn2i9+ukSbervvWXCeawsLBGJxIXRKz5vfKZX0NFj3E7F6zEz6PB7692Xuj8DstUumTcBFXA7eDl60HStJN3L0fUfV9EXMU/Yv4KzJ8nbtvZVeUu15BdWoKG8L/kdk29ZO9XFCzUGglxDNyX0Rc9yS/nMSySvPcdT4W2LutmnwFo9NQtOM+2EPSgGmekldEOJu6p15IOybv85r6s6lSdtwzdPvZCENa9Abkx+OtULz3ZLDZyeskhwSPAvyrWZKj+LHZpfky77n8HbNyUVSdRiclUpV2XrSTTK+APeObyOHhVs5CTQ0FSAZnUneXpUGoXkT0tmdM5SuGI0PGq+JhNUkOhlw8VhoivquYdFZf9jzupZNegGGCjBpa9S24v0OZFPlDxvIBLcX/IYAicT5aEFEbelMscjHaVFivWCzPh4UCnwABmzCSoWYsRJpVYUg2ahJk33aJjV6A9jPWQyO8AMNoZun+ZW110AQvJ/TNBJh43kTm9YVMAly1q4DqN+UXLWFE2bny4lHXOAmN/GAJsLD067M=",
-   "level": 5
-  },
-  {
-   "id": "b261122a3",
-   "date": "2026-11-22",
-   "slot": "am",
-   "n": 3,
-   "kind": "기호",
-   "title": "한 번에 한 자리씩",
-   "text": "아홉 칸은 맨 윗줄 왼쪽부터, 이어서 다음 줄 왼쪽부터 읽는 차례로 1~9번째 칸이에요.\n다음 칸은 바로 앞 칸에서 이웃한 두 기호의 자리를 딱 한 번 맞바꿔 만들어요. 어느 두 기호를 바꿀지는 아홉 칸 내내 같은 규칙으로 정해져요.",
-   "grid": [
-    [
-     "▲●★■★■▲",
-     "●▲★■★■▲",
-     "●★▲■★■▲"
-    ],
-    [
-     "★●▲■★■▲",
-     "★●■▲★■▲",
-     "★●■★▲■▲"
-    ],
-    [
-     "★●★■▲■▲",
-     "★★●■▲■▲",
-     "?"
-    ]
-   ],
-   "ask": "?(9번째 칸)에 들어갈 것은 무엇일까요?",
-   "input": "choice",
-   "choices": [
-    "★★■●▲■▲",
-    "★●★■▲■▲",
-    "★★●■■▲▲",
-    "★★●▲■■▲",
-    "★★●■▲▲■"
-   ],
-   "hint": "맞바꾼 두 기호를 모아 보면 네 기호 사이에 늘 지켜지는 차례가 보여요. 바꿀 수 있었는데 바꾸지 않은 쌍도 단서예요.",
-   "h": "9c52d5307862872c406bd664c9da80dbaa28d216812fe2152b5bba0544f0dee4",
-   "x": "LtrzEukpP3aZOSIWQXVUwUOHfkXl6Q97aFCggVBBWJDGM25ahkGT3Xcrdiqf7Avut3ziTVD3U9uX9mDuO04/V+MJX0JNttLpTtOqnDMHtPP8sOngSKlROz6yboQkYEVDWGNUTCOmXFNZdeOHbFMjaUdjQrkqck8s64DNiF+DLWsEauc+KXLWg5BkIJgz926me50ZstHLBpXHpWPauMYJ/41cMcz+OsssT+lruAYOoor5r/Mt4qGExuVKRaAPHxfwrFsg+Jdw353iOEn7V2tElEt05hPc0xLickpG6AAlMfuubssw/9+FF9YzXsNJYQQhbHLnNJNplociFodlShBU30yZi7tfUQutCCX8T/WX+5u6G+Xp88vxEqm1+JdB5ImJ/hpfP0hNVnt1m6srld/j/kntO5ZSgL7D3hD9+jlsHXWrwbe9pFWwfJCv7ElzNSZvJGH8ErqDa/139gXODStnpruOgdCkpISoXx3+wVb/kyp/ACwRxU3HSKwioMHsMsYk9Ts+ekmySULQjNJIZeuNQz6GGs8evFdZRB1peTVSMHQeHvxRS8zEQlAcWFC+NCYF",
-   "level": 5
-  },
-  {
-   "id": "b261122p1",
-   "date": "2026-11-22",
-   "slot": "pm",
-   "n": 1,
-   "kind": "수열",
-   "title": "스스로를 베낀 줄",
-   "text": "일정한 규칙으로 이어지는 수예요. 첫째 수를 1번째로 쳐요. 셋째 수부터 모두 같은 규칙으로 정해져요.\n1, 1, 2, 1, 3, 2, 3, 1, 4, 3, 5, 2, 5, 3, 4, 1, 5, 4, 7, 3, 8, 5, ?",
-   "ask": "?(23번째 수)에 들어갈 수는 무엇일까요?",
-   "input": "number",
-   "hint": "자리가 홀수 번째인지 짝수 번째인지에 따라 수가 만들어지는 방식이 달라요.",
-   "h": "556ef1cdf1d2bc420aa73a326c8d9864c34c925d1cdd479521666044a3910bd4",
-   "x": "hzwp7Uwg/1Gx/EBLwU5aOMWm0V5TAcxQ6lPpZ3JOoO54wMMWlU9RKsiev54og6j58xzJS88wpvDSnwRZ1ug94exVeXUypoQ+XUK33uxgTCnk155kuVKslERQfN/ixEAWDdo5pWaJL6W7SMeiZmC/cnJ9TAJBwPP7Jpw7hjlfFB18cSBOvpxhfI8ND9q9v1zVMuwDUPkVSpt/q3HFP1m55aKRablyYagxLRHmNw3c3R8UdnDRwyLvBchXJJ38ygFevyiOb9D6QQ4rtzI+wx4mRmAss1pAGjomPI0oQ+qa2Y4sPkdCl+AIwrXFq/9KoIiKTLlqyXKq+AjvvDvD9X1NadXfJP9xbkdYsgiJIuJTSQdZxuah5sUXfPI4gq9VVZ4z9G0IeKb5S40BnYXQaqrmE39Tqe/wZ9rNM//H8OEeuhbncNqPvP05cE82FxfIZfVzCJgEd99juYudQe3mvboy4HOx6VlOrjUFUMX9PdpEcnPmMlY=",
-   "level": 5
-  },
-  {
-   "id": "b261122p2",
-   "date": "2026-11-22",
-   "slot": "pm",
-   "n": 2,
-   "kind": "참거짓",
-   "title": "악수한 횟수",
-   "text": "1~5번 다섯 사람이 모임에서 악수를 했어요. 두 사람은 많아야 한 번 악수했고, '악수한 횟수'는 악수한 상대의 수예요. 저마다 참말쟁이(두 마디 모두 참)이거나 거짓말쟁이(두 마디 모두 거짓)예요. '가장 많이 한 사람'이 여럿이면 그 모두를 가리켜요.",
-   "clues": [
-    "1번: 4번은 3명과 악수했어요. 악수를 가장 많이 한 사람은 거짓말쟁이예요.",
-    "2번: 나는 1명과 악수했어요. 악수한 횟수가 같은 사람은 없어요.",
-    "3번: 4번은 3명과 악수했어요. 1번은 나보다 악수를 많이 했어요.",
-    "4번: 악수는 모두 6번 있었어요. 나는 1번과 악수했어요.",
-    "5번: 4번은 3명과 악수했어요. 1번과 4번은 악수했어요."
-   ],
-   "ask": "1번부터 5번까지 저마다 악수한 횟수를 차례로 이어 쓰면 어떤 다섯 자리 수일까요?",
-   "input": "number",
-   "hint": "똑같은 말을 한 세 사람은 서로 어떤 사이일지, 그리고 그 말이 거짓이라면 무엇이 무너지는지 따져 보세요.",
-   "h": "e06039435f1cc9f2e9d5dbca5403a47a015da1fdd158fc485eac262a2c7e3702",
-   "x": "GlS6LMnJvYOSdj0YcXlgcO26Vw7BKtmoHKQsjkoZ/60S5JFKvHKFOuJtI4wRIeP7vJWN4LaF+fpGaNlCk3rYxkp+9mzi0siQBAz6UaPBdgfscnE+41bxtL7e7heBgvQw76mm2TMhTYbnr1i09cQgl0sDuw/BR8aQkCOP4AqPmLLoLZr4Uy2v91cadlceB5nTlK0O/INtA3A+aX4r3dzKmkz0afXk2lVTM0KU/tbME0bGeQoMQ134rs+/5eqrDywrj6KeTNja/+a2CcsMBYtuvQ36iAMVmT6ED8MfvILlQG9rWzulIKXJXIX3fJd50NxKvM83fFskLG5uVTgtOshNFHRdo79NqMZHD8LtoGO84dkBS7MqD2ITEPLCQh/sColPM8142DdjFlpq8l6AxiAm4wbWPahbv0HIBJ49+74KAN//V/vjxvj78qNkI5q0vgZrLGrHm6pPY8kDPgE4maYrMEGbWxqriQIqTEa3odFx74uFOb0FjA2bFBM8Z4beLBDgfnnaNPq1IusrwafIVt9LqbjzXAbfQC2czPyWwT7BeR/tN1HMl+OHdOKvZdTf+GVHyTFrBrqe7L3X9P7O4T2RwDktobP+1TOhOjHm7nUgbjT9lvRKAzIE05K/cHUhCkBWT+XG6hmKWUnHiw8lkNtbsLD5g63+14vOY5onpRdwnZjtdSl66tX5btL8sTgaWGB7N04jr/SE2KVxTjQdWN0c0d+oc1mNOiMtg3e174VqUin+Eii44mHEgQdrPSrjTI1SLqXVTvEd1Fk8YYw7RRwv0j/w34oW3DVsFD4mY+FfrzQ2qFsdS5EQnvFwE3YZiEZFnfHE4PDYy9KO37S8IKZV087Qi1CU03z4ugmh9/smukz9ulXwdfBhvpfe0RZkxxVndb5X0Qlr1BAOV88Gp/rfzcQMkbsX9ZB8gzYgyd7socHF9lt9rVipTBSj3fuj6O+OAxm0Q4ABMXe6LcHpG58bJBtZLMgPiFn44Xgq8J3JKnVwSppzE5VpVq/UCwFB+bFLhSrCfSrQtJXcCJliNid1wUSsp1IYrOSu4D2PyHwpLBbvUC7dV5mpAOyzGzc=",
-   "level": 5
-  },
-  {
-   "id": "b261122p3",
-   "date": "2026-11-22",
-   "slot": "pm",
-   "n": 3,
-   "kind": "수리",
-   "title": "둘이 모이면 흩어져",
-   "text": "긴 줄 위에 칸이 왼쪽 오른쪽으로 끝없이 이어져 있어요. 0번 칸에 돌 4개, 바로 오른쪽 1번 칸에 돌 3개가 있어요.\n'한 번 옮기기'는 이래요: 돌이 2개 이상 있는 칸 하나를 골라 그 칸의 돌 2개를 집어, 하나는 바로 왼쪽 칸에, 하나는 바로 오른쪽 칸에 놓아요.\n돌이 2개 이상인 칸이 없으면 끝나요. 어떤 순서로 옮겨도 결국 끝나고, 끝날 때까지 옮긴 횟수는 늘 같아요.",
-   "ask": "끝날 때까지 모두 몇 번 옮길까요?",
-   "input": "number",
-   "unit": "번",
-   "hint": "한 번 옮길 때 변하지 않는 것과, 늘 똑같은 만큼만 변하는 것을 칸 번호로 찾아보세요. 그러면 끝난 모습만 알면 돼요.",
-   "h": "627ef2f2eda69a4ba3078453c464a0cf0c510b8876d530d3f7790d9618ecf7ab",
-   "x": "ydT94inTVAYMoyvmXf6Rsms8eB9vaRe3GDmPLLKBoqiZmX0nSi61iDsIU7qi0paYl+NI8/rJIIMNMiUE0/6/QBEIKjgcgNHn+TzfV/k85Bj9/wqb9NlFKpyWlfI7ppEmvFeU6kGHBYBHIc7t/uTQj/eQvvIPr1K+z3+ZIjQBbGNQ9rykSAofhc+OGHdiGpnxgjR3QRjb70ikQaSCtX5xiKz/MrZoWEWrubnBfGQXmUhACbcY1Q1LoPdV5TK1sjrs40Psfiu//jjpzknuW+1PdvqklMhW3xMzkoLGuylHuMBw7BksiK1TxMU1LcQ6GkbMqa8MJlvUckIxHrEMcWClOTIgHBzNoxuIGg2348nIpUrXsASQojjHW29L7ED+7JxQegDZ7WVvTNJuFlv2c5WOHBzy/X6gp8v5tSx0NZMSIOhykSiBmYpWQ6wJ6nnlDEE7tuk7QrKvm6usmSetqe+BFdzv5a54U99zPwNLHVavi480rh9VAgf0jda9EOXJkHYf1lw9J92ttua3sdXeSjfRXrUTKPvaDv8fQVeiK/EgJehS2B8NPlSPDGWZf+MiQdbimx3gJ0D79qoAiK6o",
-   "level": 5
-  },
   {
    "id": "b261123a1",
    "date": "2026-11-23",
@@ -5488,6 +5361,205 @@
    "hint": "바꾼 낱말의 첫 글자를 원래 낱말의 첫 글자와만 견주지 말고, 글자 수가 다른 세 예를 나란히 놓고 어느 글자가 어느 글자에서 왔는지부터 짝지어 보세요.",
    "h": "c820b80b76c84a3d8e041b1be7a29f38f666f9a535c8ac508ae89ae9d4cafd38",
    "x": "/oMYP4rlVNCNVUbKqcQV5ppnW5oo+v/IfG/QVKmJDC0tGG4E7gok1R+wX1GngtiVRZCEGmT5jPQkesL9W6aVQ4NVAMxjZi7eJzECh3UAz/j5WzeFY/5fogTbsIm5fkoMshanIFWdonF+X1XrsFE3arTf2zTJmGPYE5GKbSrIZXYGXXOvb3SMwIVz+lbsjMI9eAPPM4P52PY/OV572dGAmjh8rYXP8jjlFFu/YVGKVBCQfYaZo0OGlTqrYpU1tbJ/1To/VThL/86+BgF+HVG+KZWYpZ5UZX9MHVodRYBgCXN9Nd3lCgg9uPY5l24sW16+H9HI5rHEhhI67ezEW3HDUGRExRaSejMlTHEwxT/K8elWsEGshBWzJHPhTHn//tsZjjZbYLmywx3j",
+   "level": 5
+  },
+  {
+   "id": "b261224a1",
+   "date": "2026-12-24",
+   "slot": "am",
+   "n": 1,
+   "kind": "기호",
+   "title": "가리키면 도는 화살표",
+   "text": "칸마다 화살표 여섯 개가 한 줄로 있어요. 가로줄마다 둘째 칸은 첫째 칸을, 셋째 칸은 둘째 칸을 똑같은 방법으로 바꿔 만들어요.\n바꿀 때 화살표는 자리를 옮기지 않고 제자리에서 90도씩 돌기만 하며, 모든 화살표가 한꺼번에 바뀌어요. 몇 번, 어느 쪽으로 도는지는 바로 이웃한 화살표들이 정해요.",
+   "grid": [
+    [
+     "→↑↓↑←←",
+     "→→↓→↑←",
+     "→↓←→↓←"
+    ],
+    [
+     "←←→↑←↑",
+     "↑←→↓←↑",
+     "→←→↑←↑"
+    ],
+    [
+     "←←↑←↓→",
+     "↑←→←↓→",
+     "?"
+    ]
+   ],
+   "ask": "?에 들어갈 것은 무엇일까요?",
+   "input": "choice",
+   "choices": [
+    "↓←↓↑↓→",
+    "→↑↓←↓→",
+    "←←↑↓↓→",
+    "→←↓↑↓→",
+    "→↑←↑↑→"
+   ],
+   "hint": "바뀐 화살표마다 바로 옆 두 화살표가 어느 쪽을 향하는지 보세요. 양쪽이 모두 그쪽을 향한 곳도 있어요.",
+   "h": "e89f9e42f5213976dfb81da4f33e4529fcedf4de51713f6cdcd1366b78aa33fb",
+   "x": "PHQwjGT5Jh3U5RdYoQlmMkUDD+iMAaJzSheCIuRoSMg52Q0/gR0p/T/f/6QEyKcq3IU8JbQkFryDjrHk9UUi51OUuu3L/KEBGYhLLyr/IEniQiu8KuTWoiN/z1tankn+7exhfUlndOrH3flc4kHGcIy9IxeJcZmZ3XSywOEYCaCjNzk4vZc6tSKJAQ6dcVpqlzr50X9frLfBZ70rNhS1LmBXlrCKIrPIalgc9pXsgpJ0CdGkge+DUcVadkRSEK/yJ9ueoX7zPvyAtJA9eaGosGeD2SvRRRd9zba4/9IAeOS2zp9aT4VHrn5JvzSBU6NvKOu3xdc8NWOpPh7LasUcWA+sRMS9hCHGjJh0H29AxGwbpa/N1cL/rnf0eOk+hJR8vleUFCimU8JYxbK9Sy4JeDjxQ1od8Wk95HejadGbPPCfts802XP+vxJGpOz+CoZ4IVvECm+oPDcxN2cJ9VGybwag0azZX9k+owJPLj02LZUlCIbIMJGgpTpiHAED3eMYzmcixpj7VyFLstAfLM7dAJIXG97BjTykU70FXfWn8k1TrooKRbxzT2SsfQFajGEW2dMqUkYkgXVQOi/A5zC/yqRYb7oEnOlh7aBpycTCKXdFoKMVxJgy1dherlstUZ6pbMJfLQM5Q7iB1X4XYftVWAGgHinCBoGlMiibESERMg==",
+   "level": 5
+  },
+  {
+   "id": "b261224a2",
+   "date": "2026-12-24",
+   "slot": "am",
+   "n": 2,
+   "kind": "논리",
+   "title": "가장 먼 빈 의자",
+   "text": "한 줄로 놓인 의자 10개에 왼쪽부터 1~10번이 붙어 있어요. 두 의자 사이 거리는 번호의 차예요. 민준·서연·지호·하은·도윤·수아 여섯이 한 명씩 차례로 와서 앉았어요. 첫 사람은 아무 의자에나 앉았고, 그다음부터는 저마다 '이미 앉은 사람 가운데 가장 가까운 사람까지의 거리'가 가장 큰 빈 의자에 앉았어요. 그런 의자가 여럿이면 그 가운데 아무 데나 골랐어요.",
+   "clues": [
+    "수아는 민준 바로 다음에 왔어요.",
+    "하은은 서연 바로 다음에 왔어요.",
+    "도윤이 왔을 때는 규칙에 맞는 의자가 딱 하나뿐이었어요.",
+    "하은과 수아의 의자 번호는 3 차이가 나요.",
+    "서연과 하은의 의자 번호도 3 차이가 나요.",
+    "민준의 의자 번호는 서연의 의자 번호보다 작아요."
+   ],
+   "ask": "민준 1, 서연 2, 지호 3, 하은 4, 도윤 5, 수아 6으로 바꿔, 온 차례대로 번호를 이어 쓰면 어떤 여섯 자리 수일까요?",
+   "input": "number",
+   "hint": "두 번째로 온 사람은 늘 어느 쪽 끝에 앉게 되는지, 그리고 고를 의자가 하나뿐인 순간은 언제 생기는지부터 살펴보세요.",
+   "h": "308a5f8f0cd05b94134e3af5608e556f387002e74c00f396baf2a6fccf71249a",
+   "x": "8IU7nN7dOp9SNWdRCRi8R2+Cao2NnCfemWpzqehAcrLyjzwHCIlvUwym6yPfc5av66O0jlEwojrCZ8PgtxZLz607EfY3cLjQFp3s1mDD8KHSwFqsGqJttbzfVaEj3WgbfgwAVQZhUwaB7B7sAm6Lb3vl6mFXJXJrZqcCXNWEXZ7EI05zcnRnywOysoGu8Tu349bfyXUbeZ0r9+aI1c4leTe8L+IRnPsIWHpGsND+bSdqJnexgPT6vI6X4+oQhLdEYv8nNoLT9CrV2RxZHix++uigKyeG39u9BNmiqxlVowsFiLCTkTzGNzJzHo8EjJKJXTlXRG3JmcKTsEp9vcxstWOVYVpipK/V79nlIt5tD3xcWRIEggueKbO0REL/TWCzD+117Ws6yNpQC/4mhR2frQteztYPJ8oo9GJojBhHAusTQY0pvBPAamZcPRruDpD6oPD1POrCdsov/hnFmce0h3rpBxTnDmLFpxXD8+ypWJa0BTaHGPByuOocudq7m4UJ7RMs/BCEinogOufG3uD8XUs4nHXtfumZyT8KKTfXC7ELNyoeYXEYVmZImuxieI1KfIPaNuEMezJkD0aAR3ggIGh89VCQt6zxi17i0t8/2obKYDgDKaXNnQ4Z49GErzNzDfsxZ4RoutvZgUTVgEc1Qxyy3hYb1QpadJQOdK92mQpb0WPQyVNO+KbJv26mP7oWC++tAX9V+UBTXAj9owtz/7986d79B1HDGXOOe+9CSp3ZnPK6ZnAvfLKH/I6eidivA5i8Gu+0SO9Lqfg46RUyPVvBzm+pP7AGsGLps76qp2mOsga14eeOJey4Sifj9cqdC4WzK7ZEjyuW+HCxlVTo5MK9vsR3yRoDA00d5tzSGwdTMVVPHJjjrS6BhlLZ9zYhQ9/NG6FlX37NJimflu2fOCNKifRyTq8d",
+   "level": 5
+  },
+  {
+   "id": "b261224a3",
+   "date": "2026-12-24",
+   "slot": "am",
+   "n": 3,
+   "kind": "행렬",
+   "title": "셋이 모여 하나로",
+   "text": "4×4 칸의 수예요. 가로줄마다 맨 오른쪽 수는 그 줄 왼쪽 세 수로, 세로줄마다 맨 아래 수는 그 줄 위쪽 세 수로 만들었어요.\n여섯 군데 모두 똑같은 규칙이고, 세 수의 순서를 바꿔도 결과는 같아요. ?도 맨 아랫줄의 세 수로, 또 맨 오른쪽 줄의 세 수로 같은 규칙에 따라 만들어져요.",
+   "grid": [
+    [
+     "4",
+     "6",
+     "2",
+     "16"
+    ],
+    [
+     "3",
+     "2",
+     "5",
+     "9"
+    ],
+    [
+     "3",
+     "3",
+     "2",
+     "5"
+    ],
+    [
+     "13",
+     "11",
+     "5",
+     "?"
+    ]
+   ],
+   "ask": "?에 들어갈 수는 무엇일까요?",
+   "input": "number",
+   "hint": "2가 끼어 있는 줄에서, 2가 결과에 무엇을 하는지(또는 하지 않는지) 살펴보세요.",
+   "h": "3b91c87d92bc6b084ee54a9fdd32df1da9dab0193db15cae5fabc8095970884b",
+   "x": "0BCcjGuuukhL3KgQ9QBeqfy5Kxm8yly6MOfvL0vVRI77Rqeluv+fHF5Po9dUJmZJT9Zh1CdtjwoT8qVc67RpDy/UcCId3VYUdts9hkSWKoJ4PTqBvysTCxEICI9fQnk1UL4tob9pf/17Cc5kW4ml2T0Ic4HE0220F0AuwgFqHXvkXoOEd61i7qsxkWtBZbRP66h++yS+/kT++kb8/qrg2MltNGeY3bRfFu3uhZqwCsCdtoQ8MztPkDJXMo7UR/MxCDONfsWwjdBPZdlub2Z6DPv5+yzKk6m3RoNn5fxUjCzo9Ema3ALs8WIw2f7MCVLhm07BPWuxFd2wfHL55b2nkJaOOAVvVox+J6girOciHQ3/qHIU7mJ+VtOA+kEch5WH7Dor9WYqgYwjPw==",
+   "level": 5
+  },
+  {
+   "id": "b261224p1",
+   "date": "2026-12-24",
+   "slot": "pm",
+   "n": 1,
+   "kind": "수리",
+   "title": "두 단추 엘리베이터",
+   "text": "1층부터 12층까지 있는 건물의 엘리베이터에 단추가 두 개뿐이에요. '위로'를 누르면 정확히 5층 올라가고, '아래로'를 누르면 정확히 3층 내려가 그 층에 멈춰요.\n1층보다 아래나 12층보다 위로 가게 되는 단추는 누를 수 없어요. 움직이는 동안 지나친 층은 멈춘 것으로 치지 않아요.\n엘리베이터는 지금 1층에 있고, 1층은 이미 멈춘 것으로 쳐요.",
+   "ask": "1층부터 12층까지 모든 층에 한 번 이상 멈추려면 단추를 적어도 몇 번 눌러야 할까요?",
+   "input": "number",
+   "unit": "번",
+   "hint": "두 단추가 층 번호를 바꾸는 방식을 어떤 수로 나눈 나머지로 보면, 사실상 하나뿐인 움직임처럼 보여요.",
+   "h": "5cdc127fbe9068e9290c1d7d273727a3c5ddb2a0dd839ea5028db848799d65ee",
+   "x": "ZlI9fnZ2e7GxaEEwchOpHIwwfdgxLAiuoKN5Nms8Vng3MRdUOz8fy10LLjPujKsubzfEDlQKWSpjlWW+IKCCNm0lh3gCp1W8w1XJqFAd7EJeapqSzzuAlvv94VQaXqsVO60eLee1BSInNU6Q7oBLab57qkJdZNhhVgjVPnQzeGSTZAokc+KM0/dAtnrNUfRPYAFS1rgAk6w97c4YrVc8RCFz/QzfaBs32fJJsklxhRdwNdkpnov+xW2YwRdsxHaVWfrsLm65B5MNweug1kkCtRpE0bjW7SiYPahmwoSBvKE7DZ4MCeTHvZSgFPHMWy4yEqbbnF82uJ7QO2829K67lBNM9riwgUuGK7RcpJCBhIABY9Yn5awthCrLtXDTYYknwxxlttZiBjjJdrxIN6YMkzW+WM0xpxA+qSMYXCA8MrX81Q35tUbQMs3r6MKHxkvlg0h86tMplNzNct8Ojjw0XhsiOJwO4JwU0LB7olzS7CpcVSmSR1SKOaPo9exqTH2t2sj0XekesOpjxpBmU1+fV9AByX2BtvBcJoEtDkYMP76QLN/N4s8nwE6Aqzup6HC+gxKXbMqLsuFJ0Y0YNVWNInlEeUGWAp0sUeGIkkDFxq4EWoac0LZ7dwZFvj1uoJLDv1ZogijDrwpBTUBkVAoenR0+Ik/2R2kKmI2K9pua7HB1kqi+FXD/kP9QkW7y++VSW+S3SYNOzh/bF8lEl3bmUZB4LPFiRfHDhxYzIgNzTLh6EqOdJFXPWIlBhzjTTlISUXV+IjnBxuN7t4UvnUrt",
+   "level": 5
+  },
+  {
+   "id": "b261224p2",
+   "date": "2026-12-24",
+   "slot": "pm",
+   "n": 2,
+   "kind": "참거짓",
+   "title": "오른쪽 모자의 말",
+   "text": "1~7번 일곱 사람이 번호 차례로 둥글게 앉았어요. i번의 오른쪽은 i+1번이고, 7번의 오른쪽은 1번이에요. 저마다 빨간 모자나 파란 모자를 썼어요. 자기 모자는 못 보고, 다른 여섯 명의 모자는 모두 보여요.\n이 모임에서는 오른쪽 사람이 빨간 모자면 참말만, 파란 모자면 거짓말만 해요(자기 모자 색과는 상관없어요).",
+   "clues": [
+    "1번: \"3번 모자는 파랑이에요.\"",
+    "2번: \"1번과 5번 모자는 색이 같아요.\"",
+    "3번: \"내가 보는 빨간 모자는 1개예요.\"",
+    "4번: \"내가 보는 빨간 모자는 3개예요.\"",
+    "5번: \"내가 보는 빨간 모자는 2개예요.\"",
+    "6번: \"4번과 5번 모자는 색이 같아요.\"",
+    "7번: \"내가 보는 빨간 모자는 1개예요.\""
+   ],
+   "ask": "빨간 모자를 쓴 사람의 번호를 작은 것부터 이어 쓰면 어떤 수일까요?",
+   "input": "number",
+   "hint": "빨간 모자가 모두 몇 개인지를 먼저 정해 두고, 3·4·5·7번의 말이 저마다 오른쪽 사람의 모자를 어떻게 정하는지 따져 보세요.",
+   "h": "55ef96c183838cfb9265c2ff6fb2e41280f8255e34961faa854f2514f4ff9e0a",
+   "x": "f/AwKc+RfCb0Co+mBHgSmDY2wTI6u1Rkzi2m3T/e9N1OfF4vuwt8TrO/CP0YzdcWz1aqlOcPFA33Zg/yl92Tcvd7r27Na576YWLHZVaQR6yFCi5nNbS7WZTr7Tn0ooNW+pjgEnoQVYt93glo4Nfvuy3Dun/xkmkQ0dGoOLzSHpcP/FFAbrkR98PcVDIo6aDB2M4CYP+D55BozOhqCyMvxAjhSXkb6n1lO0jqcL0+uRAh7plLYkbsSLMq1WV4DrUJJTB3RIGqh5pFbIgb7QqeFoPu/Nr74YExGGm9iMPRIheekoS17ImZ3Z+FAwhQgArOgaHxFy/sncOoP2DbLxDQvQNi91Y0o6wy0pNdLoIxRUWkmE+djJBZxK/xAQ3q0HjwKfFImkjpvk+J/Szrah7XFR51jhYrum6ILYCiBx5tgJsDAhecCZY8N4vpOzWn7MDtgTs5wOib0vHY0CfBukWCu/RVH6PsZQ86eMHvnYVUGQdTZAakd1KoTO2wXLDwsA3bBXS/eCsBFR80fO99MPJBkWE2+jLS",
+   "level": 5
+  },
+  {
+   "id": "b261224p3",
+   "date": "2026-12-24",
+   "slot": "pm",
+   "n": 3,
+   "kind": "행렬",
+   "title": "지워서 맞춘 합",
+   "text": "5×5 칸의 수 가운데 몇 칸을 지웠어요(지운 칸은 합에 넣지 않아요). 그랬더니 남은 수의 합이 가로줄마다, 세로줄마다 아래 단서의 값과 꼭 같아졌어요. 이렇게 되는 지우는 방법은 한 가지뿐이에요.",
+   "clues": [
+    "가로줄 남은 합(맨 윗줄부터): 13, 18, 19, 23, 14",
+    "세로줄 남은 합(맨 왼쪽 줄부터): 17, 18, 14, 23, 15"
+   ],
+   "grid": [
+    [
+     "3",
+     "4",
+     "1",
+     "9",
+     "5"
+    ],
+    [
+     "7",
+     "7",
+     "4",
+     "4",
+     "7"
+    ],
+    [
+     "5",
+     "2",
+     "4",
+     "8",
+     "9"
+    ],
+    [
+     "5",
+     "7",
+     "9",
+     "7",
+     "2"
+    ],
+    [
+     "4",
+     "5",
+     "6",
+     "4",
+     "1"
+    ]
+   ],
+   "ask": "지운 칸의 수를 맨 윗줄부터, 같은 줄에서는 왼쪽부터 차례로 이어 쓰면 어떤 수일까요?",
+   "input": "number",
+   "hint": "줄마다 '처음 합 − 남은 합'으로 지워야 할 양을 먼저 구하고, 가로와 세로를 엇갈려 맞춰 보세요.",
+   "h": "6d5795061fda241ba5ce229d28ce73515412876d08a6be4b2aaa6f9e705f09a5",
+   "x": "fVfPYk/bqVAziI5CKjPLwaMR76CGkgceqMkh5G+9MPK9RFiUx9eVfZuDyevIZsgLrhTKsLb5RAcrWcnMv5CzJZv2WrIgks7MCItgJZqHwiHbj35fi8GrvqnSPGAtWcnt1MtMa54XyT++KnWSt6W2dxKeHji2LTKmPbqM8/zlUU3gnVPP5HD5+oLfHXOjLtQ7shZJIozUGoL8rnrNAXnJs1QYyNZJAwqJKm/ismOu1KAyvaNgiS/qOesaes8JGe/DpA0D+p0ZKhGOCWylKbQjBsv+F9Yw2U8VNukYxZY9Oso6DcsuMUSqtCzsSa6n9GSOJckFjc31VucvW7P5IExlBD0IR12Ga6aS+nd4w1hPzu2Cj57MVA8AI2XtCeOxbApziUchra09hnIRdZPV6Qioo3MZF05vr7NcWZEnSWpWcKvQfPLv+njL8RDck4YjTHF8Myz/FMISxQun6MaGJv4JDiXdcMF6wUDR52+3ZAmE03s7GYmo210pKMFECMXcC0jUjXpQjB5nzkellNSTmHLQD8RY71IfIdwmpewgZQHv7F+nj8znvsiccmaHPyL9o3ErWX6+OQ/z4E+pj8cXCKF9ekJqboWUjhgLTvoPveeJjmnzH+8A89eE8wZkrOMNFWT/0e5ozSllagbR0BOE1NYuLCUPx3A/v26ZLV6QqJgy",
    "level": 5
   }
  ]
