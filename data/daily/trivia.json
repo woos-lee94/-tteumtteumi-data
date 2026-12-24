@@ -1,7 +1,7 @@
 {
  "category": "trivia",
  "label": "오늘의 상식",
- "updatedAt": "2026-12-23T04:33:00+09:00",
+ "updatedAt": "2026-12-25T04:39:00+09:00",
  "items": [
   {
    "id": "tv01",
@@ -3722,6 +3722,81 @@
    "source": {
     "name": "기상청 날씨누리 중기예보 안내",
     "url": "https://www.weather.go.kr/w/forecast/overall/mid-term/guide.do?no=3"
+   }
+  },
+  {
+   "id": "tv248",
+   "title": "우유는 왜 하얀색일까?",
+   "answer": "속에 뜬 작은 알갱이들이 빛을 모두 흩뜨려서예요",
+   "body": "우유에는 단백질 덩어리와 지방 방울이 아주 작게 흩어져 떠 있어요. 이 알갱이들은 빛을 거의 흡수하지 않고 모든 색의 빛을 사방으로 튕겨 내서, 섞인 빛이 우리 눈에 하얗게 보여요. 지방을 뺀 탈지우유가 살짝 푸르스름해 보이는 것도 빛을 흩뜨릴 알갱이가 줄었기 때문이에요.",
+   "tags": [
+    "음식",
+    "과학"
+   ],
+   "level": 1,
+   "source": {
+    "name": "McGill University Office for Science and Society",
+    "url": "https://www.mcgill.ca/oss/article/general-science-you-asked/why-milk-white-and-not-green-grass"
+   }
+  },
+  {
+   "id": "tv249",
+   "title": "엑스레이에서 뼈는 왜 하얄까?",
+   "answer": "단단한 뼈가 X선을 많이 막아 필름에 덜 닿아서예요",
+   "body": "X선은 몸을 지나가다 조직이 빽빽할수록 더 많이 막혀요. 칼슘이 많이 든 뼈는 X선을 잘 막아서 거의 하얗게, 공기가 찬 폐는 거의 다 통과시켜 까맣게 보여요. 근육이나 지방처럼 그 중간인 조직은 회색 그림자로 나타나서, 명암 차이로 몸속을 읽을 수 있어요.",
+   "tags": [
+    "몸",
+    "과학"
+   ],
+   "level": 1,
+   "source": {
+    "name": "MSD 매뉴얼 일반인용 'X-레이'",
+    "url": "https://www.msdmanuals.com/ko/home/특별-주제/일반적인-영상-검사/x-레이"
+   }
+  },
+  {
+   "id": "tv250",
+   "title": "군대가 산타를 추적한다고?",
+   "answer": "네, 1955년 잘못 인쇄된 전화번호에서 시작됐어요",
+   "body": "1955년 미국 콜로라도스프링스 신문에 실린 백화점 광고의 '산타 전화번호'가 잘못 찍혀, 방공사령부 해리 슈프 대령의 책상 전화로 아이들 전화가 걸려 왔어요. 대령과 부대원들은 산타 위치를 알려 주며 장단을 맞췄고, 1958년 북미항공우주방위사령부(NORAD)가 생긴 뒤 이 일을 이어받아 지금도 크리스마스이브마다 해요.",
+   "tags": [
+    "역사",
+    "생활"
+   ],
+   "level": 1,
+   "source": {
+    "name": "ABC7 'The real story behind NORAD's Santa tracker'",
+    "url": "https://abc7.com/story-behind-norad-santa-tracker-christmas-explainer-military-radar/448262/"
+   }
+  },
+  {
+   "id": "tv251",
+   "title": "딸기는 왜 한겨울에 나올까?",
+   "answer": "대부분 비닐하우스에서 겨울에 거두도록 키우기 때문이에요",
+   "body": "밭에서 그냥 키우면 딸기는 늦봄에 익지만, 우리나라 딸기의 90% 이상은 하우스에서 겨울에 거두는 '촉성 재배'로 길러요. 보통 9월에 모종을 심어 11월부터 이듬해 봄까지 따요. 추운 철에는 천천히 오래 익어서 단맛은 많고 신맛은 덜해 겨울 딸기가 특히 맛있어요.",
+   "tags": [
+    "식물",
+    "음식"
+   ],
+   "level": 2,
+   "source": {
+    "name": "농촌진흥청 웹진 '상큼한 우리 딸기'",
+    "url": "https://www.rda.go.kr/webzine/2020/02/sub1-2.html"
+   }
+  },
+  {
+   "id": "tv252",
+   "title": "온천은 몇 도부터 온천일까?",
+   "answer": "우리 법으로는 땅속에서 솟는 섭씨 25도 이상의 물이에요",
+   "body": "온천법은 지하에서 솟아나는 섭씨 25도 이상의 물 가운데 성분이 기준에 맞는 것을 온천이라고 정해 두었어요. 그래서 목욕하기엔 미지근한 물도 법으로는 온천일 수 있어요. 반대로 뜨거워도 사람 몸에 해로운 성분이 기준보다 많으면 온천으로 인정받지 못해요.",
+   "tags": [
+    "한국",
+    "생활"
+   ],
+   "level": 2,
+   "source": {
+    "name": "온천법 제2조(위키문헌 수록본)",
+    "url": "https://ko.wikisource.org/wiki/%EB%8C%80%ED%95%9C%EB%AF%BC%EA%B5%AD_%EC%98%A8%EC%B2%9C%EB%B2%95"
    }
   }
  ]

@@ -1,7 +1,7 @@
 {
  "category": "origin",
  "label": "알고 보면 유래",
- "updatedAt": "2026-12-23T04:33:00+09:00",
+ "updatedAt": "2026-12-25T04:39:00+09:00",
  "items": [
   {
    "id": "or01",
@@ -4181,6 +4181,90 @@
    "source": {
     "name": "Merriam-Webster 'waffle'",
     "url": "https://www.merriam-webster.com/dictionary/waffle"
+   }
+  },
+  {
+   "id": "or248",
+   "title": "'칠면조'는 왜 일곱 얼굴일까?",
+   "answer": "머리와 목의 맨살 빛이 여러 가지로 바뀌어서예요",
+   "body": "칠면조(七面鳥)는 '일곱 얼굴을 가진 새'라는 뜻이에요. 털 없는 머리와 목의 피부가 흥분하면 붉은색, 푸른색 등으로 이리저리 바뀌는 모습을 보고 붙인 이름이에요. 여기서 일곱은 꼭 일곱 가지라기보다 '여러 가지'를 뜻해서, 태도가 자주 바뀌는 사람을 빗댈 때도 써요.",
+   "kind": "말",
+   "reliability": "정설",
+   "tags": [
+    "말"
+   ],
+   "level": 1,
+   "source": {
+    "name": "국립국어원 표준국어대사전 '칠면조'",
+    "url": "https://kdict.korean.go.kr/standard/search/searchResult.do?pageSize=10&searchKeyword=%EC%B9%A0%EB%A9%B4%EC%A1%B0"
+   }
+  },
+  {
+   "id": "or249",
+   "title": "'양초'의 '양'은 무슨 뜻일까?",
+   "answer": "서양에서 들어온 초라는 뜻의 '바다 양(洋)'이에요",
+   "body": "사전에는 양초가 '洋초', 곧 서양식 초로 올라 있어요. 양말·양복처럼 서양에서 온 물건 앞에 붙던 '양'이고, 뒤의 '초'는 한자 없이 쓰는 말이에요. 옛날에는 벌집에서 얻은 밀랍 등으로 초를 만들었는데, 서양에서 석유 찌꺼기로 만든 파라핀 초가 들어오자 옛 초와 구별해 양초라 불렀어요.",
+   "kind": "물건·음식",
+   "reliability": "정설",
+   "tags": [
+    "말",
+    "역사"
+   ],
+   "level": 1,
+   "source": {
+    "name": "국립국어원 표준국어대사전 '양초'",
+    "url": "https://kdict.korean.go.kr/standard/search/searchResult.do?pageSize=10&searchKeyword=%EC%96%91%EC%B4%88"
+   }
+  },
+  {
+   "id": "or250",
+   "title": "'선물'의 '선'은 무슨 글자일까?",
+   "answer": "'반찬·음식'을 뜻하는 선(膳) 자예요",
+   "body": "선물은 한자로 膳物이라 써요. 膳은 '반찬 선'으로 읽는 글자로, 임금의 밥상을 뜻하는 어선(御膳)에도 들어가요. 그래서 귀한 음식을 나누어 보내던 데서 '선물'이 나왔다고 흔히 풀이해요. 같은 소리의 先物은 그해 처음 난 맏물이나 경제의 '선물 거래'를 뜻하는 다른 말이에요.",
+   "kind": "말",
+   "reliability": "유력한 설",
+   "tags": [
+    "말",
+    "관습"
+   ],
+   "level": 1,
+   "source": {
+    "name": "국립국어원 표준국어대사전 '선물'",
+    "url": "https://kdict.korean.go.kr/standard/search/searchResult.do?pageSize=10&searchKeyword=%EC%84%A0%EB%AC%BC"
+   }
+  },
+  {
+   "id": "or251",
+   "title": "요일 이름은 어디서 왔을까?",
+   "answer": "해·달과 맨눈에 보이는 다섯 행성, '칠요'에서 왔어요",
+   "body": "일요일부터 토요일까지 일곱 요일은 해, 달, 그리고 화성·수성·목성·금성·토성을 합친 칠요(七曜)에서 이름을 땄어요. 망원경 없이 하늘을 움직이는 것으로 보이던 천체가 딱 일곱이었거든요. 영어도 뿌리가 같아 Sunday는 해, Monday는 달, Saturday는 토성(Saturn)의 날이에요. 나머지 요일은 행성과 짝지은 게르만 신의 이름으로 바뀌었어요.",
+   "kind": "말",
+   "reliability": "정설",
+   "tags": [
+    "말",
+    "과학"
+   ],
+   "level": 2,
+   "source": {
+    "name": "국립국어원 표준국어대사전 '칠요'",
+    "url": "https://kdict.korean.go.kr/standard/search/searchResult.do?pageSize=10&searchKeyword=%EC%B9%A0%EC%9A%94"
+   }
+  },
+  {
+   "id": "or252",
+   "title": "크리스마스를 왜 '노엘'이라 할까?",
+   "answer": "라틴어로 '생일'을 뜻하는 natalis에서 왔어요",
+   "body": "노엘(Noël)은 프랑스어로 크리스마스예요. 라틴어 natalis는 '태어남의, 생일'이라는 뜻인데, 옛 프랑스어에서 Nael, Noel로 소리가 바뀌었어요. 예수가 태어난 날이라는 뜻을 담은 셈이에요. 이탈리아어 Natale도 같은 뿌리이고, 영어에서는 noel이 크리스마스 캐럴을 뜻하기도 해요.",
+   "kind": "말",
+   "reliability": "정설",
+   "tags": [
+    "외래어",
+    "명절"
+   ],
+   "level": 2,
+   "source": {
+    "name": "Merriam-Webster 'noel'",
+    "url": "https://www.merriam-webster.com/dictionary/noel"
    }
   }
  ]
