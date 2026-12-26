@@ -1,122 +1,7 @@
 {
- "updatedAt": "2026-12-26T02:29:00+09:00",
+ "updatedAt": "2026-12-27T02:07:00+09:00",
  "note": "최상 난이도 두뇌 게임. 정답은 글자로 넣지 않고 확인값(h)만 두고, 풀이(x)는 맞힌 사람만 열려요.",
  "items": [
-  {
-   "id": "b261126a1",
-   "date": "2026-11-26",
-   "slot": "am",
-   "n": 1,
-   "kind": "수열",
-   "title": "열두 장의 쪽지",
-   "text": "일정한 규칙으로 이어지는 수예요. 첫째 수를 1번째로 쳐요. 모든 수가 같은 방법으로 만들어졌어요.\n1, 0, 1, 3, 3, 2, 5, 6, 3, 1, 9, 4, ?",
-   "ask": "?(13번째 수)에 들어갈 수는 무엇일까요?",
-   "input": "number",
-   "hint": "수마다 자기 순서와 견주어 보면, 어느 수도 넘지 못하는 선이 있어요.",
-   "h": "335ab41878ac20761e669919cd72535c0fae1cec5b83590e9fa6c023bcf6f274",
-   "x": "VKnBzroiXH+oQdaJh0JT7hkhXiq4kdCZXzciRwSCIkS72EbiTyIBy0OG67Fue/CG9orO7UFQavhYb5LfzbT/xBcCHC12SIi5Ebjt3elOnbj1Dkrv8ntG1taQXD5DFwBi77mkQnHcTfht2rYvt34hbw2xRSGhFLJHAss8RHWj/KOTIA4JmL9PRnQ1lMFrgcfFePvBoVbjcPCtPmXagqcieXeJff/de/usG5dr2OCwD5WuFzvX4+nEt+MrbeNc9ixn86KEXze4s1pM0uigGHBWpUHsGugAOLSgI+mi1VQjgH68oHwTpQU3JjD6P1iEY6zEc3Oa9b/1FzTeyvdwGfcM49Np9XJ/iWvmAzkgO8iTuRHGbGHejcR5E74Jx1Xf26Hbk2qSRaBluZDt4bryNEWAac+njcTqFJI8IvBCgFmcn5lP8sLfLgO21PLD7up+bBa6ezcm/kEForX9kUxwtbxgaZ779AtuYLW7aw90j9MO0xQLNmyloOq9WaX7Mq8H9/eFid4xDerycNt9EbUnRuYnaMB2GH3mfWXhnDXB",
-   "level": 5
-  },
-  {
-   "id": "b261126a2",
-   "date": "2026-11-26",
-   "slot": "am",
-   "n": 2,
-   "kind": "논리",
-   "title": "둥근 탁자의 음료",
-   "text": "민준·서연·지호·하은·도윤·수아 여섯이 같은 간격으로 놓인 둥근 탁자의 여섯 자리에 앉아, 커피·녹차·주스·우유·콜라·물을 한 잔씩 서로 다르게 마셨어요.\n탁자를 위에서 내려다볼 때 '다음 자리'는 시계 방향으로 바로 다음 자리, '이웃'은 바로 양옆 두 자리, '맞은편'은 세 자리 떨어진 자리예요. 단서에 나오는 두 사람은 늘 서로 다른 사람이에요.",
-   "clues": [
-    "커피를 마신 사람과 서연은 이웃이 아니에요.",
-    "우유를 마신 사람은 서연의 맞은편에 앉았어요.",
-    "물을 마신 사람과 민준은 이웃이 아니에요.",
-    "하은은 주스를 마신 사람의 다음 자리에 앉았어요.",
-    "커피를 마신 사람과 도윤은 이웃이 아니에요.",
-    "우유를 마신 사람은 녹차를 마신 사람의 다음 자리에 앉았어요.",
-    "지호와 하은은 이웃이에요."
-   ],
-   "ask": "민준부터 시계 방향으로 앉은 사람을 민준 1, 서연 2, 지호 3, 하은 4, 도윤 5, 수아 6으로 바꿔 차례로 이어 쓰면 어떤 여섯 자리 수일까요?",
-   "input": "number",
-   "hint": "우유를 마신 사람은 서연의 맞은편이면서 녹차를 마신 사람의 다음 자리예요. 이 두 자리를 서연 기준으로 놓고, 커피가 앉을 수 있는 자리를 지워 가 보세요.",
-   "h": "e91d0d2862885e34c1b3fd7f9d426133b895ca84617522c8b033814bde8a6b80",
-   "x": "zKPpt5JA5OTNWsU7zKdoGIwqk4m7MJOSXu9Z90rQ1+hsnzclGct26HZ3lr77KNE3a8mwK+rfKi4ReuxF6DOI4Z7ThKu2PdOswJkL8DMWMPtC7jWQ4z7PhNYmhv+YX3bQDWDbH7a2J4ECSpsCYVES8F4yrS5sgcT6daphs5niOaBIe4WAR+Y616PF3IvZC1bMmFUCjJg7P3142LlUS2Yx15bpPXQ4hDcnDhKJzZDRQ3RfycVssUytNGf0uDM228sN3KksfzQekYNUY8b1giujhZSjRAqZgDYlbyshu0AVdup7mKMv1BenX99weKbDEJwa0ZAlGHaMwQW8n4JSrLXBs2yhq54J2Ibo3Vp914WN4StIsVyrTmBjkAj7H3c2Kn2OwGR8Gj7aqpwnQWAbF+UP3ve7l4WjDXm/zcg8K+tRfkfnLDsw4krVuuF1KOlSX9FISxtNzI3GguP0k7gD15aqtv/ekr4pZxaV7ZH9vOBNV/t8nHB90K7Mq38j+4AFdnHRk5tRJkY5ndu7KUbDh0bs+PMc4T3VFmwH2r57U/3z6kjcnsu2h6xb/NkOxGkACiEujNAWvOGdRegbV/SVepRq9T5/coFqjbjVKHScilWpiXNl4UOHsZGQ39sdtNQj6k3Ggi0sf5T+yON7gcDJfoOD2VVpYZwVPQ75qd2wHtUUmzC7L0krBEI=",
-   "level": 5
-  },
-  {
-   "id": "b261126a3",
-   "date": "2026-11-26",
-   "slot": "am",
-   "n": 3,
-   "kind": "수리",
-   "title": "짝지어 받는 사탕",
-   "text": "여섯 명이 둥근 탁자에 이 차례로 둘러앉아 있어요(수아 옆은 다시 민준이에요). 저마다 가진 사탕 수는 이래요.\n민준 2, 서연 8, 지호 7, 하은 1, 도윤 10, 수아 10\n선생님은 한 번에 바로 옆에 앉은 두 사람을 골라 두 사람에게 사탕을 1개씩 줘요. 사탕을 빼앗는 일은 없고, 선생님 사탕은 넉넉해요.",
-   "ask": "여섯 명의 사탕 수가 모두 같아지게 하려면 선생님은 적어도 몇 번 사탕을 줘야 할까요?",
-   "input": "number",
-   "unit": "번",
-   "hint": "한 사람이 사탕을 받을 때마다 그 사람 양옆 가운데 누군가도 꼭 함께 받는다는 점을 생각해 보세요.",
-   "h": "ded8b5543e1fd339564d38a11ef8423c96227d804684be6f54df12359aae485c",
-   "x": "k86auG44jTUfo5m1XGn7ZAgGgKgmH2AXm1p5/XRMT8IlB/6198jKsBnU9+m9W7WSU6dCvYmZwaaapCJ5/3K8fy9CrPAQJ2vn5a+W4mL7sv4dEhq977JvUR0uD7/RKj7HZRrfLWm+cqGdZ9IhmyM8b0TLHZS9Xr9EhXWC/n5Xsx7E9xj9anT2KF6vhvcrFMFfI+xliCFM7L558yKBnm4+PRZkf01gYRQw41NeeaP2IMMiqq5XPOkM0/aFuDM727TKIwN7BtabcxhTgnxjovziAJdd23fr/N1SIqb8OEpcXIFW5wjhE5AUqNOlIhYP6Up7D81v9HwDywx32gGNkzxenXnrfr6OwQ8qYiTw/ZscxXLqexWNM3aJCihp4+jkJVU7QlYfr98xhsJ4euljrZAUtf7Da6pm9WjaOJrMXuVRa273gZOFCjXN2QZSrrWElLRcPUbtJ8E5sfYj6DSXOKwW8PV/b1AXLsk+rjuqkPAe0YR355ODzB2JZpAa/9y7P4ySLB2RQZs4IJUOxZVetNh0fIE5CzuZF4cgntZzqUYgbG/fA2cFZ84evgPOrfVO7rTSRXVCdrsePvuedXbLLWw81AL4Xmz8TUl10rb2oMGQzoCEkZlLli7X/ebhe8mIz7i/ePYdt7kCMJJicLnf6g5LRm5uMvVgphI95Y2pXwd2pguBsqN/B8ZrobtV6S6wol7KsxV9CXmguVbC",
-   "level": 5
-  },
-  {
-   "id": "b261126p1",
-   "date": "2026-11-26",
-   "slot": "pm",
-   "n": 1,
-   "kind": "참거짓",
-   "title": "거울쟁이의 자리",
-   "text": "민준·서연·지호·하은·도윤이 모두 같은 쪽을 보고 다섯 자리 의자에 한 줄로 앉았어요. 자리는 왼쪽부터 1~5번이에요. 저마다 참말쟁이(말이 모두 참)이거나 거울쟁이예요. 거울쟁이는 왼쪽과 오른쪽을 늘 뒤바꿔 말해서, 말 속의 '왼쪽'과 '오른쪽'을 서로 바꿔 읽어야 참이 돼요(왼쪽·오른쪽이 없는 말은 그대로 참이에요).\n'왼쪽에 있다'는 자리 번호가 더 작다는 뜻, '바로 왼쪽'은 번호가 하나 작은 자리예요. 그 자리에 아무도 없으면 그 사람에 대한 말은 거짓이에요. '사이'는 두 사람 자리 사이에 앉은 사람이에요.",
-   "clues": [
-    "민준: 하은과 나 사이에는 아무도 없어요. 내 바로 오른쪽 사람은 참말쟁이예요.",
-    "서연: 민준은 내 왼쪽에 있어요. 지호와 나 사이에는 두 사람이 있어요.",
-    "지호: 도윤은 내 왼쪽에 있어요. 내 바로 왼쪽 사람은 거울쟁이예요.",
-    "하은: 서연은 내 왼쪽에 있어요. 거울쟁이는 짝수 명이에요(0도 짝수예요).",
-    "도윤: 서연은 참말쟁이예요. 지호와 나 사이에는 아무도 없어요."
-   ],
-   "ask": "민준·서연·지호·하은·도윤이 앉은 자리 번호를 이 차례로 이어 쓰면 어떤 다섯 자리 수일까요?",
-   "input": "number",
-   "hint": "왼쪽·오른쪽이 없는 말은 누가 했든 참이에요. 그런 말부터 모아 자리의 뼈대를 세워 보세요.",
-   "h": "d980a6541546425d8714667441c46bebbca6fa74088eb39242e2a58b954f8067",
-   "x": "XLEW8YAj/dsKY2pFvnw5VTsU9WrywDkn0XYvcpUfA74S062pXaelFE2OAl6fj+fnxiHFlpkFvnF7JvSAOjAMiInWNJb56apVZF7qOlijFNLHiVSSqmulQPFdvRw4ZSK0oVxZ3B3mP1Am1gOzYABZwfe9RL4DpfI3zfK3+ZUnLP1z0FOlnQmc8ngLhwVly6d0RWB9WHe8waTAQ16UTJ1UpzjzqEF5Zvp4Zv0wyxsRkpwpSmatVQs4FP41+VlXQSE1m2b4EzCruBzZMEki8pXlz5AOtnnYqPVoW6tV6bq/NbZrssGyxlpt12cUoFkMyzQ0EjMseCkzi0Asei5axQMOpuuprZ8z1J3dbNnYzMH4+8ZPh5qq15X4GUlnti3PA6+uldtOGN/am0s3FQ183KOFd+DdCxhz3uL0bHoKjboOPevwcs3NbT5JeI/+tSoYmTSBT1REKfK1+neyregAgA+eMbbHvBhajaTSpFTFVShf9VwA0mlNAU8q/wd2PLUYpbo2dxexiizauvDtRVxhELmj5ctAFzWwbgp8wqJOx+HXrMZiETkmcBnZpBIEtmKziDE2z8ff+Qe9MCVHc6r9WRyqRCuuZO2ERQP6WZmY7hvs5HTY57GRMMLMKQ3UPeb/X70SQPUheSqF14taXXoG+V46SqAqszONauFKUWVOv+yaJdd3/iEo+wPdb0+E56Q8y/LnNaVod/QhS1Cc2VhlzbEzFnLAGMC5VtRyLwQGPfEYY8z9CbQvfSveO3VHFJPeALTh",
-   "level": 5
-  },
-  {
-   "id": "b261126p2",
-   "date": "2026-11-26",
-   "slot": "pm",
-   "n": 2,
-   "kind": "암호",
-   "title": "한 번 훑은 낱말",
-   "text": "영어 낱말을 한 가지 규칙으로 바꿨어요. 규칙은 모든 낱말에 똑같이 쓰였고, 바꾼 결과도 글자 수가 같아요. 여기 나오는 낱말에는 같은 글자가 두 번 나오지 않아요. 알파벳은 A, B, …, Z 차례예요.\nTIGER → IGERT\nMOUSE → MOSEU\nFROZEN → FORENZ",
-   "ask": "같은 규칙으로 DOLPHIN을 바꾸면 무엇일까요?",
-   "input": "text",
-   "hint": "글자는 그대로이고 자리만 바뀌었어요. 어느 글자가 얼마나 멀리 갔는지, 어디서 멈췄는지 보세요.",
-   "h": "414a90c3509bb8faa9975a2a67abb377e93573f25de8ca91f8261e73b23feabe",
-   "x": "pqE6d63rCAop5V+LKO7/UyFwSlk8p+ls7mZzl/9FdGDfpBYPvPJ02n1E9GPsfF7CxCd4n//aCsXvdViGZoSpjXp9sPNnO4PJ01YxenSw4OJaAbpAsyLNiy+9YsMJtiNVhKu9UZZSgFoDOF57x3T6FWngTZD8Xob89uoKBLxE37BC8FXlHtM2bnOwRa/Nrv8l/z7jAstygHpKpPi4huzZKIE4beRXWCzR+HHAuryJzIZOnKDalrO2mLaHtotWYqgK3cB3Mta3i8Fw5w4YJubbiMMFgtmTmpnwRAFts2/bPfgzA6ms9QYcEXfC6bowZfwj4RU7wcRQiiXcgKFx/3p6nZIsvJo7ED4/EKSunx1dGOte5nWIWhtLiOJyQpXcdBfa/lBaglFJvq4LQqS+rv5W+MVAtrb47gtvnsRGqoeVwHIafJR1AKi4u4jop7bvMDJIRpJZsloVmhutwIIoOhAEEYZSS7mIyJincULVeYCW748sRizc5XnCIEuyeM6qsno/8cHLLyKMd3zEd5sHFYciEd4gpbvryWJLOzgH/gJ/sFFYqVf3b9EEL9m1lPtKWFlBmUJS5WB4EVP5ME6xgAkO93CzXaXAx3RfwE9gFDtkQ1yuepElxcG2CDVNaD++taMOnpxqOWXp/+bFYxbu",
-   "level": 5
-  },
-  {
-   "id": "b261126p3",
-   "date": "2026-11-26",
-   "slot": "pm",
-   "n": 3,
-   "kind": "논리",
-   "title": "겹겹이 든 상자",
-   "text": "크기가 1~6으로 모두 다른 상자 여섯 개(빨강·주황·노랑·초록·파랑·보라)가 있어요. 큰 상자 안에는 더 작은 상자를 넣을 수 있는데, 어느 상자든 바로 안에는 상자를 많아야 하나만 넣었어요(그 상자 안에 또 넣는 건 괜찮아요). 이렇게 겹겹이 넣어 몇 개의 더미로 정리했어요. 혼자 있는 상자도 한 더미예요.\n'안 어딘가에 있다'와 '안에 든 상자'는 바로 안이든 그 안의 안이든 모두 쳐요.",
-   "clues": [
-    "노랑과 파랑은 서로 다른 더미에 있어요.",
-    "초록 안에 든 상자는 모두 3개예요.",
-    "주황은 빨강 안 어딘가에 있어요.",
-    "보라 바로 안에 주황이 있어요.",
-    "파랑은 보라보다 크기가 2 커요.",
-    "초록은 노랑보다 크기가 1 커요."
-   ],
-   "ask": "빨강·주황·노랑·초록·파랑·보라의 크기를 이 차례로 이어 쓰면 어떤 여섯 자리 수일까요?",
-   "input": "number",
-   "hint": "보라 바로 안에 주황이 있으니, 주황을 품은 빨강은 보라까지 품어야 해요. 초록 안의 세 상자가 누구일지 따져 보세요.",
-   "h": "b630705bf3c703167182e02ec9a114f86e913ca25e89493c5835c796221403ff",
-   "x": "MaX6/R0vO0vIwc65xB/CZqGIMNCZbar4ChZbtNokvGEplVPfxd4O2/vGW5+Y6DTAaZZa9wlRhMC1ABZeY6hCZfehrmH74GtWkaXcgYmtrzZhnIVYFsS9gWB16limAPJ9DrT6IeHO3DPcWtX6QoFTGLUmrmjxS6azGIv08NlK2BPkR3UsSmL+JJrobd1AbdqJIVfjj4QKRQ1OusBuCA9hxzo0Kdjs2uY54VtVTAo109agqy5pPCIR6VePT7QIhjCeaH5W4LK1w8qj6du1B0tfqKQ6s0VA9N4dclZoB43pWmr3yWnQfXrTYyIZsK+waNgFLnq4i3e7M9D8xh3Py6Z7wNDRFEGBdxy/KUFrFSm1cKdNvlK8TYMTkAofH6KsbvKzZz35O88HJWL5cO+nGRtr8Mowh45zQ5SA+IQ1wnrdEe5DTqY5WtXh/neCJS1fK3vUbAX9/2HEvFtx4/+ol+LxW78Ht4WsHg9JA5+bcIhJBM1aSDf++srRxYju55joyXBZvChspERuexDyIfzvu59o5PmL6HuPNoxbQOSXBfeMJ6IqRxahK0Cfi5QpeCVPfD1UWjGoIOtHwwOF/ig1jJeMCE5R5OOUFpkUP6ZvSiO/hXVMSAr0NyNyYfqoR0dtxvBHt8lYy1oh0O0q9TyVW1ninPmCUCEdgz56TUQq7ZS+GL4faK547nkcmCX2F8YC",
-   "level": 5
-  },
   {
    "id": "b261127a1",
    "date": "2026-11-27",
@@ -5416,6 +5301,155 @@
    "hint": "C가 3일에 물을 받을 수 있는 간격과 첫날을 모두 적은 뒤, 그 가운데 D와 12일에 처음 만날 수 있는 짝을 찾아보세요.",
    "h": "39669062db56ae18160422883a3218a97ebb68059a0669ce703e26a4afc99d1d",
    "x": "66GuXyJvBh0B1UMEDPmDEqn1utWvpQmC2uRseng2kSilTMST4idnk8C0Y3EJsXIxeB13BDz15pFkgjtqupy87PRtO8RfrpUycYvksrdmUbOla96fpXwkIPBmMM55DjWOf7FVxusI5zxaaG1ijASnOsJjFpSnBPnf+5wxn3FpueILMzcPcRj7R0PYo9F81IcNJxXIeTT/LLdV11CeAeOy8KFFYJ3CnGAYA1HSuXrF806y5LfB2FlQubmMy/CBYKDs6XXzdGITCXfytNrwV1emN7ndXpxGV93tXXxYDdgI2Kl4qvrf52cEEiqy7mmOGa/r58Qqyi+ikTzccudWdVfwrGN06y+DEMaCYQfIXgNSC0M36d9KyFAAPyoMTqn2ZPdzlLBsWmLOpKBUx3iN78Pztrd/CDinrOPse5K7HXD8eQJ6KJ1TnlERS5+/99x+rjGI5oombEht/OQtyg7P2rBiavGRUHCALITZ7gAj8no/E8VX7P0fR9diSWiJLgqV6epZgFxVA1xQ9Gk1pOtPPnBGKdEjVU9SELhm/PshOozyLEoR1UrML37x2/rFMoUEk4fTA9ENyYM2ae0g6cfGNH/sK6yUSJXeOyLNH88W/AKtS04z5rru3i5qllaDCA7eCdiJlBiAxhMNqI77TteltpKL64I5o+VSuRKwhra/u/boj/Z+rkXJ9Ion99BXanikKLluVAmBLuf8X72B+TfGEkGANc9XifvZoWvPKI1ythw1JSbfqgmu",
+   "level": 5
+  },
+  {
+   "id": "b261228a1",
+   "date": "2026-12-28",
+   "slot": "am",
+   "n": 1,
+   "kind": "암호",
+   "title": "세 배로 뛴 자리",
+   "text": "영어 낱말을 한 가지 규칙으로 바꿨어요. 규칙은 모든 낱말에 똑같이 쓰였고, 바꾼 결과도 글자 수가 같아요. 알파벳은 A, B, …, Z 차례이고, Z 다음은 다시 A로 이어져요.\nBANANA → GESGUI\nAPPLE → DXYNT\nHELLO → YQMNX",
+   "ask": "같은 규칙으로 WINTER를 바꾸면 무엇일까요?",
+   "input": "text",
+   "hint": "같은 글자가 자리에 따라 어떻게 달라지는지 먼저 보고, 그 몫을 덜어 낸 뒤 남는 관계를 찾아보세요.",
+   "h": "50d435732c874480ba93174eb9e3cebb32ea1aa69f0997aa711e604d8a6b8c10",
+   "x": "NzrCqOGMcr1rsOTFA98wnoF0bzFfNNQbOwMC7ep4ETjTWUoaoqqRxvbBxh0H9Gw9+45zRqlPZX0Zgj1i/lQNlhefXQxGwnFoA2wAnPOj7nEN9rvK0Mm7rKslaSzZk0KgDKDqU88kdQ1wNBopN+V8CHnNWSsjTDO3RNAoY58DFW4aoNr8w3DU7ovB3u3g0S24TEvibj7C7LBxTVQgJcPh6DYfl0XnAfqXN6DkQ5/XNvMvKqYIFEh0eQTNtHL4EjAGc8FF8jAH828CddSai5/2xcsJWZR6Vbw13df+s/1TSmVTwjCpXEICbmW56TIoO9YbEBH7JmZlUcJT5QVc+tTE2hSPzRzH1UTHI+9nEUCCGI/y4NG6663HkWBfHRBLShqA99oGgCPY+fiKR5U9iiEnhFAAXASvLkCZpyPBiE844XrTjNuv6PO7owQ1yswrk9CZN8ZYZ3SB2/l4YXxL4aSn4fXkmXHhfBSyo+jxaGvoMEPXp+GPmtFDz2hrjx8Ln6LoToxoUXK0C55yVUFtIk/kEp2aEojMjoEUrvGoaSXbxGypX15Yu0iUYF9cUNepCkm+cr7masgxr9fNl6l3QXQ=",
+   "level": 5
+  },
+  {
+   "id": "b261228a2",
+   "date": "2026-12-28",
+   "slot": "am",
+   "n": 2,
+   "kind": "논리",
+   "title": "줄째 바뀌는 등",
+   "text": "4×4 판에 단추 16개가 있고 단추마다 등이 하나씩 붙어 있어요. 단추 번호는 윗줄 왼쪽부터 1, 2, 3, 4, 둘째 줄 5~8, 셋째 줄 9~12, 아랫줄 13~16이에요.\n단추 하나를 누르면 그 단추가 있는 가로줄 4개와 세로줄 4개의 등, 곧 자기 등을 포함해 7개 등이 모두 켜짐↔꺼짐으로 바뀌어요.\n처음엔 등이 모두 꺼져 있었어요. 몇 개의 단추를 한 번씩만 눌렀더니(같은 단추를 두 번 누르지 않았어요) 아래처럼 됐어요. ●은 켜진 등, ○은 꺼진 등이에요.",
+   "grid": [
+    [
+     "○",
+     "●",
+     "●",
+     "●"
+    ],
+    [
+     "○",
+     "○",
+     "●",
+     "●"
+    ],
+    [
+     "○",
+     "●",
+     "●",
+     "○"
+    ],
+    [
+     "●",
+     "●",
+     "○",
+     "○"
+    ]
+   ],
+   "ask": "누른 단추의 번호를 모두 더하면 얼마일까요?",
+   "input": "number",
+   "hint": "어느 한 등이 몇 번 바뀌었는지는 그 등의 가로줄에서 누른 단추 수와 세로줄에서 누른 단추 수로 정해져요. 한 가로줄의 켜진 등 개수가 홀수인지 짝수인지도 같은 방법으로 따져 보세요.",
+   "h": "a1065cfedd53520e93139fd50a2c976cb82342e620c9eca5c08a90f26779b37f",
+   "x": "+ane74rTPMQhtvumPXMVO2hto6iOtnQtwvJZcfgKQmzAFM8Zk5GASs+KqoIG/jS3Yo++JWRIxfmbAgJkCfTNgKaGMG/+xkE0ZWbJEGdGS+3Hm7n/HAm9rND4jF3oApd2h9bnAcj6uPXLZw/bIAh03Rev6TaI0u7HpiZRxoEKriEdu0jQW1zK7R4dcmvqQ6A9kf0v7ENa6JLCjAVxAaD8d9FnnoJAh4rJvSQ5+qudoFV2InYVSvozYUGrnI2slo7B70y587rxG7/R1svCFCb7yWNn/lsSiU3VKrfaaCGnwzAqvouiEA6tRVF93GWk/EvwYXDwuYfifnQ4ybjyMwDztU7h0Q+wfBQS1SzWjb605a9f/ykcgmvEOpRk1xLJCuUbEPAaalfqIAgqlorT+bZzRR8VcJ9QVaBsP6JCg8cvo8pULMF81Xdrvi0mtKnNtxKTK3ftejb8lIT+U+bZiRavS3MVWtltj6Frv7P3JFvOSPv8bw7cZwe+a0akZMJdlV9Dp02+bmsvNmWyca7BeshtpLZ7fIMBPaeu3ahtIfRZMbk2OsYSw/vqLsvabKEviRXsZxXV7KBo600HTox8eugTOldYr0clY97suxNcwZ9vKFS0jJ0laZ9sZQXL2USQqXRin8R4zFREZc+S6ANLyASvM5fFknTx+XNsHpU3SpH6jghiywW23wJQ1PNIcfaWK1tp7fAneMfaaQkeJpnkp6vrqA8kzo+pMpEeQW40AEcGTKAj+PmIoAr+QE5+iRe+A745roJragf6YYxgNMa6BqACWpYHQeHmSJCjUHWsJFFjz2q0vgDmuETdcOlLhZAwNCKCrLgylzveRHSUYeBIfGXi+ANkEhqgfsXad5BR",
+   "level": 5
+  },
+  {
+   "id": "b261228a3",
+   "date": "2026-12-28",
+   "slot": "am",
+   "n": 3,
+   "kind": "기호",
+   "title": "양옆이 정하는 기호",
+   "text": "칸마다 기호 일곱 개가 한 줄로 있어요. 가로줄마다 둘째 칸은 첫째 칸을, 셋째 칸은 둘째 칸을 똑같은 방법으로 바꿔 만들고, 세 가로줄 모두 같은 방법을 써요.\n칸 안의 기호는 고리처럼 이어져 있다고 봐요(맨 왼쪽 기호와 맨 오른쪽 기호도 맞닿아 있어요).",
+   "grid": [
+    [
+     "●■■●▲■▲",
+     "●▲▲●▲▲▲",
+     "▲■■▲■▲■"
+    ],
+    [
+     "■■●■●▲▲",
+     "●▲■●●■●",
+     "■▲■▲▲●▲"
+    ],
+    [
+     "■●●■▲■■",
+     "▲▲▲■■●■",
+     "?"
+    ]
+   ],
+   "ask": "?에 들어갈 것은 무엇일까요?",
+   "input": "choice",
+   "choices": [
+    "▲▲●■▲▲●",
+    "▲▲●●▲■●",
+    "●▲●●▲■■",
+    "■■▲●●▲●",
+    "▲▲▲■■■■"
+   ],
+   "hint": "새 칸의 한 자리는 앞 칸의 기호 두 개로 정해져요. 그 둘이 같을 때와 다를 때를 나눠 보세요.",
+   "h": "fb45b8d9413b4654f89a2a2396e0f1423617a2bd755b37f22140733ebc576c9c",
+   "x": "ntmWg+P97ea+xa2W2QtUfxKgzCWuxOsYdSqSjeJUJsJlQGSP+5zZjYYXfxg8DGVn5kViR7PCX6D8Vjn17G4myLvOh3aRhki7zAMCXm7qX1X9iwl6vknKCuWCb4JWAfsV31Cjg2r+7euqFPW+smobb6+1EGrVt2ogtul+y2YizdoFVhA9XvIAJf+8PI19p+r4jbhJfPyCSjHPOtdvRiJ1por0rvhPDh+IFVg53h1i6cJ/KO6sFmI/SUYN5rQ7YcC91/jt3MCRyHBb3pTRyMMXmgxqXE36Ix7iX6HQflKs+yL7m24LGf3s+HOqDBrJGVT6kj/r/F+zUtgqYSaqfDzjAHhfXO7AKGczaIsRf2uKkSXxt28t2NdV1MsyuPjCIGKEpYDQzAmEZe1+OXk8/sEVefDHZerJnIF4FsDE4gk6O0HTeEOM2iPMLgIjDgcaPoacDRFtVmCC2vj8L25oEz938t6UUJ67FiWpb0vNIgqbzGShD1uty/WuASeg4lalRZR/4LEYxLMNMepe",
+   "level": 5
+  },
+  {
+   "id": "b261228p1",
+   "date": "2026-12-28",
+   "slot": "pm",
+   "n": 1,
+   "kind": "수열",
+   "title": "나머지가 고른 길",
+   "text": "일정한 규칙으로 이어지는 수예요. 둘째 수부터 모두 바로 앞의 수 하나만으로 정해지고, 늘 같은 규칙이에요.\n5, 13, 51, 17, 37, 147, 49, 195, 65, 133, 531, 177, 59, ?",
+   "ask": "?에 들어갈 수는 무엇일까요?",
+   "input": "number",
+   "hint": "작아지는 곳과 커지는 곳을 나눠 보고, 앞의 수를 어떤 수로 나눈 나머지에 따라 무리를 지어 보세요.",
+   "h": "319146e59a7ea543108c3709975b3fb03a0a6990646830c3bfa5a4700d2ae5e4",
+   "x": "TyjwLgS9G5dZe3/wCj50g2NhBVPGPrsgAjnts8SnenTkdZYcPtme8wJnm9f6scrZa8XN89vJgyad4FsRfWtFt3+dgEbnrqtqO0WVsiF6ohthghlJL97oyA+6awAH136hjyPKuODnRpZzmsZOqzevMa33GqKDXpGWMGayYdTtd4VtnDg1+DZ47BSV/RM0g4asB8PfyRt1JWV3qL4ltZ6aLvPXjv34UmwEvoDDiUaM8BYQAX0Oo/00gu9jaYHK3Kp0dRFYfzsg37zE2PMbxLJRyLbYeK0Kkd1xS3hWiCn9wuIo6vsw8BTZ1blzx4Ey9UmJJIyXsAfLFzKai9JKXtCLDy/PIpL4rM9yDD5vvkXRymWPmsVOpjTu9FLxCEp5XOOXWInInl0X06rAgheYO8VWAA8WK+cdEx3yVnS9VVtRoK+AT910mA9ZSFApg2kiBT0KE+Xvp1yWl4OtG9oy+Xf7KJZ+M+171zIGbDI02xLIhg4nusElyZidRIBTAdtAEriN9k96jUu95Q==",
+   "level": 5
+  },
+  {
+   "id": "b261228p2",
+   "date": "2026-12-28",
+   "slot": "pm",
+   "n": 2,
+   "kind": "참거짓",
+   "title": "팀과 말버릇",
+   "text": "1~6번 여섯 사람이 빨강 팀 3명, 파랑 팀 3명으로 나뉘었어요. 또 저마다 참말쟁이(참말만 해요)이거나 거짓말쟁이(거짓말만 해요)인데, 팀과는 상관없고 몇 명씩인지도 몰라요. '같은 종류'는 둘 다 참말쟁이이거나 둘 다 거짓말쟁이라는 뜻이에요. 저마다 한 마디씩 했어요.",
+   "clues": [
+    "1번: 3번과 나는 같은 팀이에요.",
+    "2번: 1번과 나는 같은 팀이에요.",
+    "3번: 2번은 파랑 팀의 참말쟁이예요.",
+    "4번: 1번은 빨강 팀의 거짓말쟁이예요.",
+    "5번: 우리 팀(나 포함)에는 거짓말쟁이가 한 명도 없어요.",
+    "6번: 5번과 나는 같은 종류예요."
+   ],
+   "ask": "빨강 팀 세 사람의 번호를 작은 수부터 쓰고, 바로 이어서 거짓말쟁이의 번호를 작은 수부터 이어 쓰면 어떤 수일까요?",
+   "input": "number",
+   "hint": "6번이 참말쟁이일 때와 거짓말쟁이일 때 5번이 각각 어떻게 되는지부터 보세요.",
+   "h": "f26d4f5a9d2659def09176780ee78289caee93c239830db2db028d583460b6a5",
+   "x": "EOZ8Fl2LuUYiW8oC6lSxilq9YWsP5uq7A3zp486cGGjlJjAAAJ1ZnM4c9/Z+TmnKCx/FbEDRLQrHjIT54Y5Js+BBAqtsEgaEpfI2GUZgVYRN8qO1MdNMtaLh/PAr0rfqh2iawPOzATMvswUR2YdOnqyRLJxOQl+66NFwsXIMS2iqI1FjV49JyVBNvO4mYNowbOEX/agoh7xFBHrj0tCxwz25RNq2IB2JokGmhsTKCkWYYX3R0Cw1Fk5gmO/812C16MN3f5XlaFGGLjv/qSdVswQZBGAPG3IqXYFyVxkyI2ZyEq5eIQROoa/KmAGi1fh/+IhuyccDjuLYgcK9lGg+/wfIt+0VIfj8jAQya2Rb8Eb1mXb8m0pys2BtmQPVKG2+wyU97V8WK7unD1Fb3QOW6+fyu7//W2MZ66EEtM1s0gxD7hKM7onZuCCCdYM7Qj0QDrOSfXAN9DHURyo6ELIsTvofdEN3Y+vJzH6bp/+OqYl5ER1LtUAQ/sevZHRW2aUM/I31vlMjrYFjxIR5Q/aBE6RhuVmJUZTLofg0KStnYtoTVqosiNIHlyWlP90NWKXjM6144V7jG5HHvneWW5DQGhv0kCWQNKNjCve2i2S9TVrlBdAOMQ+mu7KhBRgQjD7dA3TfirX+kUB/iXZk+zD6jresYU4ST8pAzFDtsRJ2pXT2eVOOcmN/FGyzLHqd+Ni6WVxbMNTnHAwk7lKYBTTfsO/jDin1GJl6yYSE0S/Y3+gR6PAdX2MN2w5D4Jal6Yaji8gIspvGxS2aWYNtdeTCtFR+fVY2/0hIMRbEWK7oOSrroFoAjQYG8uYNm5uqgKZBTlkdoDkEoj8LfZGZrkccUcZBj/Adq8VKVOxguQOLix9ANEwHlB1PaTQZWWDHmIVllLEFNg/erO5NW8202HftiKgmQ154X+SUGDNiAaoBuq6vznc3+DuFQMVJr+RE/Z9MJajYoy5I0p+yHdOa5FbC3+3PsbPN50q5ba2RcCE108NXCvLIJTFckSbnwKbuW5mrSSq7NpIJfTuN3szKM+mvoAFLbNiP7eppy1LLG9eglEYFscbg2UUyGgWAlywGth0x71qDVeDwKA+GecTveWdnqa5iyKTjnOjHTjF9WgGCWbvo9FNEqHpD/BDVSe3JdTTZYs16oQ8y54xHjQ0hEpF/gw==",
+   "level": 5
+  },
+  {
+   "id": "b261228p3",
+   "date": "2026-12-28",
+   "slot": "pm",
+   "n": 3,
+   "kind": "수리",
+   "title": "여섯 팀의 촘촘한 순위",
+   "text": "여섯 팀이 리그전을 했어요. 모든 팀이 다른 다섯 팀과 한 경기씩, 모두 15경기를 했어요. 이기면 3점, 비기면 두 팀 모두 1점, 지면 0점이에요.\n리그가 끝나고 보니 여섯 팀의 점수가 모두 달랐어요.",
+   "ask": "이럴 때 1등 팀의 점수가 될 수 있는 가장 작은 값은 몇 점일까요?",
+   "input": "number",
+   "unit": "점",
+   "hint": "15경기에서 나온 점수의 합이 무승부 수에 따라 어떻게 바뀌는지부터 따져 보고, 가장 작아 보이는 값이 정말 가능한지 확인하세요.",
+   "h": "8b0550d0a54dda0a5a20f324834e0aec3b46d295c2a02e8ed5c127dc96b6ce54",
+   "x": "xM9HLpUo8JLrWeIpgVlrNHgtXiurS176MVumgY7dLxScU5HjLBHaEAootqUHZm9kIvBI5TjKx6LTth1VxoFntr8HnkWhGGM4zPUqhA8AoQZ8/8nAsOABP+5Q9yUAZ5+fA8Ga4/8u7l8C0yGGeEPySnE8aickruaP8q2l0hR578IdHzZlJdtLpCz98TEoy/jzWDoNMN9BHcPqyfVMSW+A8qVN7ov5scni1BWGnnVrVZVqlyupnWtCp/k9pqOAEl1r6LVx+lH2BiWKRPb5jRKgt1kr4Z1VfdNw3Kb05ClNN/c0nf87zlgVQo6CkLj8/+cwlTudRPRB7tuWRjCW89+FYUO42QMGx90CM8J1MbYg+QUJWrIY9h+VGYLxj2qMOsEdaX8Xaadx/CV2f9YpmL1O4jTY8yYlKZC39ZSORKClQK9VNZH3jHOa5N+l5kea3Iwm4+9hi5i/QN2ljM3wTm7/btfpp9Eyc7sKIanFaGng6RStndPgpgEobzsrH0PPOQ5hteDWJfM02beWrHSZrb99C5Pj1r7Qs6+ZC2V/0iH4WAzgH0U+FfSKB3FavusSmE78wShm58V7HmhZN1jXOvTe4CSM7rblH/b6wTeQHL6/97+DK1JcGCqXvNMFpNkh3AVFSgB/Y87Xlv1enolvKA5F3kJ72G3fi//eI7d6hnUzrZV5PPhDB//5dl3QBhKzf7fq7339F1AIm1pK3vsPDnabT+Tb5IdOXRkSwd7DrOImAAgGgL5PmF4zZRxJ1RTQz54solfnrvwvYACSDrq7tDQ9bu8uqZFezXN0IziCLUsHrOXANx9GoDUl/oiq+bI=",
    "level": 5
   }
  ]
