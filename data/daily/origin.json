@@ -1,7 +1,7 @@
 {
  "category": "origin",
  "label": "알고 보면 유래",
- "updatedAt": "2026-12-29T04:37:00+09:00",
+ "updatedAt": "2026-12-31T04:35:00+09:00",
  "items": [
   {
    "id": "or01",
@@ -4435,6 +4435,90 @@
    "source": {
     "name": "서울신문(국립민속박물관 설명)",
     "url": "https://www.seoul.co.kr/news/newsView.php?id=20190204800004"
+   }
+  },
+  {
+   "id": "or263",
+   "title": "'올드 랭 사인'은 무슨 뜻일까?",
+   "answer": "스코틀랜드 말로 '오래전 그 시절'이라는 뜻이에요",
+   "body": "1788년 스코틀랜드 시인 로버트 번스가 전해 오던 옛 노래를 바탕으로 가사를 다듬었고, 지금 곡조는 그가 죽은 뒤인 1799년 무렵 붙었어요. 오랜 벗과 지난날을 떠올리는 노래라 해를 보내는 밤에 널리 불러요. 우리 애국가 가사도 한동안 이 곡조에 붙여 불렀고, 1948년 정부 수립 무렵부터 지금의 안익태 곡이 널리 쓰였어요.",
+   "kind": "말",
+   "reliability": "정설",
+   "tags": [
+    "외래어",
+    "역사"
+   ],
+   "level": 1,
+   "source": {
+    "name": "National Geographic – Why we sing 'Auld Lang Syne' on New Year's Eve",
+    "url": "https://www.nationalgeographic.com/history/article/auld-lang-syne-new-years-eve-tradition"
+   }
+  },
+  {
+   "id": "or264",
+   "title": "섣달그믐에 자면 눈썹이 센다?",
+   "answer": "밤새 해를 지키던 '수세' 풍속에서 나온 말이에요",
+   "body": "옛사람들은 섣달그믐 밤에 방·부엌·뒷간·장독대까지 불을 밝히고 새벽닭이 울 때까지 깨어 있었어요. 이를 '수세(守歲)', 우리말로 '해지킴'이라 해요. 이날 자면 눈썹이 하얗게 센다고 믿었고, 먼저 잠든 아이 눈썹에 흰 분가루를 발라 아침에 놀리기도 했어요.",
+   "kind": "관습",
+   "reliability": "정설",
+   "tags": [
+    "민속",
+    "명절"
+   ],
+   "level": 2,
+   "source": {
+    "name": "한국민족문화대백과사전 '수세'",
+    "url": "https://encykorea.aks.ac.kr/Article/E0031480"
+   }
+  },
+  {
+   "id": "or265",
+   "title": "설날 밤에 신발을 왜 감췄을까?",
+   "answer": "신을 신어 보고 훔쳐 가는 귀신 '야광이' 때문이에요",
+   "body": "설날 밤 야광이가 내려와 발에 맞는 신을 신고 가면 그 주인은 한 해 운이 나쁘다고 믿었어요. 그래서 신을 방에 들이고, 대문에 체를 걸었어요. 야광이가 체 구멍을 세다 헷갈려 다시 세는 사이 날이 샌대요. 이름은 '약왕(藥王)'이 잘못 전해졌다는 설과 밤에 빛나는 귀신이라는 설이 있어요.",
+   "kind": "관습",
+   "reliability": "여러 설",
+   "tags": [
+    "민속",
+    "명절"
+   ],
+   "level": 2,
+   "source": {
+    "name": "한국민족문화대백과사전 '야광이 쫓기'",
+    "url": "https://encykorea.aks.ac.kr/Article/E0035251"
+   }
+  },
+  {
+   "id": "or266",
+   "title": "'건배'는 잔을 말린다는 뜻?",
+   "answer": "네, 마를 건(乾) 자를 써서 잔을 비운다는 뜻이에요",
+   "body": "건배(乾杯)의 '건'은 '마르다', '배'는 '잔'이에요. 잔이 바싹 마를 만큼 술을 다 마셔 비운다는 뜻이죠. 중국어로도 같은 한자를 써서 '간베이'라고 해요. 요즘은 다 비우지 않고 잔을 들어 축하하는 인사로 많이 써요.",
+   "kind": "말",
+   "reliability": "정설",
+   "tags": [
+    "말"
+   ],
+   "level": 1,
+   "source": {
+    "name": "국립국어원 표준국어대사전 '건배'",
+    "url": "https://stdict.korean.go.kr/search/searchResult.do?searchKeyword=%EA%B1%B4%EB%B0%B0"
+   }
+  },
+  {
+   "id": "or267",
+   "title": "'송구영신'은 무엇을 보내고 맞을까?",
+   "answer": "묵은해를 보내고 새해를 맞는다는 뜻이에요",
+   "body": "송구영신(送舊迎新)은 보낼 송, 옛 구, 맞을 영, 새 신 네 글자로 '옛것을 보내고 새것을 맞는다'는 말이에요. 표준국어대사전은 '묵은해를 보내고 새해를 맞음'이라고 풀고, 줄여서 '송영'이라고도 해요. 그래서 연말 인사나 연하장에 '송구영신'을 자주 적어요.",
+   "kind": "말",
+   "reliability": "정설",
+   "tags": [
+    "말",
+    "명절"
+   ],
+   "level": 1,
+   "source": {
+    "name": "국립국어원 표준국어대사전 '송구영신'",
+    "url": "https://stdict.korean.go.kr/search/searchResult.do?searchKeyword=%EC%86%A1%EA%B5%AC%EC%98%81%EC%8B%A0"
    }
   }
  ]

@@ -1,7 +1,7 @@
 {
  "category": "trivia",
  "label": "오늘의 상식",
- "updatedAt": "2026-12-29T04:37:00+09:00",
+ "updatedAt": "2026-12-31T04:35:00+09:00",
  "items": [
   {
    "id": "tv01",
@@ -3918,6 +3918,79 @@
    "source": {
     "name": "정책브리핑(소방청)",
     "url": "https://m.korea.kr/news/policyNewsView.do?newsId=148896730"
+   }
+  },
+  {
+   "id": "tv261",
+   "title": "불꽃놀이 색깔은 어떻게 낼까?",
+   "answer": "금속마다 타면서 내는 고유한 빛깔을 이용해요",
+   "body": "불꽃 화약에는 금속 화합물이 섞여 있어요. 열을 받으면 금속 속 전자가 높은 에너지로 올라갔다가 내려오며 빛을 내는데, 원소마다 그 색이 정해져 있어요. 나트륨은 노란색, 구리는 푸른색, 스트론튬은 빨간색, 바륨은 초록색을 내요. 보라색은 빨강과 파랑을 내는 금속을 섞어 만들어요.",
+   "tags": [
+    "과학"
+   ],
+   "level": 1,
+   "source": {
+    "name": "Scientific American – Sizzling Science: The Chemistry of Fireworks",
+    "url": "https://www.scientificamerican.com/article/sizzling-science-exploring-the-chemistry-of-fireworks/"
+   }
+  },
+  {
+   "id": "tv262",
+   "title": "샴페인 거품은 왜 한 줄로 오를까?",
+   "answer": "잔에 붙은 작은 섬유 속 공기주머니에서 생겨서예요",
+   "body": "잔 속 거품을 보면 늘 같은 자리에서 줄지어 올라와요. 이 자리에는 공기 중에 떠다니거나 행주에서 떨어진 아주 가는 셀룰로스 섬유가 붙어 있어요. 섬유 속에 갇힌 작은 공기주머니로 탄산가스가 모여 거품이 되는데, 활발한 곳은 1초에 30개쯤 내보내요. 유리 표면의 흠은 너무 작아서 거품을 만들지 못해요.",
+   "tags": [
+    "과학",
+    "음식"
+   ],
+   "level": 2,
+   "source": {
+    "name": "Scientific American – The Physics of Champagne",
+    "url": "https://www.scientificamerican.com/article/the-physics-of-champagne/"
+   }
+  },
+  {
+   "id": "tv263",
+   "title": "새해를 가장 먼저 맞는 나라는?",
+   "answer": "태평양의 섬나라 키리바시예요",
+   "body": "키리바시는 날짜변경선 양쪽에 섬이 흩어져 있어 한 나라 안에서 날짜가 달랐어요. 1995년 나라 전체의 날짜를 하나로 맞추면서 동쪽 라인제도가 세계에서 가장 빠른 시간대(UTC+14)가 됐어요. 한국보다 5시간 빨라서, 그곳 키리티마티섬은 우리 시각 12월 31일 저녁 7시에 새해를 맞아요.",
+   "tags": [
+    "생활",
+    "역사"
+   ],
+   "level": 2,
+   "source": {
+    "name": "주간경향 – 새해를 가장 먼저 맞는 나라 '키리바시'",
+    "url": "https://weekly.khan.co.kr/article/202601021507001"
+   }
+  },
+  {
+   "id": "tv264",
+   "title": "1초의 길이는 누가 정할까?",
+   "answer": "세슘 원자가 내는 빛의 떨림 횟수로 정해요",
+   "body": "예전엔 지구가 도는 시간을 쪼개 1초를 정했지만, 지구 자전은 조금씩 들쭉날쭉해요. 그래서 1967년 국제도량형총회는 세슘-133 원자가 내는 특정한 빛이 91억 9263만 1770번 떨리는 시간을 1초로 정했어요. 세계 곳곳의 원자시계가 이 기준으로 표준시를 맞춰요.",
+   "tags": [
+    "과학"
+   ],
+   "level": 3,
+   "source": {
+    "name": "국제도량형국(BIPM) – 제13차 CGPM(1967) 결의 1",
+    "url": "https://bipm.org/committees/cg/cgpm/13-1967/resolution-1"
+   }
+  },
+  {
+   "id": "tv265",
+   "title": "종이는 7번 넘게 못 접는다?",
+   "answer": "아니에요, 한 고등학생이 12번까지 접었어요",
+   "body": "흔히 아무리 큰 종이도 7~8번이 한계라고 해요. 하지만 2002년 미국 고등학생 브리트니 갤리번은 길이 약 1.2km의 얇은 화장지를 한 방향으로 반씩 접어 12번에 성공했어요. 접을수록 두께는 두 배씩 늘고, 한 번 더 접으려면 종이 길이가 약 4배 필요해져서 갈수록 확 어려워져요.",
+   "tags": [
+    "생활",
+    "과학"
+   ],
+   "level": 1,
+   "source": {
+    "name": "기네스 세계기록 – How many times can you actually fold a piece of paper?",
+    "url": "https://www.guinnessworldrecords.com/news/2025/10/how-many-times-can-you-actually-fold-a-piece-of-paper-student-busts-myth"
    }
   }
  ]
