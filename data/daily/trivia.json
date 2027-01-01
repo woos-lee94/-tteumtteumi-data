@@ -1,7 +1,7 @@
 {
  "category": "trivia",
  "label": "오늘의 상식",
- "updatedAt": "2026-12-31T04:35:00+09:00",
+ "updatedAt": "2027-01-02T04:35:00+09:00",
  "items": [
   {
    "id": "tv01",
@@ -3991,6 +3991,80 @@
    "source": {
     "name": "기네스 세계기록 – How many times can you actually fold a piece of paper?",
     "url": "https://www.guinnessworldrecords.com/news/2025/10/how-many-times-can-you-actually-fold-a-piece-of-paper-student-busts-myth"
+   }
+  },
+  {
+   "id": "tv266",
+   "title": "금붕어 기억력은 정말 3초일까?",
+   "answer": "아니에요, 몇 달 전 일도 기억할 수 있어요",
+   "body": "흔히 금붕어는 3초만 지나면 다 잊는다고 해요. 하지만 영국 플리머스 대학 실험에서 금붕어는 지렛대를 밀면 먹이가 나온다는 걸 배웠고, 지렛대가 하루 한 시간만 작동하게 바꾸자 그 시간에 맞춰 눌렀어요. 연구자들은 금붕어가 석 달 넘게도 기억을 간직할 수 있다고 봐요.",
+   "tags": [
+    "동물",
+    "과학"
+   ],
+   "level": 1,
+   "source": {
+    "name": "BBC Wildlife – Do goldfish really only have a 3 second memory?",
+    "url": "https://www.discoverwildlife.com/animal-facts/fish/goldfish-memory"
+   }
+  },
+  {
+   "id": "tv267",
+   "title": "뇌는 10%만 쓴다는 말, 사실일까?",
+   "answer": "아니에요, 하루 동안 뇌 거의 모든 곳이 일해요",
+   "body": "뇌는 몸무게의 약 3%지만 몸 에너지의 약 20%를 써요. 뇌 영상을 찍어 보면 잠잘 때도 여러 부분이 움직이고, 하루를 통틀면 거의 모든 영역이 제 일을 해요. 또 뇌는 어디를 다쳐도 대개 어떤 능력이 줄어들어서, 놀고 있는 90%는 없다고 봐요.",
+   "tags": [
+    "몸",
+    "과학"
+   ],
+   "level": 1,
+   "source": {
+    "name": "Scientific American – Do People Only Use 10 Percent of Their Brains?",
+    "url": "https://www.scientificamerican.com/article/do-people-only-use-10-percent-of-their-brains/"
+   }
+  },
+  {
+   "id": "tv268",
+   "title": "박쥐는 정말 눈이 안 보일까?",
+   "answer": "아니에요, 어두운 곳에서도 잘 보는 눈이 있어요",
+   "body": "박쥐는 밤에 소리를 내고 되돌아오는 메아리로 먹이를 찾아서 눈이 멀었다는 오해를 받아요. 하지만 미국 지질조사국(USGS)은 박쥐가 눈은 작아도 아주 예민해서, 사람에게는 캄캄한 곳에서도 볼 수 있다고 설명해요. 어떤 박쥐는 사람이 못 보는 자외선까지 본다고 해요.",
+   "tags": [
+    "동물"
+   ],
+   "level": 1,
+   "source": {
+    "name": "미국 지질조사국(USGS) – Are bats blind?",
+    "url": "https://www.usgs.gov/faqs/are-bats-blind"
+   }
+  },
+  {
+   "id": "tv269",
+   "title": "옛 유리창은 왜 아래가 더 두꺼울까?",
+   "answer": "유리가 흘러내린 게 아니라 처음부터 고르지 않게 만들어서예요",
+   "body": "흔히 유리는 아주 느린 액체라서 중세 성당 창유리가 세월이 지나 아래로 흘렀다고 해요. 2017년 미국 펜실베이니아 주립대 존 마우로 연구진이 웨스트민스터 사원 유리를 계산해 보니, 상온에서는 나노미터만큼 모양이 바뀌는 데도 수십억 년이 걸려요. 옛 유리판은 두께가 고르지 않았고, 두꺼운 쪽을 아래로 끼웠던 거예요.",
+   "tags": [
+    "과학",
+    "물건"
+   ],
+   "level": 2,
+   "source": {
+    "name": "펜실베이니아 주립대 – Researcher uses Westminster Abbey windows to shine light on glass myth",
+    "url": "https://www.psu.edu/news/research/story/researcher-uses-westminster-abbey-windows-shine-light-glass-myth"
+   }
+  },
+  {
+   "id": "tv270",
+   "title": "몸의 세포는 7년마다 다 바뀔까?",
+   "answer": "아니에요, 세포마다 바뀌는 빠르기가 제각각이에요",
+   "body": "'7년'은 2005년 스웨덴 연구진이 탄소 연대 측정으로 어른 몸 세포의 평균 나이를 7~10년으로 잡은 데서 퍼진 말이에요. 실제로 대장 안쪽 세포는 약 4일, 적혈구는 약 120일이면 바뀌지만, 대뇌 겉질의 신경세포는 태어날 때부터 평생 함께해요. 평균일 뿐, 몸 전체가 한꺼번에 새것이 되진 않아요.",
+   "tags": [
+    "몸",
+    "과학"
+   ],
+   "level": 2,
+   "source": {
+    "name": "The Star – QuickCheck: Does the body replace itself every seven years?",
+    "url": "https://www.thestar.com.my/news/true-or-not/2026/01/07/quickcheck-does-the-body-replace-itself-every-seven-years"
    }
   }
  ]

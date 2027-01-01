@@ -1,7 +1,7 @@
 {
  "category": "origin",
  "label": "알고 보면 유래",
- "updatedAt": "2026-12-31T04:35:00+09:00",
+ "updatedAt": "2027-01-02T04:35:00+09:00",
  "items": [
   {
    "id": "or01",
@@ -4519,6 +4519,91 @@
    "source": {
     "name": "국립국어원 표준국어대사전 '송구영신'",
     "url": "https://stdict.korean.go.kr/search/searchResult.do?searchKeyword=%EC%86%A1%EA%B5%AC%EC%98%81%EC%8B%A0"
+   }
+  },
+  {
+   "id": "or268",
+   "title": "'파이팅'은 영어에서도 응원 말일까?",
+   "answer": "영어 fighting에서 왔지만, 응원 구호는 우리식 쓰임이에요",
+   "body": "표준국어대사전은 '파이팅'을 영어 fighting에서 온 감탄사로 싣고, 운동 경기에서 잘 싸우자거나 잘 싸우라고 외치는 소리라고 풀어요. 영어권에서는 이 말을 응원 구호로 쓰지 않아요. 국립국어원은 2004년 투표로 다듬은 말 '아자'를 골랐고, 사전에 오른 표기는 '화이팅'이 아니라 '파이팅'이에요.",
+   "kind": "말",
+   "reliability": "정설",
+   "tags": [
+    "외래어",
+    "말"
+   ],
+   "level": 1,
+   "source": {
+    "name": "국립국어원 표준국어대사전 '파이팅'",
+    "url": "https://stdict.korean.go.kr/search/searchResult.do?searchKeyword=%ED%8C%8C%EC%9D%B4%ED%8C%85"
+   }
+  },
+  {
+   "id": "or269",
+   "title": "'가라오케'의 '가라'는 무슨 뜻일까?",
+   "answer": "일본어로 '비어 있다'는 뜻이에요",
+   "body": "가라오케는 일본어 '가라(空, 빈)'와 '오케스트라'를 줄인 '오케'를 합친 말로, 노래는 빠지고 반주만 남았다는 뜻이에요. 표준국어대사전도 노래 없이 반주만 든 음반이나 그것을 트는 장치라고 풀어요. 메리엄웹스터 사전은 영어에서 이 말이 처음 쓰인 해를 1977년으로 적어요.",
+   "kind": "말",
+   "reliability": "정설",
+   "tags": [
+    "외래어",
+    "말"
+   ],
+   "level": 1,
+   "source": {
+    "name": "Merriam-Webster 'karaoke'",
+    "url": "https://www.merriam-webster.com/dictionary/karaoke"
+   }
+  },
+  {
+   "id": "or270",
+   "title": "'백신'은 왜 소와 관련 있을까?",
+   "answer": "소가 걸리는 천연두 '우두'의 라틴어 이름에서 왔어요",
+   "body": "1796년 영국 의사 에드워드 제너는 우두를 앓은 젖 짜는 여성이 천연두에 잘 안 걸리는 걸 보고, 한 소년에게 우두 고름을 접종했어요. 1798년 낸 책 제목의 라틴어 'variolae vaccinae(소의 천연두)'에서 vaccine이란 말이 나왔어요. 훗날 파스퇴르가 광견병 예방에도 이 말을 쓰면서 뜻이 넓어졌어요.",
+   "kind": "말",
+   "reliability": "정설",
+   "tags": [
+    "외래어",
+    "과학"
+   ],
+   "level": 1,
+   "source": {
+    "name": "Science Friday – The Origin Of The Word 'Vaccine'",
+    "url": "https://www.sciencefriday.com/articles/the-origin-of-the-word-vaccine/"
+   }
+  },
+  {
+   "id": "or271",
+   "title": "'오징어'는 까마귀와 무슨 사이일까?",
+   "answer": "까마귀를 해치는 도적 '오적어'에서 왔다고 봐요",
+   "body": "정약전의 『자산어보』는 중국 책 『남월지』를 빌려, 이 동물이 물 위에 죽은 듯 떠 있다가 쪼러 온 까마귀를 감아 물속으로 끌고 간다고 적었어요. 그래서 까마귀 오(烏), 도적 적(賊)을 써 '오적어(烏賊魚)'라 했고, 이 이름이 '오징어'가 됐다고 보는 견해가 많아요. 옛 책에 전하는 이야기예요.",
+   "kind": "말",
+   "reliability": "유력한 설",
+   "tags": [
+    "말",
+    "음식"
+   ],
+   "level": 2,
+   "source": {
+    "name": "한국민족문화대백과사전 '오징어'",
+    "url": "https://encykorea.aks.ac.kr/Article/E0038557"
+   }
+  },
+  {
+   "id": "or272",
+   "title": "명절 '차례'의 '차'는 마시는 차일까?",
+   "answer": "네, 본래 차를 올리는 예식이라 붙은 이름이에요",
+   "body": "차례(茶禮)는 중국에서 전해진 제례로, 주자의 『가례』에는 차를 올리는 절차가 들어 있어요. 그런데 우리 차례상에는 보통 차 대신 술을 한 번 올려요. 조선 후기 이재는 『사례편람』에서 차는 중국에서 쓰던 것이라며 이 절차를 뺐어요. 또 한밤에 지내던 제사와 달리 차례는 본래 낮에 지냈어요.",
+   "kind": "관습",
+   "reliability": "정설",
+   "tags": [
+    "관습",
+    "명절"
+   ],
+   "level": 2,
+   "source": {
+    "name": "한국민족문화대백과사전 '차례(茶禮)'",
+    "url": "https://encykorea.aks.ac.kr/Article/E0055140"
    }
   }
  ]
