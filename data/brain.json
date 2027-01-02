@@ -1,154 +1,7 @@
 {
- "updatedAt": "2027-01-02T02:26:00+09:00",
+ "updatedAt": "2027-01-03T02:15:00+09:00",
  "note": "최상 난이도 두뇌 게임. 정답은 글자로 넣지 않고 확인값(h)만 두고, 풀이(x)는 맞힌 사람만 열려요.",
  "items": [
-  {
-   "id": "b261203a1",
-   "date": "2026-12-03",
-   "slot": "am",
-   "n": 1,
-   "kind": "기호",
-   "title": "번갈아 엮는 두 줄",
-   "text": "가로줄마다 셋째 칸은 첫째 칸과 둘째 칸의 기호를 하나도 빠짐없이 한 줄로 엮은 거예요.\n두 칸에서 늘 맨 왼쪽에 남은 기호를 하나씩 가져와 셋째 칸에 왼쪽부터 써요. 맨 처음은 첫째 칸에서 가져와요. 기호를 하나 가져올 때마다, 다음 기호를 같은 칸에서 가져올지 다른 칸으로 바꿔 가져올지는 '방금 가져온 기호가 무엇인지'로만 정해져요(같은 기호는 아홉 칸 어디서나 늘 같아요). 한쪽 칸의 기호를 다 쓰면 남은 칸의 기호를 차례로 이어 써요.",
-   "grid": [
-    [
-     "▲★▲■★",
-     "▲■★■★",
-     "▲▲★■★▲■★■★"
-    ],
-    [
-     "★■●★▲",
-     "★●▲▲★",
-     "★★■●★●▲▲▲★"
-    ],
-    [
-     "■●▲●★",
-     "■★▲★▲",
-     "?"
-    ]
-   ],
-   "ask": "?에 들어갈 것은 무엇일까요?",
-   "input": "choice",
-   "choices": [
-    "■■●★▲●▲★★▲",
-    "■●▲■★●★▲★▲",
-    "■●■★▲●★▲★▲",
-    "■●▲■●★★▲★▲",
-    "■■★●▲▲★●★▲"
-   ],
-   "hint": "기호마다 '가져온 뒤 칸을 바꾸는지'를 따로 정해 두고, 첫째 줄을 맨 앞에서부터 한 글자씩 어느 칸에서 왔는지 짚어 보세요.",
-   "h": "551ef54cf296277f77d9011c45073fdb678767ac36762d65e3b0ce3c6fa75095",
-   "x": "+PFSXaFDrWq/rCuajMEZwcA0JlI4KQyM94CWv8SZkkpl78iWT/ycN4UTb62Xyx8FrxFva9/6OLiqJZrEre/0K9fA61BdGIk8Zgo9WhmO7NW3rK6j7OkT9zJu1wHu5k8qBWLz5/bPu1j4ZPwLi+m+C+x9uK7UJ3ltpQFZKF+RPGmOb9GZ6ff1kp6gub7XiRf+Vd5YSoTwgdmPy4e66hqojEJCI8/0R9o0scRtsvZvsL4dq0IhY2aTwDI9MLsmccZEFW2AghXy/UONBGzjEe01vAOL2Om74o1Zqi1luSy3IWhDm9BzyFS+41iItqOYTfwnNA7zrSY2pT1VvvbHL7Rk45IHykY3p2GNqj/UjCWsKPQ8KGjHJSqxQ7n1JWJbOFEHiu7FV7JQvvy/ONo/J4CO+Z1E5n7e3ezZln7BLqjLeK6ZN3Z2E4Mua2S6kyRSu4pXNZA4rF3qJBbqa75TqiZo2Y0FmqJ+dyMA04P8ztWVD6NY49Bk1Wuyjv6/328PHHJFwlS3uY014AOPbX1U2hmXlNksexml94qjeJYYR2LfJEj1IXkWFzZHwjBU8Pc9Vfxoyjh7XRnnNxjs0LQi9CsJkI/Yf3AvuT2MJA6HwhI4SQeGnEv7gEJcg61YGZ+gvI1FM2d73N02tE0b3I4jfpsD317Vy9x5x2TGsSnLVGgyUA3BtK1mj+BT8FLwbCur1vgLQUOs46RSE8dumpZSHgflrVEqmnhsrvaZns8wUlyhmOdlaw==",
-   "level": 5
-  },
-  {
-   "id": "b261203a2",
-   "date": "2026-12-03",
-   "slot": "am",
-   "n": 2,
-   "kind": "논리",
-   "title": "넉 장씩 겨룬 카드",
-   "text": "1~8이 적힌 카드 8장을 민준과 서연이 4장씩 나눠 가졌어요. 네 판 동안 판마다 두 사람이 한 장씩 동시에 내고, 더 큰 수를 낸 사람이 그 판을 이겼어요. 낸 카드는 다시 쓰지 않아 네 판 뒤에는 8장이 모두 나왔어요. 한 판의 '차'는 그 판 두 카드 가운데 큰 수에서 작은 수를 뺀 값이에요.",
-   "clues": [
-    "8은 1판에 나왔어요.",
-    "7은 2판에 나왔어요.",
-    "같은 사람이 두 판을 내리 이긴 적은 없어요.",
-    "민준은 짝수 카드를 낸 판에서는 모두 졌어요.",
-    "차가 가장 큰 판은 4판이에요(4판의 차가 다른 세 판의 차보다 모두 커요)."
-   ],
-   "ask": "민준이 1판부터 4판까지 낸 카드를 차례로 이어 쓰면 어떤 네 자리 수일까요?",
-   "input": "number",
-   "hint": "1판을 누가 이겼는지부터 정하면 네 판의 승패가 줄줄이 정해져요.",
-   "h": "7d8c5910410c8569d0d52721b7d254c15288950b81eee92908fb2b8fcde4dec2",
-   "x": "tCE1RzR1umWHRPoJcNZh1hsNMCg5krOQb2/Q7DqvckWwrEaretvgMsRUfmAZjXHycerzuC7nmlRed+L6EgVbVCmP9jhZV+J85memgCnnKQbPRsHdYnR9TpsStuRu7Ley3wTqZRjdWdySXCJc5FBUHIdlgxrD03BvjZd+Gg9dI93rPtnXnbKsiyzALO2Aho56erlVbWxCIu9oSpyB8XNAPfqCmNu5KanKqw83SYno5bVRXS20VpHHqYr8ILu7eVxcmJs/FwgMXVnXAFs19lPVarg+dAp22qWPDfBIZvu84FCTEQCh/fUJpabL+0BWDkfJ6eZUy0n8A0iayE0AI/oOwDQ3tFIh/ASViijcrlKyOy9KUZJQJTrrXBpyG+8dOxtHjVbcPJMkarEYprrn/+4ppkjvDS0NRhj0NRX7moOUeZ/h8ar/7GnAi/41vgO1JicTFGzkUbiDUE4yN9OaVmkA1kznmMsEGl4ig9pk2feZYgpAjP0G5ML02gakV0dYKQFnei56ldayLf5T78kPhqYkjZdXDFnf7jeB/uiRlVHj4r1/z2GAqoZLRQlcDpRsoDgo5H/3CVdNyK377f4d/vKKQhAfkwyhrD8uNKN8l5Hahqgnngpm6zu2lXnrD/1KGlLERYbEG8+R5xnlXD+TFMf32A==",
-   "level": 5
-  },
-  {
-   "id": "b261203a3",
-   "date": "2026-12-03",
-   "slot": "am",
-   "n": 3,
-   "kind": "수열",
-   "title": "가장 작은 대표",
-   "text": "일정한 규칙으로 이어지는 수예요. 첫째 수를 1번째로 쳐요. 모든 수가 같은 방법으로 정해져요.\n1, 2, 4, 6, 16, 12, 64, 24, 36, 48, 1024, 60, 4096, ?",
-   "ask": "?(14번째 수)에 들어갈 수는 무엇일까요?",
-   "input": "number",
-   "hint": "유난히 큰 수가 나오는 자리의 순서가 어떤 수들인지 보고, 나머지 수들은 저마다 자기 순서와 어떤 관계인지 따져 보세요.",
-   "h": "3b1c488c89ae9bef003be88a5e313e91ecd9526cd3251f0e2b126cb55cf659ef",
-   "x": "80ZRMcECssX2VLewJNkgwj/jxujrj/LjFExi0lYLh2zhsfEfOixREpizWi8u2h8X16MrKy10V9hKY5YuNrUmbN3EDaVaDgmiDJLgzCsoh2OZFv54x8ThpzDStNPaCb4n+d+X5/74vwpe5c726Yn/7G3HfbkbOsfQjNKT2zDYItL5B/LEgbSTBt+lDaJpSUxTS1OFq3OMxQ+HmUKD1AkiFvbmfoe1IORAWI/hDP5SjdfRrMQEaRaP1CA4jD9JBsLcNRFfXjPueO3sZMYklW4k1zcvuyU9m6tE1Ol8vvK1YgyyECbvPJqNX6Nk6068sP0HSTrK+vwABMnruGBA9dIBNa07cPIU8UYE5ZIdiiEeWLSjCaIiznoIUAwQ57Drriu8vFxRLHZT46p3137BimT9AjSrGSbi8DPbsjUbugo7LUS9zWjt65dSE/UrsN77KoWjWpAZIBDVqGv4HIWAV7kWcIwv7dx5GEu/dltDlQKXr9D7Irs=",
-   "level": 5
-  },
-  {
-   "id": "b261203p1",
-   "date": "2026-12-03",
-   "slot": "pm",
-   "n": 1,
-   "kind": "수리",
-   "title": "첫 칸의 책 바꾸기",
-   "text": "책꽂이에 1~9번 책 아홉 권이 왼쪽부터 이 차례로 꽂혀 있어요.\n1, 5, 7, 8, 2, 4, 9, 6, 3\n한 번 옮기기는 '맨 왼쪽 자리에 있는 책'과 '다른 자리의 책 한 권'의 자리를 서로 맞바꾸는 거예요. 다른 방법으로는 책을 옮길 수 없어요.\n왼쪽부터 1, 2, 3, …, 9 차례가 되게 하려고 해요.",
-   "ask": "적어도 몇 번 옮겨야 할까요?",
-   "input": "number",
-   "unit": "번",
-   "hint": "책마다 '지금 자리'에서 '가야 할 자리'로 화살표를 그리면 책들이 몇 개의 고리로 묶여요. 맨 왼쪽 자리가 그 고리에 어떻게 끼어드는지 생각해 보세요.",
-   "h": "5b7fd2a3c3ae8821b75f45eee17291d4fe7a28d8c3db585249e0523c1920ddbb",
-   "x": "J7iqRwtxOPZMu66gpsJ6gvZQD/HTaT5maf2r8fsKqfw/BTO7e1uEmEESmsct/+Giz3PE0+jNmVq62JyhfXsG2NcmSJ3AeKZixHRhGsfF6CUtpDmt65WcQR01rPWVx/QnEsMeZdNqSwbUpT6mEQ0HTFOTzaKFyJrd35+Rg/CUFLB2Rn4woS9N0OcMSHJTZadq8Ri7fK5cLmvkMs+zFH4Tosa/FiGih49INYwhsIDI3n0lpoEncSoVqXvYLPjofIOpLmJGxn0gliQlXV8nHr7HNh/7P3YKJ01hJfTy+W5Zm5HBRgQFr6uE7blxI2ANHmO/E0+MPIVRI2IH5M4yj/QRChkCct3lrK3tWV/cXSJeRavI5vByCZyi0WZOcpW22h6Sr5HIX64yZwzBGENwY4OJS2mWppK4s4s00zTK+4KnTw++nBHQqocRn67ijK0Wm3bf1zWkrXX/SAku6pjPK/eoPOwErGaMk8V7ahoZeB8HsWKkTJGeABj4WREgyR3foT/LUjHHdVPGgE1BCpNuP2/4xWBx45z4YlRzX8lDmyhomXLiv8CdtVm9sKr516J7OMSjhpHzmUKCIOAKcgVYNtiAU9lVjmbY6PNkcZDVFTDIOEsVqZF6P9a8oEftbQBiBSeVEvacEIRQM3IkJt0PD5+mkEJpjKisa4w+6Bt6DEvSezXmhS0/wtDqRjlQraNEs9/OHbj65BtE1HKx",
-   "level": 5
-  },
-  {
-   "id": "b261203p2",
-   "date": "2026-12-03",
-   "slot": "pm",
-   "n": 2,
-   "kind": "참거짓",
-   "title": "늑대인간 두 명",
-   "text": "1~6번 여섯 사람 가운데 딱 두 명이 늑대인간이에요. 늑대인간이든 아니든 저마다 참말쟁이(참말만 해요)이거나 거짓말쟁이(거짓말만 해요)예요. 'A이거나 B'는 둘 가운데 적어도 하나가 맞다는 뜻이에요.",
-   "clues": [
-    "1번: 3번과 5번은 둘 다 참말쟁이이거나 둘 다 거짓말쟁이예요.",
-    "2번: 나는 거짓말쟁이이거나 늑대인간이에요.",
-    "3번: 6번은 거짓말쟁이이거나 늑대인간이에요.",
-    "4번: 3번은 거짓말쟁이이거나 늑대인간이에요.",
-    "5번: 나 말고 참말쟁이는 딱 2명이에요.",
-    "6번: 1번과 3번은 둘 다 참말쟁이이거나 둘 다 거짓말쟁이예요."
-   ],
-   "ask": "늑대인간 두 명의 번호를 작은 수부터 쓰고, 이어서 거짓말쟁이 모두의 번호를 작은 수부터 이어 쓰면 어떤 수일까요?",
-   "input": "number",
-   "hint": "자기 자신에 대해 말한 사람부터 보세요. 그다음엔 3번이 참말쟁이일 때와 거짓말쟁이일 때를 나눠 보세요.",
-   "h": "46b00c3cfeae9284b83a47afa6a1dd9e5124ad14d5969366b5f55ae277fd19fd",
-   "x": "UZOowabDfUdoZEebcNGVUpjIYXs0XUkthhvQNhP/9KWD3ElVxeCtGbr+9HvLj0S6dwP9/5bYwCVHyisp+R5u7Fsvh46zIFJJrfnpj/7Ps4YaYG3QkHOdRI5MTDOSaNoP25FsQkHs1YWnipPcycpFpXEtHBgPOQ9pdrqqgGTElAsxNDlRWgw0vt7gIgUlKv0nLSId0Y/zNuCpCgDEwLCLTULAAIpX/9vXWA0fGUyfOj0ndQqT8CC11aB9F5FqIl9O4FDc4X2DnF/bliUUAAG4h/rKgblRJ9ZDQT4PAI/nCXw3DwGFTIEiP7Hwx8Qt4YgHiQBH0cucVoCRjvAas25OoB+Gy0l/LGLdFuf1ItULbbMNJq0HabFRX+M2kJ6epc61T97DEoEUgVfTYM/UXEFs9fJ+08Mn5F3q3NZBlSy+alVKE39B8MnpUaWgCoF/gwkxiUH6V1cNZYrCEjyFnKgJocgi5arxTaeptHgF9pNm+ij9vhtfE/lghmob0zPIi4V9RZMycyYp692VEmD9atVctz/UfCKzTGf61tdsNhoQq/dilta0PZUNknj77+t76BlkCQSXWw0jLIXcx1Io8nXT6+tDaxLQVRDjeu6p5X7MLng5E6hD8+8eJOkgnGJyxvqjFwtki+vyAXtVIE9WC2a5xSQ0aDm7LtE4eCCfUfXwp0v/qNWXzZaH58JkrDIXaQ==",
-   "level": 5
-  },
-  {
-   "id": "b261203p3",
-   "date": "2026-12-03",
-   "slot": "pm",
-   "n": 3,
-   "kind": "행렬",
-   "title": "돌려 더한 판",
-   "text": "3×3 판 A에 1부터 9까지 수를 한 칸에 하나씩 모두 넣었어요.\nA를 시계 방향으로 90도 돌린 판을 B라고 해요(A의 맨 윗줄이 B의 오른쪽 세로줄이 돼요).\n같은 자리에 있는 A의 수와 B의 수를 더해 아래 판을 만들었어요.",
-   "grid": [
-    [
-     "8",
-     "13",
-     "7"
-    ],
-    [
-     "9",
-     "14",
-     "11"
-    ],
-    [
-     "11",
-     "7",
-     "10"
-    ]
-   ],
-   "ask": "판 A의 맨 윗줄 세 수를 왼쪽부터 이어 쓴 세 자리 수는 무엇일까요?",
-   "input": "number",
-   "hint": "돌릴 때 서로 자리를 주고받는 칸들끼리 묶어서 보세요.",
-   "h": "c715e40ba889ad70a4a122acb5a7e182cb27e468edee7d3856d4bf6c2e2d02f5",
-   "x": "RI2b+JngsrK3+mG8/esloutI1TqSRynInMjj1kikfPj3k8SA2Cl8fDYJr8t4F5mvmjtna3EUtYgVG01rlKs+THqpwf33ficpNIG1sp9Tk9adLk4T4UbWCtrQjdttLYoe6puj/x6LSDEgO1NtkNW8tcqDpnOQ4/gP+nA1UgehZkQKMQ/h5XnaOjC61k7GE1Y4YtBEEnX85ClZU56W4QydGwpb8rvIs5HjiqgE1858jByuRxrD9aB2gYuoFtytU7rTRnDHcDqf74Mto7PCojZgFvhjzVphBriZ7GNfynsO9uZOEGzKruzNIGp6YhjDzM3W2nvQWhkDm8z0gKwCYQBHoPJFGhhvSesRFV8dw9VJEBa1rK7d5Tg+lr0hzyBG1kEjJVnvzyhRgrZ9zpX/louDTmM9r1ek7L7yYa+N/l1P44T6+lU8FFTOL3+eJIewmKtOsscmqAAO59RKU2PIr6WMXJDo5qu7Tm2NMFVvQjzRuTpPSpsBdBDPXAkqVnBVCyJ2p7OjxiPnX61NEYqosUnnQNzsvLwzpgy0jcTsZtpB+j5B2LbwPPZSN82XubwlyPsUqSTMDoDQgToUAilujgLcbXTYOi3+cL38aPAMFxEzozva4Xg+5lA6nKWqvwrt8j0rQ4X6Tc0hW30VEg2YzjabFghJ787WNLcwxEnFV1pIE9S9+gjtfxn2/2uMRNO0CurgKCmy9bBFVkTxZRSivahDi5e1jOf3w2Cszw5ZQ8CL/EJTM6MGKHE1CjU8c8j66f1TjNB0WsfRDxqNCn3fzwQnZ29IGIFx6d6v3qmxyjfHggGfz2NybH1v364Q3MESmz1BYqgkgFSJQY8BsrHm8/ZZGTqmUZLLh8qSkso=",
-   "level": 5
-  },
   {
    "id": "b261204a1",
    "date": "2026-12-04",
@@ -5261,6 +5114,203 @@
    "hint": "왼쪽부터 몇 장까지 놓았을 때, 놓인 카드들의 수가 늘 어떤 모양을 이루는지 먼저 알아내 보세요.",
    "h": "a5e70de6b36b1aa2b14bc9dee0c802ea15212a33af842f6d148b44ce5af4c12b",
    "x": "dWBaw26xGC/5s1uv2WBSPxYvCbR9FoFO9aJgIYoiexfXSwG1k6WEz6NFMwYIC3fr/Iho7LFrxGQmsrw8ILrxKSIHklyt4NKVjdx3J2SJuc1Z9bfFSNNGoVtgS2oB6QPwN3+j3unDpya88m9vlpcgjAHVZGPODUfLCucfeStvek0VjFs3zySYh1SJMFBUpRzMFzRKNzi2G/SNpC0g1bsjG3OqDMOugMtRllS5GzSkw+uOhKcZIUqzYBW74ntsdlfP0xEVLyv+Nls7rsF5j/nwDRerAAkI7LTQ5D4iy1zwgrcopg+1dRUtOF5aRlvudKQiSNXQotrvFKGPdGuUJYubCL8QV5D/yiKKMtB2Uc2DpjMdzl22HJUtV5+o7vSIoL4lQ5C/TH3pBNYaRfQNCAoqYoRnST05Ka72SwCjgEdaBZ3MXmK0bv9Y0+NyDe04Pqb2CbxJf6bu5ygJdc5wdjx9RfkTik7GHuxScLhne+pzfD06m2bRXwU8vY6+HKhxYAduiisrmOLzitCT/M15DQEAfHESl+su2AVvLYXQjgwCSuavL7OR2rRLwNdf6nuO0iEtlsbb1P61THWP+bk+RqJ4sOvfV16wTH9RJUhY1n3GnkEOG8ydoWJ0zzqKsvIXgjRJsctxEbbOhQOgNC/RPuZrkA==",
+   "level": 5
+  },
+  {
+   "id": "b270104a1",
+   "date": "2027-01-04",
+   "slot": "am",
+   "n": 1,
+   "kind": "논리",
+   "title": "여섯 구역의 별",
+   "text": "6×6 판이 글자로 표시한 여섯 구역(A~F)으로 나뉘어 있어요. 칸 6곳에 별을 하나씩 놓는데, 가로줄마다·세로줄마다·구역마다 별이 딱 하나씩 있어야 해요. 또 별끼리는 위아래·좌우·대각선 어느 쪽으로도 맞닿으면 안 돼요.",
+   "grid": [
+    [
+     "A",
+     "A",
+     "A",
+     "B",
+     "B",
+     "B"
+    ],
+    [
+     "C",
+     "A",
+     "A",
+     "B",
+     "B",
+     "B"
+    ],
+    [
+     "C",
+     "C",
+     "C",
+     "C",
+     "B",
+     "B"
+    ],
+    [
+     "C",
+     "D",
+     "D",
+     "C",
+     "C",
+     "B"
+    ],
+    [
+     "F",
+     "F",
+     "D",
+     "E",
+     "E",
+     "E"
+    ],
+    [
+     "F",
+     "F",
+     "D",
+     "E",
+     "E",
+     "E"
+    ]
+   ],
+   "ask": "맨 윗줄부터 차례로, 가로줄마다 별이 왼쪽에서 몇째 칸에 있는지 이어 쓰면 어떤 여섯 자리 수일까요?",
+   "input": "number",
+   "hint": "아래 두 가로줄 안에 통째로 들어 있는 구역이 몇 개인지 세어 보면, 나머지 구역의 별이 어느 줄에 있어야 하는지 정해져요.",
+   "h": "5bbf999f4c1e463d02aaab99f03318cca569ccbf12059969b81725c010e53b62",
+   "x": "4gEQguwBv66fPm7eC16w9jpFOF373D7yaA6NcxU2DR10KEpK+vOGsrcHErv9VIM0IuLVlu3wn/Yg/8k2HOqXMo1nNenhGwr9vK2RN8rmHQbJhjf1MzRmQU/GBCaJxHa+RYdmt30dryYbiMo1IW1XW5Fw+2y1t832QnhuIpbLlVTJ0fNsftQFd458D1SvJtvLdwq+tq3586jgH9JvWtZPGX1HjySzUgOom89Mif+wmLlF01VSQqd2ibp3ESbVf/8d6q9l/NFSrdHWUVxks6wsBXadEXhYUD8FUtDLNJFVxneF1QiqFw/S2wziOkgLxG+KKF8V9k57S7tX1Ai9M0QJnbmu6KAvJLBaMNFkOyN4n54AU+uEaW1ai5dLTx0HcxGJT9Db8SvSqFEWOIDF0Z5rUidPdpQ2cv0lENL4aMy5R55Z3hElcweBocpi2CAWibsB4uh7s89GsryzxKQ8MXEY0blcuGP2o4Wvin45zjuqoaNzqyI715xKNnp+8t/CckSY",
+   "level": 5
+  },
+  {
+   "id": "b270104a2",
+   "date": "2027-01-04",
+   "slot": "am",
+   "n": 2,
+   "kind": "행렬",
+   "title": "첫 칸이 정한 길이",
+   "text": "5×5 칸(·)에 1~5를 넣어요. 가로줄마다, 세로줄마다 1~5가 한 번씩 들어가요.\n바깥의 수는 그 자리에서 판 안쪽으로 줄을 따라 읽을 때, 첫 칸의 수가 k이면 첫 칸부터 k칸의 수를 더한 합이에요(첫 칸도 넣어요). 예: 3, 1, 4, 5, 2로 읽히면 3+1+4=8이에요. 빈 바깥 자리는 단서가 없어요.",
+   "grid": [
+    [
+     "",
+     "",
+     "10",
+     "",
+     "",
+     "",
+     ""
+    ],
+    [
+     "10",
+     "·",
+     "·",
+     "·",
+     "·",
+     "·",
+     ""
+    ],
+    [
+     "",
+     "·",
+     "·",
+     "·",
+     "·",
+     "·",
+     "8"
+    ],
+    [
+     "",
+     "·",
+     "·",
+     "·",
+     "·",
+     "·",
+     ""
+    ],
+    [
+     "",
+     "·",
+     "·",
+     "·",
+     "·",
+     "·",
+     ""
+    ],
+    [
+     "",
+     "·",
+     "·",
+     "·",
+     "·",
+     "·",
+     "13"
+    ],
+    [
+     "",
+     "5",
+     "",
+     "12",
+     "",
+     "",
+     ""
+    ]
+   ],
+   "ask": "맨 윗줄의 다섯 수를 왼쪽부터 차례로 이어 쓰면 어떤 수일까요?",
+   "input": "number",
+   "hint": "아래쪽 5와 맨 윗줄 왼쪽의 10부터, 합이 될 수 있는 k를 하나씩 따져 보세요.",
+   "h": "705bc9c16a1cae7f3eb23a64b4076d9a2809cdf9b23d2d4956b724da865d572e",
+   "x": "UjQpzJ1V8r7k1pSTatd2pe75Fdu08afwZ07ss/JF/7suSkUF4iL9ip22tzLgxWH/caFZkus9OP/ChY6Y3Tg2ka9+KoxjOzt80vX8vt94IyJEXLxSWyBQijZ6S0U/26nDZlo3zffnXZXIirigTGYqcmO5P+cuprk98ZdcxxByxBmgl4w1IU9DcehzmE/b96dxh/nTJhCTBii2BVs1YP9cNCOWo24why7spaFRMXuhU479HUFKN25o1W3g/fShOQ//jkxzpZorB1RMCsPfaXQB4eWtiUiG1e4epXuq4K5St4T8wZkNLJeH5p7dPNpR0QfDRXDz7X2frZsBbt6kAS7ehOeQNGyBNzMCFspWHEmLuN/VASod9uVh7ZTdVFxLIIF/ucFBdRdzcddYgT1t8IdgfJvlOS9tOIgipyujOsHbHWoYaemGff+swpL++gT6YRcu1paD7glYB8rLbqJZWkgkUi/1NPE+BDlEDXmTs8ZmaH2ahNu4gMqxccBjxAnz1hclKwsBbgl3BQWL47VfZ0M5EyRK5ybi7723oFKi0RX1yN5aTI5HC0lkRIIzlUBXQA3f",
+   "level": 5
+  },
+  {
+   "id": "b270104a3",
+   "date": "2027-01-04",
+   "slot": "am",
+   "n": 3,
+   "kind": "암호",
+   "title": "돌아가는 글자판",
+   "text": "Z를 뺀 알파벳 25글자를 아래 5×5 판에 넣었어요. 영어 낱말을 이 판을 써서 한 가지 규칙으로 바꿨어요. 규칙은 모든 낱말에 똑같이 쓰였고, 바꾼 결과도 글자 수가 같아요.\nCLOUD → ONCUT\nBREAD → JHAAT\nHOUSE → NKYSY\nWATER → KYDEL",
+   "grid": [
+    [
+     "A",
+     "B",
+     "C",
+     "D",
+     "E"
+    ],
+    [
+     "F",
+     "G",
+     "H",
+     "I",
+     "J"
+    ],
+    [
+     "K",
+     "L",
+     "M",
+     "N",
+     "O"
+    ],
+    [
+     "P",
+     "Q",
+     "R",
+     "S",
+     "T"
+    ],
+    [
+     "U",
+     "V",
+     "W",
+     "X",
+     "Y"
+    ]
+   ],
+   "ask": "같은 규칙으로 LEMON을 바꾸면 무엇일까요?",
+   "input": "text",
+   "hint": "글자판을 통째로 움직인다고 생각하고, 몇째 글자인지에 따라 얼마나 움직였는지 보세요.",
+   "h": "93947f2529dae12c95096ca0b2aadd3449ed4c7bb6fd3b6a3bae3f2f57d1934f",
+   "x": "WW7RxVJCIxYy7CS4falXTIdTG66EWFZqUlOsHjSoSSUoigbI6iFVMLFffTX3BSOiy8uvk9u3vRydNSoARMwdIQ4vFAzQ/zm3e2e+PcEbNPgIU9nR5guwgTAogqleN75wMEMIPzrEBlX5NbEEVqVqAE1e1yCX8+i+kYJwr6plWpRVOTi6Q+4wkuyMGwzr7NUjtIV6eiVhZzS/7QWl0XouZNcQITjO5KOtVTRTg9YNL5dn2Zjck5tkt/nwWN0w9GUjRUQv+UJIYJloDb52te4QPCIVA3eTZmRllRprRhu4LWt8m7/efvghWvv/vfu9hM3D/QaTFEOGNLDn/YBokJ42cJookFDNMuWypoCnkSaYOzoECZv1/8VDuyToWqRh6NPy4ZmbHEDslT0pOjQBdTYIwPS347PHgsxwlGxzTLiJRaChbevorN89/mhhMNTZW2H4cwmXZ4k6AQa0I9OrUKFI+KGmHrhv8yjR4HJoF8vPaShM5gmzwgypZQ93Aur43jEW8+dEoEgTBuSQHNgqmzrvEYcvRSZVbnI9tUBkjQ==",
    "level": 5
   }
  ]
